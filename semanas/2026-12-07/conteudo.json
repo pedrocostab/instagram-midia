@@ -1,0 +1,193 @@
+{
+  "semana": "2026-12-07",
+  "posts": [
+    {"perfil":"unbroken","data":"2026-12-07","hora":"21:23","tema":"Discipline beats motivation",
+     "slides":[
+      {"kicker":"Monday reminder","titulo":"Motivation gets you started.\n__Discipline__ gets you there."},
+      {"num":"01","titulo":"Motivation is a feeling.","texto":"Feelings come and go. If your progress depends on how you feel, it will **stop the first bad day**."},
+      {"num":"02","titulo":"Discipline is a decision.","texto":"You decide once, then you **show up** — tired, bored, unmotivated. That's the whole trick."},
+      {"num":"03","titulo":"Make it too small to skip.","texto":"10 push-ups. 1 page. 5 minutes. Small actions done **every day** beat big plans done once."},
+      {"titulo":"Don't wait to feel like it.\nStart, and the feeling follows.","cta":"Follow for daily fuel"}],
+     "legenda":"Motivation is a spark. Discipline is the engine. 🔥\n\nWhat's the one small thing you'll do every day this week? Drop it below 👇\n\n#discipline #motivation #mindset #selfimprovement #unbrokenmindset"},
+
+    {"perfil":"unbroken","data":"2026-12-08","hora":"21:23","tema":"You're not behind",
+     "slides":[
+      {"kicker":"Read this if you feel late","titulo":"You're not behind.\nYou're on __your__ timeline."},
+      {"num":"01","titulo":"Comparison is a rigged game.","texto":"You compare your **behind-the-scenes** with everyone else's highlight reel."},
+      {"num":"02","titulo":"Late starts are still starts.","texto":"Someone is starting today at 40, 50, 60. **Starting beats waiting**, at any age."},
+      {"num":"03","titulo":"Measure against yesterday.","texto":"The only fair race is with who you were last month. **Are you a bit further?** That's winning."},
+      {"titulo":"Run your own race.","cta":"Save this for the hard days"}],
+     "legenda":"Nobody's timeline is your timeline. Keep going. 🧭\n\nSend this to someone who needs it today.\n\n#mindset #motivation #growthmindset #keepgoing #unbrokenmindset"},
+
+    {"perfil":"unbroken","data":"2026-12-09","hora":"21:23","tema":"The 1% rule",
+     "slides":[
+      {"kicker":"The math of small habits","titulo":"1% better every day\n= __37x__ better in a year."},
+      {"num":"1.01³⁶⁵","titulo":"≈ 37.8","texto":"Get **1% better** every day and after a year you're almost 38 times better."},
+      {"num":"0.99³⁶⁵","titulo":"≈ 0.03","texto":"Get **1% worse** every day and you're left with almost nothing. Small slips compound too."},
+      {"titulo":"What 1% looks like:","itens":["**One** more page","**One** more rep","**One** less excuse","**One** honest conversation"]},
+      {"titulo":"You don't need a new life.\nYou need a better __today__.","cta":"Follow for daily fuel"}],
+     "legenda":"Small wins. Every day. That's the whole secret. 📈\n\nWhat's your 1% today?\n\n#habits #consistency #selfimprovement #discipline #unbrokenmindset"},
+
+    {"perfil":"unbroken","data":"2026-12-10","hora":"21:23","tema":"Signs you're growing",
+     "slides":[
+      {"kicker":"Growth doesn't always feel good","titulo":"5 signs you're growing\n(even if it doesn't __feel__ like it)"},
+      {"num":"01","titulo":"Things that used to break you now just bend you.","texto":""},
+      {"num":"02","titulo":"You say no without a long explanation.","texto":"Your peace is **not negotiable** anymore."},
+      {"titulo":"And also…","itens":["**03** You're uncomfortable — that's the stretch","**04** You need less approval","**05** You keep going after you fail"]},
+      {"titulo":"Growth is quiet.\nKeep going.","cta":"Share with someone growing"}],
+     "legenda":"If it feels hard, you might be leveling up. 🌱\n\nWhich one hit you the most? 1–5 👇\n\n#personalgrowth #mindset #resilience #selfgrowth #unbrokenmindset"},
+
+    {"perfil":"unbroken","data":"2026-12-11","hora":"21:23","tema":"Seneca: imagination vs reality",
+     "slides":[
+      {"tipo":"citacao","kicker":"2,000 years old. Still true.","texto":"“We suffer more often in imagination than in reality.”","autor":"Seneca, Letters to Lucilius"},
+      {"num":"01","titulo":"Most of your fears never happen.","texto":"Your mind rehearses disasters **that never show up**. You pay the price anyway."},
+      {"num":"02","titulo":"Separate facts from stories.","texto":"Ask: **what do I actually know** right now? Usually, it's much less scary than the story."},
+      {"num":"03","titulo":"Act on what you control.","texto":"One next step. Then the next. **Action shrinks anxiety.**"},
+      {"titulo":"Don't suffer twice.","cta":"Follow for daily fuel"}],
+     "legenda":"Stoic wisdom for modern minds. 🏛️\n\nWhat are you worrying about that hasn't happened yet?\n\n#stoicism #seneca #mindset #anxietyrelief #unbrokenmindset"},
+
+    {"perfil":"unbroken","data":"2026-12-12","hora":"21:23","tema":"Stop waiting to feel ready",
+     "slides":[
+      {"kicker":"Weekend truth","titulo":"You will never\n__feel__ ready."},
+      {"num":"01","titulo":"Readiness comes after action.","texto":"Confidence is not the ticket in. It's **what you earn** by doing it scared."},
+      {"num":"02","titulo":"\"Someday\" is not a date.","texto":"Pick a **real day**. Put it on the calendar. Tell one person."},
+      {"num":"03","titulo":"Start ugly.","texto":"Your first version will be bad. **Good.** That's how every great version started."},
+      {"titulo":"Ready is a decision,\nnot a feeling.","cta":"Save this & start Monday"}],
+     "legenda":"Start before you're ready. Fix it on the way. 🚀\n\nWhat have you been waiting to start?\n\n#startnow #motivation #courage #mindset #unbrokenmindset"},
+
+    {"perfil":"unbroken","data":"2026-12-13","hora":"21:23","tema":"Sunday reset",
+     "slides":[
+      {"kicker":"Sunday reset","titulo":"5 questions to win\nthe __week__ ahead"},
+      {"num":"01","titulo":"What's the ONE thing that would make this week a win?","texto":""},
+      {"num":"02","titulo":"What drained me last week — and what will I do differently?","texto":""},
+      {"titulo":"And…","itens":["**03** What am I avoiding?","**04** Who do I need to reach out to?","**05** When will I rest — for real?"]},
+      {"titulo":"Plan it. Then go\nbe unbroken.","cta":"Save for every Sunday"}],
+     "legenda":"Take 10 minutes tonight. Your Monday self will thank you. 🗓️\n\nAnswer #1 in the comments 👇\n\n#sundayreset #weeklyplanning #productivity #mindset #unbrokenmindset"},
+
+    {"perfil":"mercado","data":"2026-12-07","hora":"19:07","tema":"Como ler um candle",
+     "slides":[
+      {"kicker":"Gráficos do zero · aula 1","titulo":"Como ler um __candle__ em 30 segundos"},
+      {"titulo":"Cada candle = um período","texto":"Pode ser 1 minuto, 1 hora ou 1 dia. Ele mostra **4 preços** daquele período.","grafico":"candle"},
+      {"titulo":"Verde ou vermelho?","itens":["**Verde:** fechou **acima** de onde abriu (subiu)","**Vermelho:** fechou **abaixo** de onde abriu (caiu)"]},
+      {"titulo":"Corpo e pavio","itens":["**Corpo:** distância entre abertura e fechamento","**Pavio:** até onde o preço foi (máxima e mínima)","Pavio longo = briga forte entre compradores e vendedores"]},
+      {"titulo":"Agora você lê\nqualquer gráfico.","sub":"Amanhã: como saber se o mercado está em **alta ou baixa**.","cta":"Segue pra aula 2"}],
+     "legenda":"Antes de qualquer estratégia, aprenda a ler o gráfico. Salve essa aula 📌\n\nQual tempo gráfico você mais usa? 👇\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#candlestick #analisetecnica #bolsadevalores #daytrade #mercadodeformafacil"},
+
+    {"perfil":"mercado","data":"2026-12-08","hora":"19:07","tema":"Tendência de alta e de baixa",
+     "slides":[
+      {"kicker":"Gráficos do zero · aula 2","titulo":"Alta ou baixa?\nAprenda a ver a __tendência__"},
+      {"titulo":"Tendência de alta","texto":"**Topos e fundos cada vez mais altos.** O preço sobe, recua um pouco e sobe de novo.","grafico":"alta"},
+      {"titulo":"Tendência de baixa","texto":"**Topos e fundos cada vez mais baixos.** Cada repique para antes do anterior.","grafico":"baixa"},
+      {"titulo":"Regra de ouro","itens":["Olhe primeiro o **tempo gráfico maior** (diário)","Depois desça para o menor","Ir contra a tendência é **mais arriscado**"]},
+      {"titulo":"A tendência é sua\nmelhor amiga.","sub":"Amanhã: **suporte e resistência**.","cta":"Segue pra aula 3"}],
+     "legenda":"Topos e fundos contam a história do preço. 📈📉\n\nSalve e compartilhe com quem está começando.\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#analisetecnica #tendencia #acoes #cripto #mercadodeformafacil"},
+
+    {"perfil":"mercado","data":"2026-12-09","hora":"19:07","tema":"Suporte e resistência",
+     "slides":[
+      {"kicker":"Gráficos do zero · aula 3","titulo":"__Suporte__ e __resistência__ sem complicação"},
+      {"titulo":"O \"piso\" e o \"teto\"","texto":"Regiões onde o preço **já parou várias vezes** e virou.","grafico":"lateral"},
+      {"num":"01","titulo":"Suporte = piso","texto":"Região onde **compradores aparecem** e seguram a queda."},
+      {"num":"02","titulo":"Resistência = teto","texto":"Região onde **vendedores aparecem** e seguram a alta."},
+      {"titulo":"São regiões,\nnão linhas exatas.","sub":"Amanhã: o que acontece quando o preço **rompe** o teto.","cta":"Segue pra aula 4"}],
+     "legenda":"Piso e teto: o básico que todo gráfico mostra. 🧱\n\nVocê já marca suporte e resistência nos seus gráficos?\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#suporte #resistencia #analisetecnica #trader #mercadodeformafacil"},
+
+    {"perfil":"mercado","data":"2026-12-10","hora":"19:07","tema":"Rompimento",
+     "slides":[
+      {"kicker":"Gráficos do zero · aula 4","titulo":"Rompimento: quando o\n__teto__ vira piso"},
+      {"titulo":"O que é","texto":"O preço **fecha acima da resistência** com força e continua subindo.","grafico":"rompimento"},
+      {"num":"01","titulo":"Teto vira piso","texto":"Muitas vezes o preço **volta para testar** a antiga resistência — agora como suporte."},
+      {"num":"02","titulo":"Cuidado: falso rompimento","texto":"Às vezes ele passa do teto e **volta logo**. Esperar o **fechamento** do candle ajuda a filtrar."},
+      {"titulo":"Paciência paga\nmais que pressa.","sub":"Amanhã: a força dos **juros compostos**.","cta":"Segue pra aula 5"}],
+     "legenda":"Rompimento + reteste: um dos padrões mais estudados da análise técnica. 🚀\n\nJá caiu num falso rompimento? Conta aqui 👇\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#rompimento #analisetecnica #bolsa #daytrade #mercadodeformafacil"},
+
+    {"perfil":"mercado","data":"2026-12-11","hora":"19:07","tema":"Juros compostos",
+     "slides":[
+      {"kicker":"Dinheiro de forma fácil","titulo":"Juros compostos:\na __bola de neve__ do dinheiro"},
+      {"titulo":"Juros sobre juros","texto":"Você ganha rendimento **sobre o rendimento** anterior. A curva acelera com o tempo.","grafico":"juros"},
+      {"titulo":"R$ 10.000 a 10% ao ano","itens":["**10 anos:** ≈ R$ 25.937","**20 anos:** ≈ R$ 67.275","**30 anos:** ≈ R$ 174.494"]},
+      {"titulo":"O segredo é o tempo","texto":"Os últimos 10 anos rendem **mais que os 20 primeiros juntos**. Começar cedo vale mais que começar grande."},
+      {"titulo":"O melhor dia para\ncomeçar foi ontem.","sub":"O segundo melhor é **hoje**.","cta":"Salve este post"}],
+     "legenda":"Tempo + juros compostos = a maior ferramenta de quem investe. ❄️➡️⛄\n\nSimulação ilustrativa, sem impostos e taxas.\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#juroscompostos #educacaofinanceira #investimentos #dinheiro #mercadodeformafacil"},
+
+    {"perfil":"mercado","data":"2026-12-12","hora":"19:07","tema":"Gestão de risco",
+     "slides":[
+      {"kicker":"O que ninguém te conta","titulo":"5 erros que \n__quebram__ o iniciante"},
+      {"num":"01","titulo":"Operar sem stop","texto":"Sem um ponto de saída definido, **uma operação ruim vira um rombo**."},
+      {"num":"02","titulo":"Arriscar demais por operação","texto":"Muitos traders limitam o risco a **1–2% do capital** por operação."},
+      {"titulo":"E também…","itens":["**03** Operar por impulso, sem plano","**04** Aumentar a mão para \"recuperar\"","**05** Não anotar as operações"]},
+      {"titulo":"Primeiro proteja.\nDepois lucre.","cta":"Salve e revise antes de operar"}],
+     "legenda":"No mercado, sobreviver vem antes de ganhar. 🛡️\n\nQual desses erros você já cometeu? Sem vergonha 👇\n\n⚠️ Conteúdo educativo, não é recomendação de investimento. Operar envolve risco de perda.\n\n#gestaoderisco #daytrade #trader #bolsadevalores #mercadodeformafacil"},
+
+    {"perfil":"mercado","data":"2026-12-13","hora":"19:07","tema":"Ações x Cripto",
+     "slides":[
+      {"kicker":"Comparativo","titulo":"Ações x Cripto:\n4 __diferenças__ que importam"},
+      {"num":"01","titulo":"O que você compra","texto":"**Ação:** um pedaço de uma empresa.\n**Cripto:** um ativo digital, sem empresa por trás na maioria dos casos."},
+      {"num":"02","titulo":"Horário","texto":"**Ações (B3):** só no horário do pregão, em dias úteis.\n**Cripto:** negociada **24 horas, 7 dias**."},
+      {"titulo":"E ainda…","itens":["**03 Volatilidade:** cripto costuma oscilar bem mais","**04 Proteção:** a bolsa é regulada pela CVM; em cripto, as regras e garantias variam muito"]},
+      {"titulo":"Entenda o que compra\nantes de comprar.","sub":"Semana que vem: mais aulas de **gráfico**.","cta":"Segue o perfil"}],
+     "legenda":"Ações ou cripto? Antes de escolher, entenda as diferenças. ⚖️\n\nVocê investe em qual dos dois?\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#acoes #cripto #bitcoin #investimentos #mercadodeformafacil"},
+
+    {"perfil":"agents","data":"2026-12-07","hora":"20:43","tema":"O que é um agente de IA",
+     "slides":[
+      {"kicker":"// agentes do zero","titulo":"Chatbot responde.\n__Agente__ resolve."},
+      {"titulo":"A diferença","itens":["**Chatbot:** você pergunta, ele responde","**Agente:** você dá um objetivo, ele **planeja, usa ferramentas e entrega**"]},
+      {"titulo":"O ciclo de um agente","codigo":"1. pensa no próximo passo\n2. age (busca, planilha, e-mail…)\n3. observa o resultado\n4. repete até terminar"},
+      {"titulo":"Exemplo real","texto":"\"Monte meus posts da semana e agende\" → o agente **escreve, cria as imagens e agenda** sozinho."},
+      {"titulo":"Você deixa de fazer.\nPassa a __delegar__.","cta":"Segue pra aprender a criar o seu"}],
+     "legenda":"Agentes de IA são o próximo passo depois do chat. 🤖\n\nO que você delegaria primeiro para um agente? 👇\n\n#inteligenciaartificial #agentesdeia #ia #automacao #agentscreation"},
+
+    {"perfil":"agents","data":"2026-12-08","hora":"20:43","tema":"5 tarefas para delegar",
+     "slides":[
+      {"kicker":"// produtividade","titulo":"5 tarefas para\n__delegar__ a um agente hoje"},
+      {"num":"01","titulo":"Resumo dos e-mails do dia","texto":"O que é **urgente**, o que pode esperar e rascunhos de resposta."},
+      {"num":"02","titulo":"Pesquisa com fontes","texto":"Comparar produtos, preços ou fornecedores **com os links** para conferir."},
+      {"titulo":"E mais…","itens":["**03** Relatório semanal a partir de planilhas","**04** Organizar a agenda e preparar reuniões","**05** Criar e agendar posts (como este!)"]},
+      {"titulo":"Comece por uma.\nGanhe horas por semana.","cta":"Salve para testar"}],
+     "legenda":"Tarefa repetitiva é tarefa de agente. ⏱️\n\nQual dessas você mais precisa? 1 a 5 👇\n\n#produtividade #ia #agentesdeia #automacao #agentscreation"},
+
+    {"perfil":"agents","data":"2026-12-09","hora":"20:43","tema":"Anatomia de um bom pedido",
+     "slides":[
+      {"kicker":"// prompt de agente","titulo":"O pedido perfeito\npara um __agente__"},
+      {"titulo":"6 partes","itens":["**Papel:** quem ele é","**Objetivo:** o resultado final","**Contexto:** o que ele precisa saber","**Ferramentas:** o que pode usar","**Pronto quando:** critério de fim","**Formato:** como entregar"]},
+      {"titulo":"Exemplo","codigo":"Você é meu assistente de vendas.\nObjetivo: lista de 20 leads.\nContexto: lojas de roupa em Recife.\nUse: busca na web.\nPronto quando: 20 com site e Instagram.\nEntregue: tabela."},
+      {"num":"!","titulo":"O mais esquecido","texto":"O **\"pronto quando\"**. Sem ele, o agente não sabe a hora de parar — ou para cedo demais."},
+      {"titulo":"Pedido claro,\nresultado bom.","cta":"Salve o modelo"}],
+     "legenda":"80% de um bom agente é um bom pedido. 🎯\n\nCopia o modelo e testa hoje.\n\n#prompt #engenhariadeprompt #ia #agentesdeia #agentscreation"},
+
+    {"perfil":"agents","data":"2026-12-10","hora":"20:43","tema":"Agente x automação",
+     "slides":[
+      {"kicker":"// quando usar cada","titulo":"Automação ou\n__agente__?"},
+      {"titulo":"Automação (Zapier, Make…)","itens":["Passos **sempre iguais**","\"Chegou e-mail → salva anexo no Drive\"","Barata, previsível, rápida"]},
+      {"titulo":"Agente de IA","itens":["Precisa **decidir e interpretar**","\"Leia os e-mails e responda os de orçamento\"","Flexível, mas precisa de revisão"]},
+      {"titulo":"O melhor dos dois","texto":"A automação **dispara**, o agente **pensa**. Ex.: todo domingo um gatilho chama o agente que monta os posts."},
+      {"titulo":"Regra simples:\nsem decisão → automação.\ncom decisão → agente.","cta":"Segue o perfil"}],
+     "legenda":"Nem tudo precisa de IA. E nem tudo cabe numa automação. ⚙️🤖\n\nVocê usa alguma automação hoje?\n\n#automacao #nocode #ia #agentesdeia #agentscreation"},
+
+    {"perfil":"agents","data":"2026-12-11","hora":"20:43","tema":"Bastidores: este perfil se publica sozinho",
+     "slides":[
+      {"kicker":"// bastidores","titulo":"Este post foi feito\npor um __agente__"},
+      {"titulo":"O fluxo","codigo":"domingo, 18h\n  ↓ agente escreve os posts da semana\n  ↓ gera os carrosséis (imagens)\n  ↓ guarda no GitHub\n  ↓ agenda no Buffer\n  ↓ eu reviso e aprovo"},
+      {"num":"01","titulo":"Eu defino as regras","texto":"Tom, temas, visual e horários ficam num **manual** que o agente segue."},
+      {"num":"02","titulo":"Ele faz o trabalho pesado","texto":"Eu entro só no fim: **aprovar** antes de ir ao ar."},
+      {"titulo":"Quer ver como montar\no seu?","cta":"Comenta AGENTE"}],
+     "legenda":"Sim, é meta: um agente criou e agendou este carrossel. 🤖📅\n\nQuer o passo a passo? Comenta AGENTE 👇\n\n#bastidores #automacao #ia #agentesdeia #agentscreation"},
+
+    {"perfil":"agents","data":"2026-12-12","hora":"20:43","tema":"4 erros no primeiro agente",
+     "slides":[
+      {"kicker":"// evite isso","titulo":"4 erros ao criar seu\n__primeiro__ agente"},
+      {"num":"01","titulo":"Tarefa grande demais","texto":"\"Cuide do meu marketing\" não dá. **Quebre em tarefas** com começo e fim."},
+      {"num":"02","titulo":"Sem critério de pronto","texto":"Diga **como é o resultado final**. Senão ele inventa o próprio."},
+      {"titulo":"E também…","itens":["**03** Dar acesso a tudo sem aprovação: envio, pagamento e publicação **sempre com o seu ok**","**04** Não revisar as primeiras entregas"]},
+      {"titulo":"Comece pequeno,\nconfie aos poucos.","cta":"Salve antes de começar"}],
+     "legenda":"Agente bom é agente com limite claro. 🧭\n\nQual erro você já cometeu com IA? 👇\n\n#ia #agentesdeia #automacao #produtividade #agentscreation"},
+
+    {"perfil":"agents","data":"2026-12-13","hora":"20:43","tema":"Time de agentes",
+     "slides":[
+      {"kicker":"// multiagentes","titulo":"1 agente é bom.\nUm __time__ é melhor."},
+      {"titulo":"Exemplo: fazer um vídeo","itens":["**Roteirista:** escreve o roteiro","**Animadores:** montam as cenas em paralelo","**Revisor:** confere e pede ajustes"]},
+      {"num":"01","titulo":"Cada um com uma função","texto":"Instruções **curtas e específicas** funcionam melhor que um agente que faz tudo."},
+      {"num":"02","titulo":"Um coordena","texto":"Um agente principal **distribui as tarefas** e junta o resultado — como um gerente."},
+      {"titulo":"Pense em agentes\ncomo uma equipe.","cta":"Segue pra semana que vem"}],
+     "legenda":"Times de agentes: o mesmo princípio de qualquer boa equipe. 👥🤖\n\nQue time de agentes você montaria?\n\n#multiagentes #ia #agentesdeia #automacao #agentscreation"}
+  ]
+}

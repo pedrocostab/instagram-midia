@@ -1,0 +1,64 @@
+/* Visual dos 3 perfis. Cada slide: 1080×1350 (4:5). */
+@font-face { font-family: P; font-weight: 400; src: url("fontes/Poppins-Regular.ttf"); }
+@font-face { font-family: P; font-weight: 500; src: url("fontes/Poppins-Medium.ttf"); }
+@font-face { font-family: P; font-weight: 700; src: url("fontes/Poppins-Bold.ttf"); }
+@font-face { font-family: L; font-style: italic; font-weight: 400 700; src: url("fontes/Lora-Italic-Variable.ttf"); }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #000; }
+.slide {
+  width: 1080px; height: 1350px; position: relative; overflow: hidden;
+  font-family: P; display: flex; flex-direction: column; justify-content: center;
+  padding: 120px 100px 150px; background: var(--fundo); color: var(--tinta);
+}
+.kicker { font-size: 30px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--acento); margin-bottom: 36px; }
+.titulo { font-size: 92px; font-weight: 700; line-height: 1.04; letter-spacing: -.03em; }
+.titulo.medio { font-size: 74px; }
+.sub { font-size: 40px; font-weight: 400; line-height: 1.35; margin-top: 40px; color: var(--suave); }
+.num { font-size: 150px; font-weight: 700; line-height: .9; letter-spacing: -.05em; color: var(--acento); margin-bottom: 30px; }
+.corpo { font-size: 44px; font-weight: 400; line-height: 1.42; margin-top: 36px; color: var(--suave); }
+.corpo b, .sub b, .lista b { color: var(--tinta); font-weight: 700; }
+.lista { list-style: none; margin-top: 46px; display: flex; flex-direction: column; gap: 30px; }
+.lista li { font-size: 42px; line-height: 1.32; padding-left: 64px; position: relative; color: var(--suave); }
+.lista li::before { content: ""; position: absolute; left: 0; top: .42em; width: 30px; height: 30px; border-radius: 8px; background: var(--acento); }
+.citacao { font-family: L; font-style: italic; font-weight: 500; font-size: 78px; line-height: 1.18; letter-spacing: -.01em; }
+.autor { font-size: 34px; font-weight: 500; margin-top: 44px; color: var(--acento); letter-spacing: .04em; }
+.grafico { margin-top: 50px; width: 880px; height: 470px; }
+.cta { display: inline-block; margin-top: 56px; font-size: 38px; font-weight: 700; padding: 22px 40px; border-radius: 999px; background: var(--acento); color: var(--sobre-acento); align-self: flex-start; }
+.arraste { position: absolute; right: 100px; bottom: 70px; font-size: 30px; font-weight: 500; color: var(--suave); letter-spacing: .04em; }
+.rodape { position: absolute; left: 100px; right: 100px; bottom: 64px; display: flex; justify-content: space-between; align-items: center; font-size: 28px; font-weight: 500; color: var(--suave); }
+.rodape .marca { display: flex; align-items: center; gap: 16px; color: var(--tinta); }
+.rodape img { width: 52px; height: 52px; border-radius: 50%; }
+.aviso { position: absolute; left: 100px; right: 100px; bottom: 120px; font-size: 24px; color: var(--suave); opacity: .8; }
+.destaque { color: var(--acento); }
+.marca-texto { background: linear-gradient(transparent 58%, var(--marca) 58%); padding: 0 .06em; }
+
+/* ---------- @unbrokenmindset.co: preto, creme e ouro (kintsugi) ---------- */
+.unbroken { --fundo: #0B0B0C; --tinta: #F4F1EA; --suave: #A9A49A; --acento: #E7B14C; --sobre-acento: #0B0B0C; --marca: rgba(231,177,76,.35);
+  background: radial-gradient(120% 80% at 50% 30%, #1B1B1E 0%, #0B0B0C 70%); }
+.unbroken::after { /* fio de ouro decorativo */
+  content: ""; position: absolute; top: 0; right: 150px; width: 6px; height: 260px;
+  background: linear-gradient(#E7B14C00, #E7B14C); clip-path: polygon(0 0,100% 0,100% 40%,60% 55%,100% 70%,100% 100%,0 100%,0 70%,40% 55%,0 40%);
+}
+.unbroken .titulo { font-size: 100px; text-transform: none; }
+
+/* ---------- @mercadodeformafacil: verde-escuro, branco, verde-neon ---------- */
+.mercado { --fundo: #072019; --tinta: #FFFFFF; --suave: #A7C4B9; --acento: #2BE38D; --sobre-acento: #04130F; --marca: rgba(43,227,141,.35);
+  background: linear-gradient(180deg, #0B2A22 0%, #04130F 100%); }
+.mercado::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(#ffffff08 2px, transparent 2px); background-size: 100% 135px; }
+
+/* ---------- @agentscreation: índigo, ciano→roxo neon ---------- */
+.agents { --fundo: #08061C; --tinta: #F3F1FF; --suave: #A9A6D6; --acento: #22E1FF; --sobre-acento: #08061C; --marca: rgba(139,92,255,.45);
+  background: radial-gradient(110% 80% at 30% 20%, #1D1450 0%, #08061C 65%); }
+.agents .kicker { font-family: "DejaVu Sans Mono", Menlo, monospace; letter-spacing: .06em; }
+.agents .num { background: linear-gradient(135deg, #22E1FF, #8B5CFF); -webkit-background-clip: text; color: transparent; }
+.agents .cta { background: linear-gradient(135deg, #22E1FF, #8B5CFF); color: #08061C; }
+.agents .lista li::before { background: linear-gradient(135deg, #22E1FF, #8B5CFF); border-radius: 50%; }
+.codigo { margin-top: 44px; font-family: "DejaVu Sans Mono", Menlo, monospace; font-size: 32px; line-height: 1.5;
+  background: #00000066; border: 2px solid #8B5CFF55; border-radius: 22px; padding: 34px 40px; color: #D9D5FF; white-space: pre-wrap; }
+
+/* capa: título maior para parar o scroll */
+.capa .titulo, .capa .titulo.medio { font-size: 120px; line-height: 1.0; }
+.capa .kicker { font-size: 34px; }
+.capa .citacao { font-size: 92px; }
