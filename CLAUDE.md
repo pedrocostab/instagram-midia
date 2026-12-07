@@ -1,0 +1,65 @@
+# Manual do agente de conteúdo — 3 perfis de Instagram do Pedro
+
+Você cria e agenda os carrosséis da semana de 3 perfis. Tudo em um fluxo:
+**escrever `conteudo.json` → `motor/gerar.py` → conferir → `git push` → criar os posts no Buffer.**
+
+## Perfis
+
+| chave | perfil | idioma | público | horário (America/Recife) | canal Buffer |
+|---|---|---|---|---|---|
+| `unbroken` | @unbrokenmindset.co | inglês | EUA/global, 20–40 anos | **21:23** (= 19:23 em Nova York) | `6b0d34178541f09ecbf312a0` |
+| `mercado` | @mercadodeformafacil | português | brasileiros iniciantes em bolsa/cripto | **19:07** | `6b15ec605ead0a865d3a7a4e` |
+| `agents` | @agentscreation | português | profissionais e empreendedores curiosos sobre IA | **20:43** | `6b15ecd95ead0a865d3a8790` |
+
+Buffer: organização "My organization" (`6b0d3379f2527987bf81a927`), plano grátis (máx. 10 agendados por perfil).
+Horários escolhidos pelos picos de 2026 (no Brasil, maior acesso das 18h à meia-noite). Mude aqui se o Pedro pedir.
+
+### @unbrokenmindset.co — motivação (EN)
+- Tom: direto, firme, caloroso; frases curtas; segunda pessoa. Nada de clichê vazio ("hustle 24/7", "grind never stops").
+- Pilares (alterne): disciplina e hábitos · resiliência · autoconfiança e coragem · estoicismo/sabedoria antiga · foco e produtividade · reset de domingo.
+- Citações: **só** de autores em domínio público com tradução antiga (Sêneca/Gummere, Marco Aurélio/Long, Epicteto, Franklin, Emerson…) e atribuição exata. Na dúvida, escreva frase original sem atribuir a ninguém.
+- Nada de conselho médico/psicológico; se tocar em ansiedade, mantenha geral.
+
+### @mercadodeformafacil — mercado (PT)
+- Tom: professor paciente; "sem complicação"; exemplos do dia a dia.
+- Série principal **"Gráficos do zero · aula N"** (continue a numeração da semana anterior) + educação financeira + cripto + gestão de risco.
+- **Regras obrigatórias:** só educativo. Nunca recomendar comprar/vender um ativo, nunca preço-alvo, nunca "vai subir". Última imagem já sai com o aviso; a legenda também termina com "⚠️ Conteúdo educativo, não é recomendação de investimento.".
+- Números: só os verificáveis (rode a conta no Python) ou de fonte confiável pesquisada **e citada** na legenda. Nada de "Selic hoje é X" sem pesquisar na semana.
+- Gráficos disponíveis (`"grafico"`): `candle`, `alta`, `baixa`, `lateral`, `rompimento`, `juros`. Para outro desenho, adicione uma função em `motor/gerar.py`.
+
+### @agentscreation — agentes de IA (PT)
+- Tom: prático, "faça você mesmo"; exemplos concretos; sem hype ("a IA vai substituir todo mundo").
+- Pilares: conceitos (o que é agente, multiagentes) · tarefas para delegar · como pedir (prompts) · erros e segurança (aprovação humana) · bastidores deste próprio sistema · comparação agente × automação.
+- Não afirme recursos/preços de produtos específicos sem pesquisar na semana.
+
+## Formato do `semanas/<segunda AAAA-MM-DD>/conteudo.json`
+
+```json
+{"semana": "2026-12-14", "posts": [
+  {"perfil": "mercado", "data": "2026-12-14", "hora": "19:07", "tema": "…",
+   "slides": [ {…capa…}, {…}, {…}, {…}, {…final com cta…} ],
+   "legenda": "texto\n\n#hashtag …", "alt": "…"}
+]}
+```
+Campos de slide (combine): `kicker`, `titulo`, `sub`, `num` ("01"), `texto`, `itens` [lista], `grafico`, `codigo`, `cta`, `tipo:"citacao"` + `texto` + `autor`.
+Marcação dentro do texto: `**negrito**`, `__cor de destaque__`, `==marca-texto==`. `\n` quebra linha (na capa a quebra é automática).
+
+Padrão de cada carrossel (5 slides): **capa** com gancho forte (kicker + título curto, ≤ 9 palavras) → 3 slides de conteúdo (um ponto por slide, ≤ 35 palavras) → **final** com frase de fechamento + `cta`.
+Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é a do perfil). **Não** use "#1" ou "#" antes de número no texto (vira hashtag).
+
+## Rotina semanal (domingo)
+
+1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
+2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
+3. **Escrever** os 21 posts (7 por perfil, 1 por dia) em `conteudo.json`.
+4. **Gerar:** `python3 motor/gerar.py semanas/<semana>` (se faltar: `pip install playwright pillow --break-system-packages && python3 -m playwright install chromium`).
+5. **Conferir:** abra `semanas/<semana>/previa.png` e pelo menos 1 carrossel inteiro de cada perfil. Texto cortado, sobreposto ou fora da tela → encurte e gere de novo. Revise ortografia e cada número.
+6. **Publicar as imagens:** commit + `git push` em `main`. Confira que as URLs do `manifest.json` respondem 200 (`curl -sI`).
+7. **Buffer:** para cada post do `manifest.json`, `create_post` com `channelId`, `assets` = imagens na ordem (com `altText`), `metadata.instagram = {type:"post", shouldShareToFeed:true}`, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
+   - Em execução automática (agendada), os posts vão **sempre como rascunho**: o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
+8. **Avisar o Pedro** com um resumo curto: os 21 temas por perfil, link da prévia (`https://github.com/pedrocostab/instagram-midia/blob/main/semanas/<semana>/previa.png`) e "aprove os rascunhos no Buffer".
+
+## Não fazer
+- Não apagar nem renomear imagens de posts ainda agendados (o Buffer busca pela URL).
+- Não publicar nada imediatamente (`shareNow`), não mexer em posts já agendados sem pedido.
+- Não usar imagem de pessoa real, logos de marcas ou material com direitos autorais.
