@@ -60,6 +60,7 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 8. **Avisar o Pedro** com um resumo curto: os 21 temas por perfil, link da prévia (`https://github.com/pedrocostab/instagram-midia/blob/main/semanas/<semana>/previa.png`) e "aprove os rascunhos no Buffer".
 
 ## Não fazer
+- **Nunca sobrescrever um arquivo já enviado** com o mesmo nome: o raw.githubusercontent.com guarda cache de 5 min e o Buffer pega a versão velha. Corrigiu? Salve com nome novo (`-v2`, `-v3`).
 - Não apagar nem renomear imagens de posts ainda agendados (o Buffer busca pela URL).
 - Não publicar nada imediatamente (`shareNow`), não mexer em posts já agendados sem pedido.
 - Não usar imagem de pessoa real, logos de marcas ou material com direitos autorais.
