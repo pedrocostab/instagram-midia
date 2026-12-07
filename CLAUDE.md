@@ -47,6 +47,10 @@ Marcação dentro do texto: `**negrito**`, `__cor de destaque__`, `==marca-texto
 Padrão de cada carrossel (5 slides): **capa** com gancho forte (kicker + título curto, ≤ 9 palavras) → 3 slides de conteúdo (um ponto por slide, ≤ 35 palavras) → **final** com frase de fechamento + `cta`.
 Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é a do perfil). **Não** use "#1" ou "#" antes de número no texto (vira hashtag).
 
+## Capas (sempre chamativas)
+- **Carrossel:** o slide 1 é a capa: kicker de emoção + título curto (≤ 9 palavras) com uma palavra em `__destaque__` ou `==marca-texto==`; prefira pergunta, número ou contraste. É ele que aparece no feed e no grid.
+- **Reels (vídeo):** todo vídeo tem `capa.html` no projeto do estúdio (regras no CLAUDE.md do estúdio). A capa entra nos primeiros 0,5s do MP4; no Buffer publique com `assets: [{video: {url, metadata: {thumbnailOffset: 200}}}]` e `metadata.instagram = {type: "reel", shouldShareToFeed: true}`. Suba também a capa em PNG ao lado do vídeo (`reels/<data>/<perfil>-capa.png`).
+
 ## Rotina semanal (domingo)
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
