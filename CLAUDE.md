@@ -51,6 +51,8 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 - **Carrossel:** o slide 1 é a capa: kicker de emoção + título curto (≤ 9 palavras) com uma palavra em `__destaque__` ou `==marca-texto==`; prefira pergunta, número ou contraste. É ele que aparece no feed e no grid.
 - **Reels (vídeo):** todo vídeo tem `capa.html` no projeto do estúdio (regras no CLAUDE.md do estúdio). A capa entra nos primeiros 0,5s do MP4; no Buffer publique com `assets: [{video: {url, metadata: {thumbnailOffset: 200}}}]` e `metadata.instagram = {type: "reel", shouldShareToFeed: true}`. Suba também a capa em PNG ao lado do vídeo (`reels/<data>/<perfil>-capa.png`).
 
+- **Gancho fixo no topo (todo Reels):** o roteiro do vídeo leva `gancho:` (2 linhas, até ~20 caracteres cada, 1 emoji), visível desde o quadro 0, dizendo do que é o vídeo e por que ficar. Regras completas no CLAUDE.md do estúdio.
+
 ## Rotina semanal (domingo)
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
