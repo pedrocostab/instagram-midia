@@ -18,3 +18,5 @@ section.cena{padding-bottom:440px}
 .cit{font-family:var(--fonte-serifa);font-style:italic;font-weight:500;font-size:80px;line-height:1.18}
 section.cena .texto b{color:var(--tinta)}
 .lista .item b{color:#22E1FF}
+
+.lista.longa{gap:16px}.lista.longa .item{font-size:44px;padding:20px 32px}

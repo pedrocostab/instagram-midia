@@ -210,3 +210,7 @@ section.cena.foto > :not(.foto-cheia):not(.degrade):not(.flash) { position: rela
 
 #gancho.longo span{font-size:60px}
 #palco.gancho-longo section.cena{padding-top:620px}
+
+/* conteúdo alto nunca sobe por baixo do gancho */
+#palco.com-gancho section.cena{justify-content:safe center}
+#palco.com-gancho .grafico{height:400px}

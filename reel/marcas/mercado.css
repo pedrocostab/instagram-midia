@@ -24,3 +24,5 @@ section.cena{padding-bottom:440px}
 section.cena .texto b{color:var(--tinta)}
 .lista .item{background:#0E3A2E;color:#fff}
 .lista .item b{color:#2BE38D}
+
+.lista.longa{gap:16px}.lista.longa .item{font-size:44px;padding:20px 32px}

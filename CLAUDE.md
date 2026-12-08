@@ -1,7 +1,9 @@
 # Manual do agente de conteúdo — 3 perfis de Instagram do Pedro
 
-Você cria e agenda os carrosséis da semana de 3 perfis. Tudo em um fluxo:
-**escrever `conteudo.json` → `motor/gerar.py` → conferir → `git push` → criar os posts no Buffer.**
+Você cria e agenda os **Reels** da semana de 3 perfis (desde 08/12/2026 o formato padrão é **Reels**, não carrossel). Fluxo:
+**escrever `conteudo.json` → `reel/reel.py` → conferir → `git push` → criar os posts no Buffer.**
+
+O `conteudo.json` continua no formato de "slides": cada slide vira uma cena do Reels (o título do slide 1 vira o **gancho fixo no topo**, a cena 1 mostra ícone + kicker, a última cena traz o @ do perfil e a chamada). `reel/reel.py` gera roteiro, cenas, capa, trilha da marca (sintetizada, `reel/trilhas/`) e renderiza ~30–40s por vídeo (≈2 min de render cada). Carrossel (`motor/gerar.py`) só se o Pedro pedir.
 
 ## Perfis
 
@@ -58,10 +60,11 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
 3. **Escrever** os 21 posts (7 por perfil, 1 por dia) em `conteudo.json`.
-4. **Gerar:** `python3 motor/gerar.py semanas/<semana>` (se faltar: `pip install playwright pillow --break-system-packages && python3 -m playwright install chromium`).
-5. **Conferir:** abra `semanas/<semana>/previa.png` e pelo menos 1 carrossel inteiro de cada perfil. Texto cortado, sobreposto ou fora da tela → encurte e gere de novo. Revise ortografia e cada número.
-6. **Publicar as imagens:** commit + `git push` em `main`. Confira que as URLs do `manifest.json` respondem 200 (`curl -sI`).
-7. **Buffer:** para cada post do `manifest.json`, `create_post` com `channelId`, `assets` = imagens na ordem (com `altText`), `metadata.instagram = {type:"post", shouldShareToFeed:true}`, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
+4. **Gerar os Reels:** `python3 reel/reel.py semanas/<semana>` (se faltar: `pip install playwright pillow librosa --break-system-packages && python3 -m playwright install chromium`; ffmpeg precisa existir). Em máquina com 2+ núcleos, rode 2 processos em paralelo dividindo com `--so perfil:data …`.
+   - Títulos do slide 1 curtos (≤ 40 caracteres) para o gancho caber em 2 linhas.
+5. **Conferir:** para pelo menos 1 vídeo de cada perfil, `python3 reel/engine/render.py reel/projetos/<perfil>-<data> --quadros` e abra `build/quadros.png` e `build/capa.png`. Texto cortado, colisão com o gancho ou cena parada → ajuste o `conteudo.json` e gere de novo (o arquivo sai com nome novo `-v2`, nunca sobrescreve).
+6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `semanas/<semana>/reels.json` respondem 200.
+7. **Buffer:** para cada post de `reels.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: 200, title: tema}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
    - Em execução automática (agendada), os posts vão **sempre como rascunho**: o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
 8. **Avisar o Pedro** com um resumo curto: os 21 temas por perfil, link da prévia (`https://github.com/pedrocostab/instagram-midia/blob/main/semanas/<semana>/previa.png`) e "aprove os rascunhos no Buffer".
 

@@ -78,6 +78,9 @@ def fala_do_slide(s):
     partes += s.get("itens", [])
     if s.get("tipo") == "citacao":
         partes = [s.get("texto", ""), s.get("autor", "")]
+    if s.get("codigo"):   # tempo de leitura do código (≈ 1 palavra falada a cada 2 do bloco)
+        palavras = re.sub(r"[^\wÀ-ú ]", " ", s["codigo"]).split()
+        partes.append(" ".join(palavras[: max(4, len(palavras) // 2)]))
     if s.get("cta"):
         partes.append(s["cta"])
     t = ". ".join(limpa(p).rstrip(".") for p in partes if limpa(p))
@@ -110,7 +113,7 @@ def cena_html(s, idx, total, cfg, perfil, fala):
             if s.get(k):
                 out.append(f'<div class="texto" data-anim="sobe" data-em="{ancora(s[k], fala)}">{marca(s[k])}</div>')
         if s.get("itens"):
-            out.append('<div class="lista">')
+            out.append('<div class="lista">' if len(s["itens"]) <= 4 else '<div class="lista longa">')
             for it in s["itens"]:
                 out.append(f'<div class="item" data-anim="esquerda" data-em="{ancora(it, fala)}">{marca(it)}</div>')
             out.append("</div>")
@@ -184,7 +187,7 @@ def main():
         rot = ["---", f"titulo: {post.get('tema','')}", f"gancho: {gancho_de(capa.get('titulo') or post.get('tema',''), EMOJI[perfil])}", "---", ""]
         falas = []
         for i, s in enumerate(slides):
-            f = fala_do_slide(s) if i else (limpa(s.get("titulo", "")) + ".")
+            f = fala_do_slide(s) if (i or s.get("tipo") == "citacao" or not s.get("titulo")) else (limpa(s.get("titulo", "")) + ".")
             falas.append(f)
             rot += [f"## C{i+1:02d} · slide {i+1}", f"FALA: {f}", "PAUSA: 0.5" if i < len(slides) - 1 else "PAUSA: 2.0", ""]
         (proj / "roteiro.md").write_text("\n".join(rot), encoding="utf-8")
