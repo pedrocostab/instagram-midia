@@ -1,0 +1,20 @@
+:root{--fundo:#08061C;--fundo-escuro:#050312;--tinta:#F3F1FF;--tinta-suave:#A9A6D6;--acento:#22E1FF;--acento-2:#8B5CFF;--cor-risco:#8B5CFF;--marca-texto:rgba(139,92,255,.5);--card:#15113A;}
+section.cena{background:radial-gradient(110% 70% at 30% 25%,#1D1450 0%,#08061C 65%);}
+.item{background:#15113A;color:#F3F1FF;box-shadow:0 0 0 2px #8B5CFF55}
+.item .n{background:linear-gradient(135deg,#22E1FF,#8B5CFF);color:#08061C}
+.bolha.eu{background:linear-gradient(135deg,#22E1FF,#8B5CFF);color:#08061C;font-weight:700}
+.avatar{width:260px;height:260px;border-radius:50%;box-shadow:0 0 0 6px #8B5CFF66}
+.mono{font-family:"DejaVu Sans Mono",Menlo,monospace}
+section.cena{padding-bottom:440px}
+.handle{font-size:76px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+/* --- comum aos Reels convertidos de carrossel --- */
+.kk{font-size:40px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.destaque{color:var(--acento)}
+.marca-texto{background:linear-gradient(transparent 58%,var(--marca-texto) 58%);padding:0 .06em}
+.nm{font-size:170px;font-weight:700;line-height:.9;letter-spacing:-.05em;color:var(--acento)}
+.cod{font-family:"DejaVu Sans Mono",Menlo,monospace;font-size:38px;line-height:1.5;text-align:left;white-space:pre-wrap;background:#00000055;border:2px solid #ffffff22;border-radius:22px;padding:30px 36px;max-width:920px}
+.lista .item{font-size:58px}
+.grafico{width:880px;height:470px}
+.cit{font-family:var(--fonte-serifa);font-style:italic;font-weight:500;font-size:80px;line-height:1.18}
+section.cena .texto b{color:var(--tinta)}
+.lista .item b{color:#22E1FF}

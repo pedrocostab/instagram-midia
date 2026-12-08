@@ -1,0 +1,17 @@
+:root{--fundo:#0B0B0C;--fundo-escuro:#000;--tinta:#F4F1EA;--tinta-suave:#A9A49A;--acento:#E7B14C;--acento-2:#E7B14C;--cor-risco:#E7B14C;--marca-texto:rgba(231,177,76,.45);}
+section.cena{background:radial-gradient(120% 70% at 50% 35%,#1E1E22 0%,#0B0B0C 70%);}
+.avatar{width:260px;height:260px;border-radius:50%;box-shadow:0 0 0 6px #E7B14C55}
+section.cena{padding-bottom:440px}
+.handle{font-size:76px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+/* --- comum aos Reels convertidos de carrossel --- */
+.kk{font-size:40px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.destaque{color:var(--acento)}
+.marca-texto{background:linear-gradient(transparent 58%,var(--marca-texto) 58%);padding:0 .06em}
+.nm{font-size:170px;font-weight:700;line-height:.9;letter-spacing:-.05em;color:var(--acento)}
+.cod{font-family:"DejaVu Sans Mono",Menlo,monospace;font-size:38px;line-height:1.5;text-align:left;white-space:pre-wrap;background:#00000055;border:2px solid #ffffff22;border-radius:22px;padding:30px 36px;max-width:920px}
+.lista .item{font-size:58px}
+.grafico{width:880px;height:470px}
+.cit{font-family:var(--fonte-serifa);font-style:italic;font-weight:500;font-size:80px;line-height:1.18}
+section.cena .texto b{color:var(--tinta)}
+.lista .item{background:#1A1A1D;color:#F4F1EA;box-shadow:0 0 0 2px #E7B14C33}
+.lista .item b{color:#E7B14C}

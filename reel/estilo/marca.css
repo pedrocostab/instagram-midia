@@ -1,0 +1,212 @@
+/* ============================================================
+   MARCA — troque só as variáveis do :root para mudar a cara de
+   todos os vídeos. Componentes abaixo usam apenas essas variáveis.
+   ============================================================ */
+@font-face { font-family: "Poppins"; font-weight: 400; src: url("../../../estilo/fontes/Poppins-Regular.ttf"); }
+@font-face { font-family: "Poppins"; font-weight: 500; src: url("../../../estilo/fontes/Poppins-Medium.ttf"); }
+@font-face { font-family: "Poppins"; font-weight: 700; src: url("../../../estilo/fontes/Poppins-Bold.ttf"); }
+@font-face { font-family: "Lora"; font-style: italic; font-weight: 400 700; src: url("../../../estilo/fontes/Lora-Italic-Variable.ttf"); }
+
+:root {
+  --fundo: #F3ECE2;          /* creme */
+  --fundo-escuro: #15161B;
+  --tinta: #17181D;          /* texto principal */
+  --tinta-suave: #6B6760;
+  --tinta-clara: #FBF8F3;    /* texto sobre fundo escuro */
+  --acento: #2F5BFF;         /* azul da marca */
+  --acento-2: #FF5A36;       /* laranja: alertas, "errado" */
+  --cor-risco: #E5352B;      /* traço que risca palavras */
+  --marca-texto: #FFD84D;    /* marca-texto amarelo */
+  --card: #FFFFFF;
+  --sombra: 0 24px 60px rgba(23, 24, 29, .14);
+  --fonte: "Poppins", "Inter", system-ui, sans-serif;
+  --fonte-serifa: "Lora", Georgia, serif;
+  --raio: 36px;
+  /* legenda */
+  --leg-tamanho: 74px;
+  --leg-cor: var(--tinta);
+  --leg-ativa-fundo: var(--acento);
+  --leg-ativa-cor: #fff;
+  --leg-topo: 68%;           /* altura da legenda na tela */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #000; }
+#palco {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background: var(--fundo); font-family: var(--fonte); color: var(--tinta);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- cena: área útil respeita a zona segura do Reels ---------- */
+section.cena {
+  position: absolute; inset: 0; visibility: hidden;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 48px; text-align: center;
+  padding: 260px 90px 640px;           /* topo / laterais / base livre p/ legenda + UI do Instagram */
+  background: var(--fundo); transform-origin: 50% 40%;
+}
+section.cena.escuro { background: var(--fundo-escuro); color: var(--tinta-clara); }
+section.cena.azul { background: var(--acento); color: #fff; }
+section.cena.cheia { padding-bottom: 420px; } /* use quando a legenda estiver oculta */
+section.cena > .flash { position: absolute; inset: 0; background: #fff; pointer-events: none; }
+
+[data-anim], [data-pulsa], [data-sai] { will-change: transform, opacity; }
+[data-anim] { display: inline-block; }
+div[data-anim], p[data-anim] { display: block; }
+
+/* ---------- tipografia ---------- */
+.titulo { font-size: 128px; font-weight: 700; line-height: 1.02; letter-spacing: -0.03em; }
+.titulo-g { font-size: 168px; font-weight: 700; line-height: .98; letter-spacing: -0.04em; }
+.texto { font-size: 74px; font-weight: 500; line-height: 1.18; letter-spacing: -0.01em; }
+.pequeno { font-size: 46px; font-weight: 400; line-height: 1.3; color: var(--tinta-suave); }
+.escuro .pequeno { color: #A9A6A0; }
+.serifa { font-family: var(--fonte-serifa); font-style: italic; font-weight: 500; letter-spacing: -0.01em; }
+.acento { color: var(--acento); }
+.alerta { color: var(--acento-2); }
+.numero { font-size: 260px; font-weight: 700; line-height: 1; letter-spacing: -0.05em; color: var(--acento); }
+.etiqueta {
+  display: inline-block; font-size: 36px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  padding: 14px 30px; border-radius: 999px; background: var(--tinta); color: var(--fundo);
+}
+.etiqueta.azul { background: var(--acento); color: #fff; }
+.icone { font-size: 190px; line-height: 1; }
+
+/* ---------- blocos ---------- */
+.pilha { display: flex; flex-direction: column; align-items: center; gap: 32px; }
+.linha { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 36px; flex-wrap: wrap; }
+.esq { align-items: flex-start; text-align: left; }
+.card {
+  background: var(--card); border-radius: var(--raio); box-shadow: var(--sombra);
+  padding: 56px 64px; color: var(--tinta);
+}
+.lista { display: flex; flex-direction: column; gap: 30px; align-items: stretch; width: 100%; }
+.item {
+  display: flex !important; align-items: center; gap: 34px; text-align: left;
+  background: var(--card); border-radius: 28px; box-shadow: var(--sombra);
+  padding: 38px 48px; font-size: 62px; font-weight: 500; color: var(--tinta);
+}
+.item .n {
+  flex: none; width: 92px; height: 92px; border-radius: 50%; background: var(--acento); color: #fff;
+  display: grid; place-items: center; font-weight: 700; font-size: 48px;
+}
+.bolha {
+  max-width: 920px; background: var(--card); border-radius: 44px 44px 44px 12px; box-shadow: var(--sombra);
+  padding: 44px 56px; font-size: 62px; font-weight: 500; line-height: 1.25; text-align: left; color: var(--tinta);
+}
+.bolha.eu { border-radius: 44px 44px 12px 44px; background: var(--acento); color: #fff; align-self: flex-end; }
+.seta { font-size: 120px; line-height: 1; color: var(--acento); }
+
+/* ---------- decorações (ligadas por data-risca / data-sublinha / data-marca / data-circula) ---------- */
+[data-risca], [data-sublinha], [data-circula] { position: relative; }
+[data-risca]::after {
+  content: ""; position: absolute; left: -5%; right: -5%; top: 50%; height: .11em; border-radius: 99px;
+  background: var(--cor-risco); transform-origin: left center;
+  transform: translateY(-50%) rotate(-4deg) scaleX(var(--risca, 0));
+}
+[data-sublinha]::before {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -.06em; height: .1em; border-radius: 99px;
+  background: var(--acento); transform-origin: left center; transform: scaleX(var(--sublinha, 0));
+}
+[data-marca] {
+  background-image: linear-gradient(var(--marca-texto), var(--marca-texto));
+  background-repeat: no-repeat; background-position: 0 88%;
+  background-size: calc(var(--marca, 0) * 100%) 48%; padding: 0 .08em;
+}
+.circulo {
+  position: absolute; left: -14%; top: -22%; width: 128%; height: 144%; overflow: visible; pointer-events: none;
+}
+.circulo path { fill: none; stroke: var(--acento-2); stroke-width: 9; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+
+/* ---------- legenda (karaokê) ---------- */
+#legenda {
+  position: absolute; left: 50%; top: var(--leg-topo); width: 940px; transform: translateX(-50%);
+  text-align: center; font-size: var(--leg-tamanho); font-weight: 700; line-height: 1.22;
+  letter-spacing: -0.015em; color: var(--leg-cor); z-index: 50; pointer-events: none;
+}
+#legenda span { display: inline-block; padding: 0 .16em; border-radius: .18em; }
+#legenda span.ativa { background: var(--leg-ativa-fundo); color: var(--leg-ativa-cor); }
+#legenda.sobre-escuro { color: var(--tinta-clara); }
+#legenda.sobre-azul { color: #fff; }
+#legenda.sobre-azul span.ativa { background: #fff; color: var(--acento); }
+
+/* ============================================================
+   FOTOS / IMAGENS GERADAS (formatos com IA de imagem)
+   <section class="cena foto" data-camera="kenburns">
+     <img class="foto-cheia" src="assets/c01.png">
+     <div class="degrade"></div>
+     ...texto por cima...
+   ============================================================ */
+section.cena.foto { background: #000; color: #fff; justify-content: flex-start; padding-top: 380px; } /* texto em cima, personagem livre no meio */
+section.cena.foto.centro { justify-content: center; padding-top: 260px; }
+.foto-cheia {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  z-index: 0; transform-origin: 50% 45%;
+}
+.degrade {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 52%, rgba(0,0,0,.6) 100%);
+}
+section.cena.foto > :not(.foto-cheia):not(.degrade):not(.flash) { position: relative; z-index: 2; }
+.foto .titulo, .foto .titulo-g, .foto .texto, .sombra-texto { text-shadow: 0 4px 24px rgba(0,0,0,.55), 0 2px 4px rgba(0,0,0,.5); }
+#legenda.sobre-foto { color: #fff; text-shadow: 0 3px 0 #000, 0 0 18px rgba(0,0,0,.8); -webkit-text-stroke: 2px #000; paint-order: stroke fill; }
+#legenda.sobre-foto span.ativa { background: var(--marca-texto); color: #000; text-shadow: none; -webkit-text-stroke: 0; }
+
+/* rótulo de capítulo no topo: "MINUTO 5", "NERVO TIBIAL", "DIA 1" */
+.capitulo {
+  position: absolute !important; top: 250px; left: 0; right: 0; margin: 0 auto; width: fit-content;
+  font-size: 40px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap;
+  padding: 14px 30px; border-radius: 14px; background: rgba(0,0,0,.55); color: #fff; z-index: 3;
+}
+/* quem está falando (novelas, diálogos) */
+.quem {
+  display: inline-block; font-size: 38px; font-weight: 700; padding: 10px 26px; border-radius: 999px;
+  background: var(--marca-texto); color: #000; letter-spacing: .02em;
+}
+/* caixa de valor que vai somando (obra, orçamento, prejuízo) */
+.placar {
+  position: absolute !important; top: 240px; left: 0; right: 0; margin: 0 auto; width: fit-content; z-index: 3;
+  background: var(--marca-texto); color: #000; border: 6px solid #000; border-radius: 26px;
+  padding: 18px 44px 22px; text-align: center; box-shadow: 0 14px 0 rgba(0,0,0,.35);
+}
+.placar small { display: block; font-size: 30px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.placar b { display: block; font-size: 104px; line-height: 1; letter-spacing: -.03em; }
+/* card de post de rede social (notícia, print) */
+.post {
+  width: 900px; background: #fff; color: #0f1419; border-radius: 30px; padding: 40px 44px; text-align: left;
+  box-shadow: var(--sombra); font-size: 46px; line-height: 1.3;
+}
+.post .autor { display: flex; align-items: center; gap: 22px; margin-bottom: 22px; font-size: 36px; }
+.post .avatar { width: 84px; height: 84px; border-radius: 50%; background: var(--acento); display: grid; place-items: center; color: #fff; font-weight: 700; }
+.post .autor b { display: block; } .post .autor span { color: #536471; }
+/* selo de transparência: obrigatório em imagens de pessoas/fatos gerados */
+.selo-ia {
+  position: absolute !important; top: 60px; right: 60px; z-index: 4; font-size: 26px; font-weight: 700;
+  padding: 8px 18px; border-radius: 10px; background: rgba(0,0,0,.6); color: #fff; letter-spacing: .06em;
+}
+/* texto cinético: palavra única gigante e blocos monoespaçados */
+.gigante { font-size: 230px; font-weight: 700; line-height: .92; letter-spacing: -.05em; }
+.mono { font-family: "SF Mono", Menlo, "DejaVu Sans Mono", monospace; letter-spacing: 0; }
+
+
+/* ============================================================
+   GANCHO — título fixo no topo, visível desde o quadro 0.
+   roteiro.md: gancho: TRUQUE "SUJO" PARA TER|MUITOS CLIENTES 🔥   ( | = quebra de linha)
+   ============================================================ */
+#gancho {
+  position: absolute; top: 250px; left: 50%; transform: translateX(-50%); z-index: 60;
+  width: 980px; display: flex; flex-direction: column; align-items: center; gap: 0; pointer-events: none;
+  transform-origin: 50% 0;
+}
+#gancho span {
+  display: block; background: #000; color: #fff; font-family: var(--fonte); font-weight: 700;
+  font-size: 74px; line-height: 1.08; letter-spacing: -.01em; text-transform: uppercase; text-align: center;
+  padding: 14px 30px 16px; border-radius: 22px; margin-top: -10px; box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+#gancho span:first-child { margin-top: 0; }
+/* com gancho, o conteúdo das cenas desce para não colidir */
+#palco.com-gancho section.cena { padding-top: 560px; }
+#palco.com-gancho section.cena.foto { padding-top: 600px; }
+
+#gancho.longo span{font-size:60px}
+#palco.gancho-longo section.cena{padding-top:620px}

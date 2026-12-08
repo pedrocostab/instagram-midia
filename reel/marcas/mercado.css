@@ -1,0 +1,26 @@
+:root{--fundo:#072019;--fundo-escuro:#04130F;--tinta:#FFFFFF;--tinta-suave:#A7C4B9;--acento:#2BE38D;--acento-2:#FF5A5A;--cor-risco:#FF5A5A;--marca-texto:rgba(43,227,141,.4);}
+section.cena{background:linear-gradient(180deg,#0B2A22 0%,#04130F 100%);}
+.cd{position:relative;width:170px;height:560px;flex:none}
+.cd .pv{position:absolute;left:79px;width:12px;top:0;bottom:0;border-radius:6px;background:var(--c)}
+.cd .cp{position:absolute;left:0;right:0;top:130px;bottom:130px;border-radius:18px;background:var(--c)}
+.cd.longo .cp{top:250px;bottom:150px}
+.verde{--c:#2BE38D}.vermelho{--c:#FF5A5A}
+.rotulos{display:flex;flex-direction:column;justify-content:space-between;height:440px;align-items:flex-start;text-align:left}
+.rot{font-size:44px;font-weight:700;color:#fff}.rot small{display:block;font-size:30px;font-weight:500;color:var(--tinta-suave)}
+.avatar{width:260px;height:260px;border-radius:50%;box-shadow:0 0 0 6px #2BE38D55}
+section.cena{padding-bottom:440px}
+.handle{font-size:76px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.rot{font-size:64px}.rot small{font-size:40px}
+.rotulos{height:470px}
+/* --- comum aos Reels convertidos de carrossel --- */
+.kk{font-size:40px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.destaque{color:var(--acento)}
+.marca-texto{background:linear-gradient(transparent 58%,var(--marca-texto) 58%);padding:0 .06em}
+.nm{font-size:170px;font-weight:700;line-height:.9;letter-spacing:-.05em;color:var(--acento)}
+.cod{font-family:"DejaVu Sans Mono",Menlo,monospace;font-size:38px;line-height:1.5;text-align:left;white-space:pre-wrap;background:#00000055;border:2px solid #ffffff22;border-radius:22px;padding:30px 36px;max-width:920px}
+.lista .item{font-size:58px}
+.grafico{width:880px;height:470px}
+.cit{font-family:var(--fonte-serifa);font-style:italic;font-weight:500;font-size:80px;line-height:1.18}
+section.cena .texto b{color:var(--tinta)}
+.lista .item{background:#0E3A2E;color:#fff}
+.lista .item b{color:#2BE38D}
