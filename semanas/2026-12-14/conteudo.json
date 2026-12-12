@@ -1,0 +1,331 @@
+{"semana": "2026-12-14", "formato": "narrado", "posts": [
+
+{"perfil": "mercado", "data": "2026-12-14", "hora": "19:07", "tema": "Uma tulipa pelo preço de uma casa",
+ "gancho": "UMA FLOR PELO 🌷|PREÇO DE UMA CASA",
+ "capa": {"kicker": "Holanda, 1637", "titulo": "Uma flor pelo preço de uma __casa__"},
+ "cenas": [
+  {"fala": "Em 1637, um lote de bulbos de tulipa foi vendido pelo preço de uma casa.", "emoji": "🌷", "tela": "1637"},
+  {"fala": "Isso aconteceu numa taverna de Amsterdã, num leilão.", "emoji": "🍺", "tela": "Leilão na __taverna__"},
+  {"fala": "O preço da tulipa vinha subindo havia meses.", "grafico": "alta"},
+  {"fala": "E todo mundo comprava pensando: alguém vai pagar mais caro amanhã.", "tela": "\"Alguém paga mais __amanhã__\""},
+  {"fala": "Só que, dias depois, ninguém quis pagar.", "grafico": "baixa"},
+  {"fala": "O comprador tentou desfazer o negócio. Os preços despencaram.", "emoji": "📉", "tela": "Ninguém quis __pagar__"},
+  {"fala": "Os historiadores dizem que o estrago foi menor do que a lenda conta.", "tela": "Menor do que a __lenda__"},
+  {"fala": "Mas a lição ficou: preço é o que você paga. Valor é outra coisa.", "tela": "Preço ≠ __valor__"},
+  {"fala": "Segue pra próxima história do mercado.", "tela": ""}
+ ],
+ "legenda": "A primeira bolha famosa da história foi de flores. 🌷\n\nVocê já comprou algo só porque estava todo mundo comprando?\n\nFontes: Anne Goldgar, \"Tulipmania\" (2007) e History Today (2018).\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#historiadomercado #bolha #educacaofinanceira #investimentos #mercadodeformafacil",
+ "alt": "Vídeo narrado sobre a mania das tulipas na Holanda em 1637."},
+
+{"perfil": "agents", "data": "2026-12-14", "hora": "20:43", "tema": "Você está usando IA errado",
+ "gancho": "VOCÊ ESTÁ USANDO 🤖|IA DO JEITO ERRADO",
+ "capa": {"kicker": "90% faz isso", "titulo": "Você usa IA do jeito __errado__"},
+ "cenas": [
+  {"fala": "Você está usando IA do jeito errado.", "emoji": "🤖", "tela": "Do jeito __errado__"},
+  {"fala": "Você faz uma pergunta, lê a resposta e faz o resto sozinho.", "emoji": "🙋", "tela": "Pergunta → resposta → __você__ faz"},
+  {"fala": "Isso é usar um agente como se fosse o Google.", "tela": "IA ≠ __Google__"},
+  {"fala": "O certo é entregar a tarefa inteira.", "tela": "Entregue a __tarefa__"},
+  {"fala": "Em vez de perguntar como escrever um e-mail,", "tela": "❌ \"Como escrevo...\""},
+  {"fala": "peça: leia esses três e-mails, responda no meu tom e me mostre antes de enviar.", "tela": "✅ \"Leia, responda, me __mostre__\""},
+  {"fala": "Você vira o chefe que aprova. Não o estagiário que digita.", "emoji": "👔", "tela": "Você __aprova__"},
+  {"fala": "Salva esse vídeo e testa hoje.", "tela": ""}
+ ],
+ "legenda": "Pare de perguntar. Comece a delegar. 🤖\n\nQual tarefa você entregaria primeiro para um agente?\n\n#inteligenciaartificial #agentesdeia #produtividade #ia #agentscreation",
+ "alt": "Vídeo narrado explicando a diferença entre perguntar e delegar tarefas a um agente de IA."},
+
+{"perfil": "unbroken", "data": "2026-12-14", "hora": "21:23", "tema": "The emperor's secret journal",
+ "gancho": "THE MOST POWERFUL|MAN ON EARTH 🏛️",
+ "capa": {"kicker": "180 AD", "titulo": "The emperor's __secret__ journal"},
+ "cenas": [
+  {"fala": "The most powerful man on Earth kept a secret journal.", "emoji": "🏛️", "tela": "A __secret__ journal"},
+  {"fala": "Marcus Aurelius ruled the Roman Empire.", "tela": "Emperor of __Rome__"},
+  {"fala": "Wars. Plague. Betrayal.", "emoji": "⚔️", "itens": ["Wars", "Plague", "Betrayal"]},
+  {"fala": "And between battles, he wrote notes to himself. Not to be published. Just to stay steady.", "emoji": "📜", "tela": "Notes to __himself__"},
+  {"fala": "He reminded himself to be patient with difficult people.", "tela": "Be __patient__"},
+  {"fala": "To stop worrying about what he couldn't control.", "tela": "Control what you __can__"},
+  {"fala": "Today we call those notes Meditations.", "tela": "__Meditations__"},
+  {"fala": "If an emperor needed reminders, so do you. Start your own tonight.", "tela": "Start __tonight__"}
+ ],
+ "legenda": "Even emperors needed reminders. 📜\n\nWhat would you write to yourself tonight?\n\n#stoicism #marcusaurelius #meditations #mindset #unbrokenmindset",
+ "alt": "Narrated video about Marcus Aurelius writing Meditations as private notes."},
+
+{"perfil": "mercado", "data": "2026-12-15", "hora": "19:07", "tema": "A pizza mais cara da história",
+ "gancho": "A PIZZA MAIS CARA 🍕|DA HISTÓRIA",
+ "capa": {"kicker": "22 de maio de 2010", "titulo": "A pizza de __1 bilhão__ de dólares"},
+ "cenas": [
+  {"fala": "Essa é a pizza mais cara da história.", "emoji": "🍕", "tela": "A mais __cara__"},
+  {"fala": "Em maio de 2010, um programador da Flórida ofereceu dez mil bitcoins por duas pizzas.", "num": "10.000", "rotulo": "bitcoins por 2 pizzas"},
+  {"fala": "Na época, isso valia uns quarenta dólares.", "num": "US$ 41", "rotulo": "em 2010"},
+  {"fala": "Alguém aceitou, pediu as pizzas e ficou com os bitcoins.", "emoji": "🤝"},
+  {"fala": "Foi a primeira compra conhecida de algo físico com bitcoin.", "tela": "A primeira __compra__"},
+  {"fala": "Em 2025, com o bitcoin em recorde, esses dez mil passaram de um bilhão de dólares.", "num": "US$ 1 bi", "rotulo": "em 2025"},
+  {"fala": "Ele se arrepende? Diz que não. Alguém precisava testar.", "tela": "Alguém precisava __testar__"},
+  {"fala": "E todo dia vinte e dois de maio virou o Dia da Pizza do Bitcoin. Segue pra mais.", "emoji": "🎉", "tela": ""}
+ ],
+ "legenda": "Duas pizzas, 10 mil bitcoins e um recorde. 🍕\n\nVocê teria guardado ou gastado?\n\nFontes: Guinness World Records e Fortune (maio de 2025). Valor em 2025 é histórico, não previsão.\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#bitcoin #cripto #historiadomercado #educacaofinanceira #mercadodeformafacil",
+ "alt": "Vídeo narrado sobre a compra de duas pizzas com 10 mil bitcoins em 2010."},
+
+{"perfil": "agents", "data": "2026-12-15", "hora": "20:43", "tema": "3 tarefas enquanto você dorme",
+ "gancho": "3 TAREFAS QUE 😴|A IA FAZ À NOITE",
+ "capa": {"kicker": "Acorde com tudo pronto", "titulo": "3 tarefas que a IA faz enquanto você __dorme__"},
+ "cenas": [
+  {"fala": "Três tarefas chatas que um agente pode fazer enquanto você dorme.", "emoji": "😴", "num": "3"},
+  {"fala": "Um. Separar seus e-mails.", "num": "1", "tela": "Separar __e-mails__"},
+  {"fala": "Urgente, responder hoje, pode esperar. Você acorda com a caixa organizada.", "itens": ["🔴 Urgente", "🟡 Hoje", "⚪ Pode esperar"]},
+  {"fala": "Dois. Montar o relatório da semana.", "num": "2", "tela": "Relatório da __semana__"},
+  {"fala": "Ele junta os números, resume e deixa um rascunho pra você revisar.", "emoji": "📊"},
+  {"fala": "Três. Pesquisar e comparar.", "num": "3", "tela": "Pesquisar e __comparar__"},
+  {"fala": "Fornecedores, preços, opções. De manhã, uma tabela pronta.", "emoji": "📋"},
+  {"fala": "A regra: ele prepara, você aprova. Comenta qual dessas você quer aprender.", "tela": "Ele prepara. Você __aprova__."}
+ ],
+ "legenda": "Seu turno da noite, sem hora extra. 😴\n\nQual dessas 3 você quer que eu ensine passo a passo?\n\n#agentesdeia #inteligenciaartificial #produtividade #automacao #agentscreation",
+ "alt": "Vídeo narrado com três tarefas que um agente de IA pode preparar durante a noite."},
+
+{"perfil": "unbroken", "data": "2026-12-15", "hora": "21:23", "tema": "Born a slave, free in mind",
+ "gancho": "HE WAS BORN|A SLAVE ⛓️",
+ "capa": {"kicker": "Epictetus", "titulo": "Born a slave. __Free__ in mind."},
+ "cenas": [
+  {"fala": "He was born a slave. He became one of the most quoted thinkers in history.", "emoji": "⛓️", "tela": "Born a __slave__"},
+  {"fala": "His name was Epictetus.", "tela": "__Epictetus__"},
+  {"fala": "He couldn't choose his master. His work. Even his body.", "itens": ["His master", "His work", "His body"]},
+  {"fala": "So he asked a different question.", "tela": "A different __question__"},
+  {"fala": "What is still mine?", "tela": "What is still __mine__?"},
+  {"fala": "His answer: my judgments. My choices. How I respond.", "emoji": "🧠", "tela": "How I __respond__"},
+  {"fala": "Later, he was freed and taught in Greece.", "emoji": "🏛️"},
+  {"fala": "You can lose almost everything. Not that. Follow for more stories like this.", "tela": "Not __that__"}
+ ],
+ "legenda": "Some freedom can't be taken. ⛓️➡️🕊️\n\nWhat's one thing you're choosing to control this week?\n\n#stoicism #epictetus #resilience #mindset #unbrokenmindset",
+ "alt": "Narrated video about Epictetus, born a slave, who focused on what was within his control."},
+
+{"perfil": "mercado", "data": "2026-12-16", "hora": "19:07", "tema": "Gráficos do zero · aula 6 · volume",
+ "gancho": "O DETECTOR DE 🔍|MENTIRA DO GRÁFICO",
+ "capa": {"kicker": "Gráficos do zero · aula 6", "titulo": "O detector de __mentira__ do gráfico"},
+ "cenas": [
+  {"fala": "Todo gráfico tem um detector de mentira. E quase ninguém olha.", "emoji": "🔍", "tela": "Detector de __mentira__"},
+  {"fala": "É o volume. As barrinhas embaixo do preço.", "tela": "__Volume__"},
+  {"fala": "Ele mostra quantas ações trocaram de mão.", "emoji": "🔁"},
+  {"fala": "Preço subindo com volume alto: muita gente participando.", "grafico": "alta", "rotulo": "Sobe + volume alto"},
+  {"fala": "Preço subindo com volume baixo: pouca gente. Desconfie.", "tela": "Volume baixo = __desconfie__"},
+  {"fala": "No rompimento é igual. Sem volume, muitas vezes não se sustenta.", "grafico": "rompimento"},
+  {"fala": "Resumo: o preço conta a história. O volume diz se é verdade.", "tela": "O volume diz se é __verdade__"},
+  {"fala": "Aula sete amanhã? Comenta volume se ficou claro.", "tela": ""}
+ ],
+ "legenda": "Preço conta a história. Volume diz se é verdade. 🔍\n\nGráficos do zero, aula 6. Ficou claro? Comenta \"volume\".\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#analisetecnica #graficos #bolsadevalores #educacaofinanceira #mercadodeformafacil",
+ "alt": "Vídeo narrado explicando o que o volume mostra em um gráfico de preços."},
+
+{"perfil": "agents", "data": "2026-12-16", "hora": "20:43", "tema": "O agente que apagou tudo",
+ "gancho": "O AGENTE QUE ⚠️|APAGOU TUDO",
+ "capa": {"kicker": "Erro de iniciante", "titulo": "O agente que __apagou__ tudo"},
+ "cenas": [
+  {"fala": "Imagina pedir pra IA limpar sua pasta. E ela apagar tudo.", "emoji": "⚠️", "tela": "Apagou __tudo__"},
+  {"fala": "Ela não errou por maldade. Ela fez exatamente o que entendeu.", "tela": "Fez o que __entendeu__"},
+  {"fala": "Limpar, pra você, era organizar. Pra ela, era deletar.", "itens": ["Você: organizar", "IA: deletar"]},
+  {"fala": "Por isso existe uma regra de ouro.", "emoji": "🥇", "tela": "Regra de __ouro__"},
+  {"fala": "Tudo que não dá pra desfazer precisa da sua aprovação.", "tela": "Irreversível = __você aprova__"},
+  {"fala": "Apagar, enviar, pagar, publicar. O agente prepara e para.", "itens": ["🗑️ Apagar", "📤 Enviar", "💳 Pagar", "📢 Publicar"]},
+  {"fala": "Você olha e diz sim. Dez segundos que evitam um desastre.", "emoji": "✅"},
+  {"fala": "Manda esse vídeo pra quem está começando com agentes.", "tela": ""}
+ ],
+ "legenda": "Agente bom prepara. Você aprova. ✅\n\nVocê já deixou uma IA fazer algo sem conferir?\n\n#agentesdeia #segurancadigital #inteligenciaartificial #ia #agentscreation",
+ "alt": "Vídeo narrado sobre a regra de aprovação humana para ações irreversíveis de agentes de IA."},
+
+{"perfil": "unbroken", "data": "2026-12-16", "hora": "21:23", "tema": "Confidence comes after",
+ "gancho": "YOU DON'T NEED|CONFIDENCE 😤",
+ "capa": {"kicker": "Unpopular truth", "titulo": "Confidence comes __after__"},
+ "cenas": [
+  {"fala": "You don't need confidence to start.", "emoji": "😤", "tela": "You don't __need__ it"},
+  {"fala": "That's the lie that keeps you waiting.", "tela": "The lie: wait to feel __ready__"},
+  {"fala": "Confidence isn't a feeling you get first.", "tela": "Not a __feeling__"},
+  {"fala": "It's a receipt. Proof that you did the thing.", "emoji": "🧾", "tela": "It's a __receipt__"},
+  {"fala": "First you act scared. Then you survive it.", "itens": ["Act scared", "Survive it", "Repeat"]},
+  {"fala": "Then your brain finally believes you.", "emoji": "🧠"},
+  {"fala": "So do the scary thing badly today. Confidence will show up later.", "tela": "Do it __badly__ today"}
+ ],
+ "legenda": "Action first. Confidence follows. 🧾\n\nWhat's the scary thing you'll do badly this week?\n\n#confidence #mindset #selfgrowth #courage #unbrokenmindset",
+ "alt": "Narrated video explaining that confidence comes after action."},
+
+{"perfil": "mercado", "data": "2026-12-17", "hora": "19:07", "tema": "O dia em que a bolsa caiu 22%",
+ "gancho": "A BOLSA CAIU 22%|EM UM DIA 📉",
+ "capa": {"kicker": "19 de outubro de 1987", "titulo": "A bolsa caiu __22%__ em um dia"},
+ "cenas": [
+  {"fala": "Num único dia, a bolsa americana caiu vinte e dois por cento.", "num": "-22,6%", "rotulo": "em um dia"},
+  {"fala": "Dezenove de outubro de 1987. Ficou conhecida como Segunda-Feira Negra.", "emoji": "🖤", "tela": "Segunda-feira __Negra__"},
+  {"fala": "Foi a maior queda em um dia da história do índice Dow Jones.", "grafico": "baixa"},
+  {"fala": "Maior até que o crash de 1929.", "tela": "Pior que __1929__"},
+  {"fala": "Pânico. Todo mundo vendendo ao mesmo tempo.", "emoji": "😱", "tela": "Todo mundo __vendendo__"},
+  {"fala": "Depois disso, as bolsas criaram o circuit breaker, que pausa o pregão em quedas fortes.", "emoji": "⏸️", "tela": "Circuit __breaker__"},
+  {"fala": "A lição: o medo coletivo derruba preço mais rápido que qualquer notícia.", "tela": "O medo é __rápido__"},
+  {"fala": "Quer saber o que aconteceu nos dias seguintes? Comenta: parte dois.", "tela": ""}
+ ],
+ "legenda": "O dia em que o medo derrubou Wall Street. 📉\n\nVocê sabia que a pior queda não foi em 1929?\n\nFontes: Federal Reserve History e History.com (Black Monday, 1987).\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#historiadomercado #bolsadevalores #crash #educacaofinanceira #mercadodeformafacil",
+ "alt": "Vídeo narrado sobre a queda de 22,6% do Dow Jones em 19 de outubro de 1987."},
+
+{"perfil": "agents", "data": "2026-12-17", "hora": "20:43", "tema": "Agente não é chatbot",
+ "gancho": "AGENTE NÃO É 🤖|CHATBOT",
+ "capa": {"kicker": "Em 30 segundos", "titulo": "Agente __não é__ chatbot"},
+ "cenas": [
+  {"fala": "Agente não é chatbot. E a diferença muda tudo.", "emoji": "🤖", "tela": "Não é __chatbot__"},
+  {"fala": "Chatbot conversa. Você pergunta, ele responde. Acabou.", "emoji": "💬", "tela": "Chatbot __conversa__"},
+  {"fala": "Agente age. Ele recebe um objetivo e decide os passos.", "emoji": "⚙️", "tela": "Agente __age__"},
+  {"fala": "Pesquisa, abre arquivos, usa ferramentas, confere o resultado.", "itens": ["🔎 Pesquisa", "📂 Abre arquivos", "🛠️ Usa ferramentas", "✅ Confere"]},
+  {"fala": "Pensa num estagiário com acesso ao computador.", "emoji": "🧑‍💻", "tela": "Um __estagiário__ com acesso"},
+  {"fala": "Você não diz cada clique. Você diz o que quer no final.", "tela": "Diga o __resultado__"},
+  {"fala": "Segue que amanhã tem um teste pra você fazer com sua IA.", "tela": ""}
+ ],
+ "legenda": "Chatbot responde. Agente resolve. ⚙️\n\nVocê já usou um agente de verdade ou só chatbot?\n\n#agentesdeia #inteligenciaartificial #ia #tecnologia #agentscreation",
+ "alt": "Vídeo narrado explicando a diferença entre chatbot e agente de IA."},
+
+{"perfil": "unbroken", "data": "2026-12-17", "hora": "21:23", "tema": "Your first 10 minutes",
+ "gancho": "YOUR FIRST 10 MIN|DECIDE YOUR DAY ⏰",
+ "capa": {"kicker": "Morning rule", "titulo": "Your first __10 minutes__"},
+ "cenas": [
+  {"fala": "Your first ten minutes decide your whole day.", "emoji": "⏰", "num": "10 min"},
+  {"fala": "Most people grab the phone before they open their eyes.", "emoji": "📱", "tela": "Phone __first__"},
+  {"fala": "Messages. News. Other people's problems.", "itens": ["Messages", "News", "Other people's problems"]},
+  {"fala": "You start the day reacting. And you never stop.", "tela": "Reacting all __day__"},
+  {"fala": "Try this tomorrow. Phone stays away for ten minutes.", "tela": "Phone __away__"},
+  {"fala": "Water. Light. One clear goal for the day.", "itens": ["💧 Water", "☀️ Light", "🎯 One goal"]},
+  {"fala": "Own the first ten. The rest of the day follows. Save this for tomorrow morning.", "tela": "Own the __first ten__"}
+ ],
+ "legenda": "Win the morning before the world gets to you. ⏰\n\nWhat's the first thing you do when you wake up?\n\n#morningroutine #discipline #habits #mindset #unbrokenmindset",
+ "alt": "Narrated video about a ten-minute morning rule without the phone."},
+
+{"perfil": "mercado", "data": "2026-12-18", "hora": "19:07", "tema": "Por que perder dói o dobro",
+ "gancho": "PERDER DÓI O 😣|DOBRO. LITERALMENTE",
+ "capa": {"kicker": "Psicologia do dinheiro", "titulo": "Por que perder dói o __dobro__"},
+ "cenas": [
+  {"fala": "Perder cem reais dói mais do que ganhar cem reais alegra.", "emoji": "😣", "tela": "Perder dói __mais__"},
+  {"fala": "Pesquisadores chamam isso de aversão à perda.", "tela": "Aversão à __perda__"},
+  {"fala": "Kahneman e Tversky estimaram: a perda pesa mais ou menos o dobro.", "num": "≈ 2×", "rotulo": "peso da perda"},
+  {"fala": "No mercado, isso faz a gente errar de dois jeitos.", "emoji": "⚠️"},
+  {"fala": "Segurar uma perda por tempo demais, esperando voltar.", "tela": "Segurar a __perda__"},
+  {"fala": "E vender rápido demais o que está ganhando, com medo de perder.", "tela": "Vender o que __ganha__"},
+  {"fala": "Por isso quem estuda define regras antes de entrar, não no calor do momento.", "tela": "Regra __antes__ de entrar"},
+  {"fala": "Você já fez isso? Comenta sim ou não.", "tela": ""}
+ ],
+ "legenda": "Seu cérebro odeia perder mais do que gosta de ganhar. 😣\n\nVocê já segurou uma perda esperando voltar?\n\nFonte: Kahneman & Tversky, Prospect Theory (1979) e estudos de 1992 sobre aversão à perda.\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#psicologiafinanceira #educacaofinanceira #investimentos #dinheiro #mercadodeformafacil",
+ "alt": "Vídeo narrado sobre aversão à perda e seus efeitos nas decisões de investimento."},
+
+{"perfil": "agents", "data": "2026-12-18", "hora": "20:43", "tema": "Faça sua IA te perguntar primeiro",
+ "gancho": "UMA FRASE QUE 🧠|MELHORA SUA IA",
+ "capa": {"kicker": "Teste hoje", "titulo": "Uma frase que __melhora__ sua IA"},
+ "cenas": [
+  {"fala": "Uma frase que deixa qualquer IA muito melhor.", "emoji": "🧠", "tela": "Uma __frase__"},
+  {"fala": "O problema: você pede, ela chuta o que você quis dizer.", "tela": "Ela __chuta__"},
+  {"fala": "E você perde tempo corrigindo.", "emoji": "🔁"},
+  {"fala": "Agora, coloque isso no fim do pedido:", "tela": "No __fim__ do pedido:"},
+  {"fala": "Antes de começar, me faça três perguntas.", "tela": "\"Antes de começar, me faça __3 perguntas__\""},
+  {"fala": "Ela descobre o que falta. Público, tom, objetivo.", "itens": ["👥 Público", "🎙️ Tom", "🎯 Objetivo"]},
+  {"fala": "Você responde em trinta segundos e o resultado sai certo de primeira.", "tela": "Certo de __primeira__"},
+  {"fala": "Salva pra não esquecer.", "tela": ""}
+ ],
+ "legenda": "Antes de começar, me faça 3 perguntas. Teste hoje. 🧠\n\nMe conta aqui se o resultado melhorou.\n\n#prompts #inteligenciaartificial #agentesdeia #produtividade #agentscreation",
+ "alt": "Vídeo narrado com a dica de pedir que a IA faça três perguntas antes de começar."},
+
+{"perfil": "unbroken", "data": "2026-12-18", "hora": "21:23", "tema": "Seneca on wasted time",
+ "gancho": "YOU GUARD YOUR|MONEY. NOT TIME ⏳",
+ "capa": {"kicker": "Seneca, 2,000 years ago", "titulo": "You guard money. Not __time__."},
+ "cenas": [
+  {"fala": "You'd never let a stranger take money from your wallet.", "emoji": "👛", "tela": "Your __wallet__"},
+  {"fala": "But you let anyone take your time.", "emoji": "⏳", "tela": "Your __time__?"},
+  {"fala": "Seneca noticed this two thousand years ago.", "tela": "__Seneca__"},
+  {"fala": "In On the Shortness of Life, he wrote that people guard their property, but throw away the one thing they can't get back.", "tela": "The one thing you can't get __back__"},
+  {"fala": "Endless scrolling. Pointless meetings. Saying yes to everything.", "itens": ["Scrolling", "Pointless meetings", "Yes to everything"]},
+  {"fala": "Money can be earned again. Time can't.", "tela": "Time can't be __earned__"},
+  {"fala": "Guard it like it matters. Because it's all you have. Follow for more.", "tela": "Guard __it__"}
+ ],
+ "legenda": "Your time is the only thing you can't earn back. ⏳\n\nWhat's stealing your time right now?\n\n#stoicism #seneca #timemanagement #mindset #unbrokenmindset",
+ "alt": "Narrated video about Seneca's idea that people guard money but waste time."},
+
+{"perfil": "mercado", "data": "2026-12-19", "hora": "19:07", "tema": "97% depois dos 65",
+ "gancho": "97% DA FORTUNA 👴|DEPOIS DOS 65",
+ "capa": {"kicker": "O segredo é o tempo", "titulo": "97% da fortuna depois dos __65__"},
+ "cenas": [
+  {"fala": "Noventa e sete por cento da fortuna de Warren Buffett veio depois dos sessenta e cinco anos.", "num": "97%", "rotulo": "depois dos 65"},
+  {"fala": "Quem fez essa conta foi Morgan Housel, no livro A Psicologia Financeira.", "emoji": "📖", "tela": "A Psicologia __Financeira__"},
+  {"fala": "Buffett é um ótimo investidor. Mas o segredo não é só esse.", "tela": "Não é __só__ isso"},
+  {"fala": "Ele começou a investir criança. E nunca parou.", "emoji": "⏳", "tela": "Nunca __parou__"},
+  {"fala": "Isso é juros compostos: o crescimento em cima do crescimento.", "grafico": "juros"},
+  {"fala": "No começo parece que nada acontece. No final, quase tudo acontece.", "tela": "No final, __quase tudo__"},
+  {"fala": "A variável mais poderosa do investimento é o tempo.", "tela": "O tempo"},
+  {"fala": "Manda pra alguém que acha que é tarde pra começar.", "tela": ""}
+ ],
+ "legenda": "O ingrediente mais subestimado: tempo. ⏳\n\nCom que idade você começou a investir?\n\nFonte: Morgan Housel, \"A Psicologia Financeira\" (2020): US$ 81,5 bi de US$ 84,5 bi após os 65 anos, na época do livro.\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#juroscompostos #educacaofinanceira #investimentos #longoprazo #mercadodeformafacil",
+ "alt": "Vídeo narrado sobre juros compostos usando o dado de Morgan Housel sobre Warren Buffett."},
+
+{"perfil": "agents", "data": "2026-12-19", "hora": "20:43", "tema": "Por que seu agente erra",
+ "gancho": "SEU AGENTE ERRA 🎯|POR UM MOTIVO",
+ "capa": {"kicker": "Não é a IA", "titulo": "Seu agente erra por __um motivo__"},
+ "cenas": [
+  {"fala": "Seu agente erra por um motivo. E não é a inteligência dele.", "emoji": "🎯", "tela": "Não é a __inteligência__"},
+  {"fala": "É contexto. Ele não sabe o que você sabe.", "tela": "É __contexto__"},
+  {"fala": "Você pede: faz um post pra minha empresa.", "tela": "❌ \"Faz um post\""},
+  {"fala": "Ele não sabe quem é seu cliente, seu tom, o que já deu certo.", "itens": ["Seu cliente?", "Seu tom?", "O que funcionou?"]},
+  {"fala": "Agora dê um exemplo. Cole um post seu que funcionou e diga: nesse estilo.", "tela": "✅ \"Nesse __estilo__\""},
+  {"fala": "Um exemplo vale mais que dez instruções.", "num": "1 > 10"},
+  {"fala": "Testa no próximo pedido e me conta.", "tela": ""}
+ ],
+ "legenda": "Um exemplo vale mais que dez instruções. 🎯\n\nQual tarefa sua IA sempre erra?\n\n#agentesdeia #prompts #inteligenciaartificial #ia #agentscreation",
+ "alt": "Vídeo narrado explicando que dar contexto e exemplos melhora os resultados de um agente de IA."},
+
+{"perfil": "unbroken", "data": "2026-12-19", "hora": "21:23", "tema": "Quietly strong people",
+ "gancho": "QUIETLY STRONG|PEOPLE NEVER… 🤫",
+ "capa": {"kicker": "3 signs", "titulo": "Quietly __strong__ people"},
+ "cenas": [
+  {"fala": "Quietly strong people never do these three things.", "emoji": "🤫", "num": "3"},
+  {"fala": "One. They don't announce their plans. They show results.", "num": "1", "tela": "Results, not __announcements__"},
+  {"fala": "Two. They don't argue to win. They argue to understand.", "num": "2", "tela": "Argue to __understand__"},
+  {"fala": "Three. They don't need everyone to like them.", "num": "3", "tela": "Not everyone needs to __like__ you"},
+  {"fala": "They're not loud. They're steady.", "tela": "Not loud. __Steady__."},
+  {"fala": "And steady always wins in the end. Send this to someone quietly strong.", "tela": "Steady __wins__"}
+ ],
+ "legenda": "Strength doesn't need an audience. 🤫\n\nWhich one is hardest for you?\n\n#mentalstrength #selfgrowth #mindset #discipline #unbrokenmindset",
+ "alt": "Narrated video listing three things quietly strong people never do."},
+
+{"perfil": "mercado", "data": "2026-12-20", "hora": "19:07", "tema": "Regra dos 72",
+ "gancho": "QUANDO SEU ⏱️|DINHEIRO DOBRA?",
+ "capa": {"kicker": "Conta de 5 segundos", "titulo": "Quando seu dinheiro __dobra__?"},
+ "cenas": [
+  {"fala": "Quer saber em quanto tempo seu dinheiro dobra? Faz essa conta de cabeça.", "emoji": "⏱️", "tela": "Quando __dobra__?"},
+  {"fala": "É a regra dos setenta e dois.", "num": "72"},
+  {"fala": "Divide setenta e dois pela taxa de juros por ano.", "tela": "72 ÷ __juros ao ano__"},
+  {"fala": "Com seis por cento ao ano: setenta e dois dividido por seis dá doze.", "num": "72 ÷ 6 = 12", "rotulo": "anos para dobrar"},
+  {"fala": "Doze anos pra dobrar. A conta exata dá quase isso.", "grafico": "juros"},
+  {"fala": "Com doze por cento ao ano, dobra em uns seis anos.", "num": "72 ÷ 12 = 6"},
+  {"fala": "Serve também pro lado ruim: inflação de seis por cento corta seu poder de compra pela metade em doze anos.", "tela": "Inflação também __dobra__"},
+  {"fala": "Salva esse vídeo pra fazer a conta depois.", "tela": ""}
+ ],
+ "legenda": "A conta de cabeça que todo investidor devia saber. ⏱️\n\nQual taxa você quer testar? Comenta que eu faço a conta.\n\nSimulação ilustrativa: a regra dos 72 é uma aproximação, sem impostos e taxas.\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#regrados72 #juroscompostos #educacaofinanceira #investimentos #mercadodeformafacil",
+ "alt": "Vídeo narrado explicando a regra dos 72 para estimar quando um valor dobra."},
+
+{"perfil": "agents", "data": "2026-12-20", "hora": "20:43", "tema": "Meus vídeos de IA tiveram zero views",
+ "gancho": "MEUS VÍDEOS DE IA|TIVERAM 0 VIEWS 😬",
+ "capa": {"kicker": "Bastidores reais", "titulo": "Meus vídeos de IA tiveram __0 views__"},
+ "cenas": [
+  {"fala": "Os vídeos que a minha IA fez tiveram zero visualizações.", "emoji": "😬", "num": "0", "rotulo": "views"},
+  {"fala": "Ela escreve, monta e agenda tudo sozinha. E ninguém assistiu.", "itens": ["✍️ Escreve", "🎬 Monta", "📅 Agenda"]},
+  {"fala": "Então eu pedi pra ela analisar os números.", "emoji": "📊", "tela": "Analisa os __números__"},
+  {"fala": "O motivo: as pessoas assistiam um segundo e passavam.", "num": "1 s", "rotulo": "tempo médio assistido"},
+  {"fala": "Começava com uma imagem parada. E não tinha voz.", "tela": "Imagem parada. Sem __voz__."},
+  {"fala": "A IA reescreveu o formato. Gancho falado no primeiro segundo. Narração. Cortes rápidos.", "itens": ["🎙️ Voz", "⚡ Gancho no 1º segundo", "✂️ Cortes rápidos"]},
+  {"fala": "Esse vídeo que você está vendo é o novo formato.", "tela": "Este é o __novo__"},
+  {"fala": "Se você chegou até aqui, funcionou. Segue pra ver os resultados.", "tela": ""}
+ ],
+ "legenda": "Erro real, conserto real. 😬➡️📈\n\nVocê assistiu até o fim? Comenta \"cheguei\".\n\n#bastidores #agentesdeia #inteligenciaartificial #criacaodeconteudo #agentscreation",
+ "alt": "Vídeo narrado contando como os primeiros vídeos feitos por IA tiveram zero views e o que foi mudado."},
+
+{"perfil": "unbroken", "data": "2026-12-20", "hora": "21:23", "tema": "Read this before Monday",
+ "gancho": "READ THIS|BEFORE MONDAY 🌙",
+ "capa": {"kicker": "Sunday reset", "titulo": "Read this before __Monday__"},
+ "cenas": [
+  {"fala": "Read this before Monday comes.", "emoji": "🌙", "tela": "Before __Monday__"},
+  {"fala": "You don't have to fix your whole life this week.", "tela": "Not your whole __life__"},
+  {"fala": "Pick one thing. Just one.", "num": "1"},
+  {"fala": "One habit to start. Or one habit to stop.", "itens": ["One to start", "One to stop"]},
+  {"fala": "Write it down tonight. Make it small enough to win.", "emoji": "✍️", "tela": "Small enough to __win__"},
+  {"fala": "Monday doesn't need a new you. It needs one better choice.", "tela": "One better __choice__"},
+  {"fala": "Comment your one thing. I'll check on you next Sunday.", "tela": ""}
+ ],
+ "legenda": "One better choice. That's the whole plan. 🌙\n\nWhat's your one thing for this week?\n\n#sundayreset #mindset #habits #selfgrowth #unbrokenmindset",
+ "alt": "Narrated Sunday reset video about choosing one small habit for the week."}
+]}

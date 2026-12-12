@@ -315,7 +315,7 @@ def renderiza(proj, video, index, fps, so_cena=None):
         tmp.unlink(missing_ok=True)
     if not so_cena:
         capa = gera_capa(proj, video)
-        if capa and tem_audio:
+        if capa and tem_audio and video.get("capa_no_video", True):
             poe_capa(capa, out, fps)
         elif not capa:
             print("  ⚠ sem capa.html: todo Reels precisa de capa chamativa (veja CLAUDE.md)")

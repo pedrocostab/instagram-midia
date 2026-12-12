@@ -13,7 +13,7 @@ e o manifest semanas/<semana>/reels.json (URL pública, legenda, horário) para 
 Regras de vídeo (gancho fixo, capa, sem legenda karaokê porque não há narração) seguem o CLAUDE.md do estúdio.
 Para narração: grave narracao.m4a no projeto e rode de novo (o tempos.py alinha à voz).
 """
-import argparse, html, json, re, shutil, subprocess, sys, unicodedata
+import argparse, asyncio, html, json, re, shutil, subprocess, sys, unicodedata
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -22,6 +22,30 @@ sys.path.insert(0, str(RAIZ / "motor"))
 from gerar import GRAFICOS, PERFIS, RAW  # noqa: E402
 
 EMOJI = {"unbroken": "🔥", "mercado": "📈", "agents": "🤖"}
+# formato com narração (posts com "cenas"): voz neural por perfil (edge-tts, precisa de speech.platform.bing.com liberado)
+VOZ = {"unbroken": ("en-US-AndrewMultilingualNeural", "+4%"),
+       "mercado": ("pt-BR-AntonioNeural", "+10%"),
+       "agents": ("pt-BR-ThalitaMultilingualNeural", "+8%")}
+CSS_VOZ = """
+/* --- formato narrado (voz + legenda karaokê) --- */
+:root{--leg-tamanho:82px;--leg-topo:66%}
+#legenda{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;text-shadow:0 4px 18px #000c}
+#legenda span.ativa{background:var(--acento);color:var(--fundo-escuro,#000);text-shadow:none}
+section.cena{padding-bottom:720px}
+#palco.com-gancho section.cena{padding-top:520px}
+.tela{font-size:112px;font-weight:800;line-height:1.0;letter-spacing:-.035em}
+.tela.media{font-size:88px}
+.emo{font-size:300px;line-height:1.1;margin-bottom:10px}
+section.cena.azul{color:var(--fundo-escuro,#000)}
+section.cena.azul .destaque{color:var(--acento);background:#000;padding:0 .12em;border-radius:.12em}
+#legenda.sobre-azul{color:#000;text-shadow:none}
+#legenda.sobre-azul span.ativa{background:#000;color:var(--acento)}
+.lista .item{font-size:74px;padding:24px 44px}
+section.cena.azul .nmg{color:var(--fundo-escuro,#000)}
+section.cena.azul .rotulo{color:#000a}
+.nmg{font-size:230px;font-weight:800;line-height:.9;letter-spacing:-.05em;color:var(--acento)}
+.rotulo{font-size:52px;font-weight:600;color:var(--tinta-suave)}
+"""
 
 
 def slug(t, n=40):
@@ -133,6 +157,72 @@ def cena_html(s, idx, total, cfg, perfil, fala):
     return "\n".join(out)
 
 
+async def _fala_edge(texto, voz, vel, dest):
+    import edge_tts
+    com = edge_tts.Communicate(texto, voz, rate=vel, boundary="WordBoundary")
+    marcas = []
+    with open(dest, "wb") as f:
+        async for ch in com.stream():
+            if ch["type"] == "audio":
+                f.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                s0 = ch["offset"] / 1e7
+                marcas.append({"w": ch["text"], "s": round(s0, 3), "e": round(s0 + ch["duration"] / 1e7, 3)})
+    dest.with_suffix(".json").write_text(json.dumps(marcas, ensure_ascii=False), encoding="utf-8")
+
+
+def narra(proj, perfil, falas):
+    """uma faixa por cena em narracao_cenas/C01.mp3 (+ .json com o tempo de cada palavra)"""
+    pasta = proj / "narracao_cenas"; pasta.mkdir(exist_ok=True)
+    voz, vel = VOZ[perfil]
+    for i, f in enumerate(falas):
+        for tent in range(3):
+            try:
+                asyncio.run(_fala_edge(f, voz, vel, pasta / f"C{i+1:02d}.mp3")); break
+            except Exception as e:
+                if tent == 2:
+                    sys.exit(f"Narração falhou ({e}). Libere speech.platform.bing.com em Configurações → Capacidades.")
+
+
+def cena_voz_html(c, idx, total, cfg, perfil, fala):
+    """cena do formato narrado: pouco texto na tela (a fala vai na legenda karaokê), visual forte e corte rápido"""
+    ent = "corte" if idx == 0 else ["zoom", "flash", "desliza", "corte"][idx % 4]
+    inverte = idx % 3 == 2 and not c.get("grafico") and idx != total - 1   # cena "invertida" (fundo na cor da marca) quebra a monotonia
+    out = [f'<section class="cena{" azul" if inverte else ""}" data-entrada="{ent}" data-camera="{"pull" if idx == total - 1 else ("tremida" if idx == 0 else "push")}">']
+    if c.get("emoji"):
+        out.append(f'<div class="emo" data-anim="pop" data-em="0.02">{c["emoji"]}</div>')
+    if c.get("num"):
+        out.append(f'<div class="nmg" data-anim="carimbo" data-em="0.04">{marca(c["num"])}</div>')
+    if c.get("tipo") == "citacao":
+        out.append(f'<div class="cit" data-anim="blur" data-em="0.05">{marca(c.get("tela"))}</div>')
+        if c.get("autor"):
+            out.append(f'<div class="texto acento" data-anim="fade" data-em="{ancora(c["autor"], fala)}">— {marca(c["autor"])}</div>')
+    elif c.get("tela"):
+        cls = "tela" + (" media" if len(limpa(c["tela"])) > 28 else "")
+        anim = "carimbo" if idx == 0 else "sobe"
+        # o visual entra no corte (retenção): nada de cena vazia esperando a palavra
+        out.append(f'<div class="{cls}" data-anim="{anim}" data-em="{"0.02" if idx == 0 else "0.06"}">{marca(c["tela"])}</div>')
+    if c.get("rotulo"):
+        out.append(f'<div class="rotulo" data-anim="fade" data-em="{ancora(c["rotulo"], fala)}">{marca(c["rotulo"])}</div>')
+    if c.get("itens"):
+        out.append('<div class="lista">' if len(c["itens"]) <= 4 else '<div class="lista longa">')
+        for k, it in enumerate(c["itens"]):
+            em = ancora(it, fala)
+            if em == "0.3":          # palavra não está na fala: entra em sequência
+                em = f"{0.15 + 0.55 * k:.2f}"
+            out.append(f'<div class="item" data-anim="esquerda" data-em="{em}">{marca(it)}</div>')
+        out.append("</div>")
+    if c.get("grafico"):
+        out.append(f'<div data-anim="sobe" data-em="0.1">{GRAFICOS[c["grafico"]]()}</div>')
+    if idx == total - 1:
+        out.append(f'<img class="avatar" src="assets/perfil.png" data-anim="pop" data-em="0.2" style="width:170px;height:170px">')
+        out.append(f'<div class="handle" data-anim="sobe" data-em="0.3" style="font-size:58px">{cfg["handle"]}</div>')
+        if cfg.get("aviso"):
+            out.append(f'<div class="pequeno" data-anim="fade" data-em="0.6">{cfg["aviso"]}</div>')
+    out.append("</section>")
+    return "\n".join(out)
+
+
 def capa_html(s, cfg, perfil):
     cores = {"unbroken": ("#1E1E22", "#0B0B0C", "#E7B14C", "#0B0B0C"),
              "mercado": ("#1F5A44", "#04130F", "#2BE38D", "#04130F"),
@@ -182,23 +272,45 @@ def main():
         shutil.copy(RAIZ / cfg["avatar"], proj / "assets" / "perfil.png")
         shutil.copy(AQUI / "marcas" / f"{perfil}.css", proj / "estilo.css")
         shutil.copy(AQUI / "trilhas" / f"{perfil}.mp3", proj / "trilha.mp3")
-        slides = post["slides"]
-        capa = slides[0]
-        rot = ["---", f"titulo: {post.get('tema','')}", f"gancho: {gancho_de(capa.get('titulo') or post.get('tema',''), EMOJI[perfil])}", "---", ""]
-        falas = []
-        for i, s in enumerate(slides):
-            f = fala_do_slide(s) if (i or s.get("tipo") == "citacao" or not s.get("titulo")) else (limpa(s.get("titulo", "")) + ".")
-            falas.append(f)
-            rot += [f"## C{i+1:02d} · slide {i+1}", f"FALA: {f}", "PAUSA: 0.5" if i < len(slides) - 1 else "PAUSA: 2.0", ""]
-        (proj / "roteiro.md").write_text("\n".join(rot), encoding="utf-8")
-        for i, s in enumerate(slides):
-            (proj / "cenas" / f"c{i+1:02d}.html").write_text(cena_html(s, i, len(slides), cfg, perfil, falas[i]), encoding="utf-8")
-        (proj / "capa.html").write_text(capa_html(capa, cfg, perfil), encoding="utf-8")
-        eng = AQUI / "engine"
-        roda([sys.executable, str(eng / "tempos.py"), str(proj)])
-        vj = proj / "video.json"; v = json.loads(vj.read_text(encoding="utf-8"))
-        v["legenda"] = {"ativa": False}; v["sons"] = {"modo": "auto", "volume": 0.4}
-        vj.write_text(json.dumps(v, ensure_ascii=False, indent=2), encoding="utf-8")
+        if post.get("cenas"):       # formato narrado (padrão desde 12/12/2026)
+            cenas = post["cenas"]
+            (proj / "estilo.css").write_text((proj / "estilo.css").read_text(encoding="utf-8") + CSS_VOZ, encoding="utf-8")
+            rot = ["---", f"titulo: {post.get('tema','')}", f"gancho: {post['gancho']}", "---", ""]
+            falas = [limpa(c["fala"]) for c in cenas]
+            for i, f in enumerate(falas):
+                rot += [f"## C{i+1:02d} · cena {i+1}", f"FALA: {f}", "PAUSA: 0.05" if i < len(cenas) - 1 else "PAUSA: 1.4", ""]
+            (proj / "roteiro.md").write_text("\n".join(rot), encoding="utf-8")
+            for i, c in enumerate(cenas):
+                (proj / "cenas" / f"c{i+1:02d}.html").write_text(cena_voz_html(c, i, len(cenas), cfg, perfil, falas[i]), encoding="utf-8")
+            (proj / "capa.html").write_text(capa_html(post.get("capa") or {"titulo": post.get("tema", "")}, cfg, perfil), encoding="utf-8")
+            narra(proj, perfil, falas)
+            eng = AQUI / "engine"
+            roda([sys.executable, str(eng / "tempos.py"), str(proj)])
+            vj = proj / "video.json"; v = json.loads(vj.read_text(encoding="utf-8"))
+            v["legenda"] = {"ativa": True, "max_palavras": 3}; v["sons"] = {"modo": "auto", "volume": 0.3}
+            v["capa_no_video"] = False   # o 1º quadro já é o gancho em movimento; capa só como PNG/thumbnail
+            vj.write_text(json.dumps(v, ensure_ascii=False, indent=2), encoding="utf-8")
+            capa_ms, extra = 1200, 0.0
+        else:
+            capa_ms, extra = 200, 0.5
+        if not post.get("cenas"):
+          slides = post["slides"]
+          capa = slides[0]
+          rot = ["---", f"titulo: {post.get('tema','')}", f"gancho: {gancho_de(capa.get('titulo') or post.get('tema',''), EMOJI[perfil])}", "---", ""]
+          falas = []
+          for i, s in enumerate(slides):
+              f = fala_do_slide(s) if (i or s.get("tipo") == "citacao" or not s.get("titulo")) else (limpa(s.get("titulo", "")) + ".")
+              falas.append(f)
+              rot += [f"## C{i+1:02d} · slide {i+1}", f"FALA: {f}", "PAUSA: 0.5" if i < len(slides) - 1 else "PAUSA: 2.0", ""]
+          (proj / "roteiro.md").write_text("\n".join(rot), encoding="utf-8")
+          for i, s in enumerate(slides):
+              (proj / "cenas" / f"c{i+1:02d}.html").write_text(cena_html(s, i, len(slides), cfg, perfil, falas[i]), encoding="utf-8")
+          (proj / "capa.html").write_text(capa_html(capa, cfg, perfil), encoding="utf-8")
+          eng = AQUI / "engine"
+          roda([sys.executable, str(eng / "tempos.py"), str(proj)])
+          vj = proj / "video.json"; v = json.loads(vj.read_text(encoding="utf-8"))
+          v["legenda"] = {"ativa": False}; v["sons"] = {"modo": "auto", "volume": 0.4}
+          vj.write_text(json.dumps(v, ensure_ascii=False, indent=2), encoding="utf-8")
         try:
             roda([sys.executable, str(eng / "trilha.py"), str(proj), "sincronizar"])
         except SystemExit:
@@ -219,7 +331,7 @@ def main():
             "perfil": perfil, "handle": cfg["handle"], "canal": cfg["canal"], "data": post["data"], "hora": post["hora"],
             "tema": post.get("tema", ""), "legenda": post["legenda"],
             "video": RAW + f'reels/{post["data"]}/{nome}.mp4', "capa": RAW + f'reels/{post["data"]}/{nome}-capa.png',
-            "duracao": v["duracao"] + 0.5}
+            "duracao": v["duracao"] + extra, "thumbnailOffset": capa_ms}
         manifesto["posts"] = sorted(feitos.values(), key=lambda p: (p["data"], p["hora"]))
         man_arq.write_text(json.dumps(manifesto, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"   ok: reels/{post['data']}/{nome}.mp4", flush=True)

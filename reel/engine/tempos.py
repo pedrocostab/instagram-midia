@@ -129,6 +129,64 @@ def transcreve(audio, cenas, modelo):
     return palavras, fim
 
 
+def monta_por_cena(proj, cenas):
+    """narracao_cenas/C01.(aiff|wav|mp3…): um áudio por cena (ex.: vozes do macOS via `say`).
+    Junta tudo em narracao.wav com as pausas do roteiro e distribui as palavras pelo tempo de cada fala."""
+    pasta = proj / "narracao_cenas"
+    arqs = {p.stem.upper(): p for p in pasta.iterdir() if p.suffix.lower() in EXT_AUDIO + (".aiff", ".aif")}
+    t, palavras, partes = 0.12, [], []
+    tmp = pasta / "_tmp"; tmp.mkdir(exist_ok=True)
+    def silencio(d, nome):
+        f = tmp / nome
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", f"{d:.3f}", str(f)], check=True)
+        return f
+    partes.append(silencio(t, "s00.wav"))
+    for i, c in enumerate(cenas):
+        a = arqs.get(c["id"].upper())
+        if not a:
+            continue
+        f = tmp / f"{c['id']}.wav"
+        marcas = a.with_suffix(".json")
+        if marcas.exists():
+            # tempos exatos por palavra (ex.: edge-tts WordBoundary) — corta do começo da 1ª ao fim da última palavra
+            ws_t = json.loads(marcas.read_text(encoding="utf-8"))
+            ini = max(0.0, ws_t[0]["s"] - 0.05); fim_f = ws_t[-1]["e"] + 0.12
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(a), "-af", f"atrim={ini:.3f}:{fim_f:.3f},asetpts=PTS-STARTPTS",
+                            "-ar", "44100", "-ac", "1", str(f)], check=True)
+            d = duracao_audio(f) or (fim_f - ini)
+            fala_ws = c["fala"].split()
+            sm = difflib.SequenceMatcher(None, [norm(x) for x in fala_ws], [norm(x["w"]) for x in ws_t], autojunk=False)
+            grafia = {}
+            for blk in sm.get_matching_blocks():
+                for k in range(blk.size):
+                    grafia[blk.b + k] = fala_ws[blk.a + k]
+            for k, x in enumerate(ws_t):
+                palavras.append({"w": grafia.get(k, x["w"]), "s": round(t + x["s"] - ini, 3), "e": round(t + x["e"] - ini, 3), "cena": i})
+        else:
+            # tira silêncio do começo/fim da fala e distribui as palavras pelo tamanho
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(a), "-af",
+                            "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+                            "-ar", "44100", "-ac", "1", str(f)], check=True)
+            d = duracao_audio(f) or 1.0
+            ws = c["fala"].split()
+            pesos = [0.6 + len(norm(w)) + (2.5 if re.search(r"[.!?…:]$", w) else 1.2 if re.search(r"[,;]$", w) else 0) for w in ws]
+            tot = sum(pesos); acc = 0.0
+            for w, pz in zip(ws, pesos):
+                s = t + d * acc / tot; acc += pz
+                palavras.append({"w": w, "s": round(s, 3), "e": round(t + d * acc / tot, 3), "cena": i})
+        partes.append(f)
+        gap = 0.08 + c.get("pausa", 0)
+        partes.append(silencio(gap, f"g{i:02d}.wav"))
+        t += d + gap
+    lista = tmp / "lista.txt"
+    lista.write_text("".join(f"file '{x.resolve()}'\n" for x in partes))
+    saida = proj / "narracao.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
+                    "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", str(saida)], check=True)
+    print(f"Narração por cena: {len(arqs)} falas → narracao.wav ({t:.1f}s)")
+    return saida, palavras, t + 0.6
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -136,7 +194,9 @@ def main():
     modelo = sys.argv[2] if len(sys.argv) > 2 else "small"
     meta, cenas = le_roteiro(proj / "roteiro.md")
     audio = next((p for p in sorted(proj.iterdir()) if p.stem == "narracao" and p.suffix.lower() in EXT_AUDIO), None)
-    if audio:
+    if (proj / "narracao_cenas").is_dir():
+        audio, palavras, total = monta_por_cena(proj, cenas)
+    elif audio:
         palavras, total = transcreve(audio, cenas, modelo)
     else:
         print("Sem narracao.* na pasta — usando tempos estimados (rascunho).")

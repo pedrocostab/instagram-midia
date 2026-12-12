@@ -3,7 +3,16 @@
 Você cria e agenda os **Reels** da semana de 3 perfis (desde 08/12/2026 o formato padrão é **Reels**, não carrossel). Fluxo:
 **escrever `conteudo.json` → `reel/reel.py` → conferir → `git push` → criar os posts no Buffer.**
 
-O `conteudo.json` continua no formato de "slides": cada slide vira uma cena do Reels (o título do slide 1 vira o **gancho fixo no topo**, a cena 1 mostra ícone + kicker, a última cena traz o @ do perfil e a chamada). `reel/reel.py` gera roteiro, cenas, capa, trilha da marca (sintetizada, `reel/trilhas/`) e renderiza ~30–40s por vídeo (≈2 min de render cada). Carrossel (`motor/gerar.py`) só se o Pedro pedir.
+**Desde 12/12/2026 o padrão é o Reels NARRADO** (os Reels só com texto e música tiveram retenção média de 0,5–2,7 s e quase zero views). Cada post traz `gancho` + `cenas` (uma frase falada por cena) em vez de `slides`. `reel/reel.py` gera a voz neural (edge-tts: Andrew em EN, Antonio no mercado, Thalita no agents) com o tempo exato de cada palavra, legenda karaokê, trilha baixa, cortes a cada cena e **sem capa parada no início** (a capa vira só PNG/thumbnail). Precisa de `speech.platform.bing.com` liberado; se a voz falhar, **pare e avise o Pedro**, não publique vídeo mudo. O formato antigo de `slides` ainda funciona. Carrossel (`motor/gerar.py`) só se o Pedro pedir.
+
+## Fórmula de roteiro (obrigatória)
+- **0–2 s:** a frase mais forte é a 1ª coisa falada e escrita: número chocante, contradição ("Você está usando IA do jeito errado"), história com data/nome ("Em 1637, uma flor valeu uma casa"), ou "ninguém te conta". Nada de introdução.
+- **Uma ideia por vídeo**, 7–10 cenas, 55–95 palavras faladas (20–35 s). Frases curtas, uma por cena.
+- **Tela:** pouco texto (≤ 6 palavras em `tela`), o resto vai na legenda falada. Visual muda a cada cena (`emoji`, `num`+`rotulo`, `grafico`, `itens`, `tipo:"citacao"`).
+- **Formatos que mais funcionam:** história real com virada (mercado), contradição + correção (agents), personagem histórico + lição (unbroken), lista de 3, "teste isso hoje".
+- **Final:** frase que fecha a ideia + CTA falado específico (comentar palavra, salvar, mandar pra alguém, seguir para a parte 2).
+- `gancho` (faixa fixa no topo): 2 linhas `A|B`, ≤ 20 caracteres cada, 1 emoji. `capa`: `{kicker, titulo}` para a miniatura.
+- Exemplo completo: `semanas/2026-12-14/conteudo.json`.
 
 ## Perfis
 
@@ -46,12 +55,12 @@ Horários escolhidos pelos picos de 2026 (no Brasil, maior acesso das 18h à mei
 Campos de slide (combine): `kicker`, `titulo`, `sub`, `num` ("01"), `texto`, `itens` [lista], `grafico`, `codigo`, `cta`, `tipo:"citacao"` + `texto` + `autor`.
 Marcação dentro do texto: `**negrito**`, `__cor de destaque__`, `==marca-texto==`. `\n` quebra linha (na capa a quebra é automática).
 
-Padrão de cada carrossel (5 slides): **capa** com gancho forte (kicker + título curto, ≤ 9 palavras) → 3 slides de conteúdo (um ponto por slide, ≤ 35 palavras) → **final** com frase de fechamento + `cta`.
+(Formato antigo) Padrão de cada carrossel (5 slides): **capa** com gancho forte (kicker + título curto, ≤ 9 palavras) → 3 slides de conteúdo (um ponto por slide, ≤ 35 palavras) → **final** com frase de fechamento + `cta`.
 Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é a do perfil). **Não** use "#1" ou "#" antes de número no texto (vira hashtag).
 
 ## Capas (sempre chamativas)
 - **Carrossel:** o slide 1 é a capa: kicker de emoção + título curto (≤ 9 palavras) com uma palavra em `__destaque__` ou `==marca-texto==`; prefira pergunta, número ou contraste. É ele que aparece no feed e no grid.
-- **Reels (vídeo):** todo vídeo tem `capa.html` no projeto do estúdio (regras no CLAUDE.md do estúdio). A capa entra nos primeiros 0,5s do MP4; no Buffer publique com `assets: [{video: {url, metadata: {thumbnailOffset: 200}}}]` e `metadata.instagram = {type: "reel", shouldShareToFeed: true}`. Suba também a capa em PNG ao lado do vídeo (`reels/<data>/<perfil>-capa.png`).
+- **Reels (vídeo):** todo vídeo tem `capa.html` no projeto do estúdio (regras no CLAUDE.md do estúdio). No formato narrado a capa **não** entra no vídeo (o 1º quadro já é o gancho em movimento); no Buffer use o `thumbnailOffset` que está em `reels.json` (1200 ms no narrado, 200 no antigo): `assets: [{video: {url, metadata: {thumbnailOffset}}}]` e `metadata.instagram = {type: "reel", shouldShareToFeed: true}`. Suba também a capa em PNG ao lado do vídeo (`reels/<data>/<perfil>-capa.png`).
 
 - **Gancho fixo no topo (todo Reels):** o roteiro do vídeo leva `gancho:` (2 linhas, até ~20 caracteres cada, 1 emoji), visível desde o quadro 0, dizendo do que é o vídeo e por que ficar. Regras completas no CLAUDE.md do estúdio.
 
@@ -59,12 +68,12 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
-3. **Escrever** os 21 posts (7 por perfil, 1 por dia) em `conteudo.json`.
+3. **Escrever** os 21 posts (7 por perfil, 1 por dia) em `conteudo.json` no formato narrado (`gancho` + `cenas`), seguindo a Fórmula de roteiro. **Se `semanas/<semana>/conteudo.json` já existir, não reescreva: use o que está lá.**
 4. **Gerar os Reels:** `python3 reel/reel.py semanas/<semana>` (se faltar: `pip install playwright pillow librosa --break-system-packages && python3 -m playwright install chromium`; ffmpeg precisa existir). Em máquina com 2+ núcleos, rode 2 processos em paralelo dividindo com `--so perfil:data …`.
    - Títulos do slide 1 curtos (≤ 40 caracteres) para o gancho caber em 2 linhas.
-5. **Conferir:** para pelo menos 1 vídeo de cada perfil, `python3 reel/engine/render.py reel/projetos/<perfil>-<data> --quadros` e abra `build/quadros.png` e `build/capa.png`. Texto cortado, colisão com o gancho ou cena parada → ajuste o `conteudo.json` e gere de novo (o arquivo sai com nome novo `-v2`, nunca sobrescreve).
+5. **Conferir:** para pelo menos 1 vídeo de cada perfil, `python3 reel/engine/render.py reel/projetos/<perfil>-<data> --quadros` e abra `build/quadros.png` e `build/capa.png`. Ouça também 1 trecho (voz clara, sem cortes). Texto cortado, colisão com o gancho ou cena parada → ajuste o `conteudo.json` e gere de novo (o arquivo sai com nome novo `-v2`, nunca sobrescreve).
 6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `semanas/<semana>/reels.json` respondem 200.
-7. **Buffer:** para cada post de `reels.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: 200, title: tema}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
+7. **Buffer:** para cada post de `reels.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: <de reels.json>, title: tema}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
    - Em execução automática (agendada), os posts vão **sempre como rascunho**: o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
 8. **Avisar o Pedro** com um resumo curto: os 21 temas por perfil, link da prévia (`https://github.com/pedrocostab/instagram-midia/blob/main/semanas/<semana>/previa.png`) e "aprove os rascunhos no Buffer".
 
