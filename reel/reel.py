@@ -37,7 +37,7 @@ section.cena{padding-bottom:720px}
 .tela.media{font-size:88px}
 .emo{font-size:300px;line-height:1.1;margin-bottom:10px}
 section.cena.azul{color:var(--fundo-escuro,#000)}
-section.cena.azul .destaque{color:var(--acento);background:#000;padding:0 .12em;border-radius:.12em}
+section.cena.azul .destaque{color:#000;text-decoration:underline;text-decoration-thickness:.1em;text-underline-offset:.1em}
 #legenda.sobre-azul{color:#000;text-shadow:none}
 #legenda.sobre-azul span.ativa{background:#000;color:var(--acento)}
 .lista .item{font-size:74px;padding:24px 44px}
@@ -158,7 +158,11 @@ def cena_html(s, idx, total, cfg, perfil, fala):
 
 
 async def _fala_edge(texto, voz, vel, dest):
-    import edge_tts
+    import edge_tts, os, ssl
+    ca = os.environ.get("SSL_CERT_FILE") or "/root/.ccr/ca-bundle.crt"
+    if Path(ca).exists():   # sessões com proxy próprio: confia no certificado dele
+        import edge_tts.communicate as _c
+        _c.SSL_CTX = ssl.create_default_context(cafile=ca)
     com = edge_tts.Communicate(texto, voz, rate=vel, boundary="WordBoundary")
     marcas = []
     with open(dest, "wb") as f:
