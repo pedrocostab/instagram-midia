@@ -1,3 +1,5 @@
 __pycache__/
 motor/_tmp.html
 reel/projetos/
+reel/papel/motor/node_modules
+reel/papel/motor/spec-*.json
