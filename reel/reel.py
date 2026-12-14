@@ -252,6 +252,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("semana"); ap.add_argument("--so", nargs="*"); ap.add_argument("--desde")
     ap.add_argument("--fps", type=int, default=30)
+    ap.add_argument("--voz-dir", help="pasta com narração já gravada: <perfil>-<data>/C01.aiff…")
     a = ap.parse_args()
     pasta_sem = (RAIZ / a.semana).resolve()
     dados = json.loads((pasta_sem / "conteudo.json").read_text(encoding="utf-8"))
@@ -283,7 +284,13 @@ def main():
             for i, c in enumerate(cenas):
                 (proj / "cenas" / f"c{i+1:02d}.html").write_text(cena_voz_html(c, i, len(cenas), cfg, perfil, falas[i]), encoding="utf-8")
             (proj / "capa.html").write_text(capa_html(post.get("capa") or {"titulo": post.get("tema", "")}, cfg, perfil), encoding="utf-8")
-            narra(proj, perfil, falas)
+            vd = Path(a.voz_dir) / f"{perfil}-{post['data']}" if a.voz_dir else None
+            if vd and vd.is_dir():   # narração já gravada (ex.: vozes do macOS): C01.aiff, C02.aiff…
+                (proj / "narracao_cenas").mkdir(exist_ok=True)
+                for f in sorted(vd.iterdir()):
+                    shutil.copy(f, proj / "narracao_cenas" / f.name)
+            else:
+                narra(proj, perfil, falas)
             eng = AQUI / "engine"
             roda([sys.executable, str(eng / "tempos.py"), str(proj)])
             vj = proj / "video.json"; v = json.loads(vj.read_text(encoding="utf-8"))
