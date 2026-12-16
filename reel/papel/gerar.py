@@ -114,7 +114,7 @@ def ass(palavras, gancho, fim_gancho, perfil, dest):
             if e <= s:
                 continue
             txt = " ".join((("{\\c" + COR_ATIVA[perfil] + "}" + x["w"].upper() + "{\\c&HFFFFFF&}") if j == k else x["w"].upper()) for j, x in enumerate(g))
-            out.append(f"Dialogue: 1,{ts(s)},{ts(e)},Leg,,0,0,0,,{{\\pos(540,1340)\\fs{tam}}}" + txt)
+            out.append(f"Dialogue: 1,{ts(s)},{ts(e)},Leg,,0,0,0,,{{\\pos(540,1420)\\fs{tam}}}" + txt)
     Path(dest).write_text("\n".join(out) + "\n", encoding="utf-8")
 
 

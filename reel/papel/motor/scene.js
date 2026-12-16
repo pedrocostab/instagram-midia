@@ -159,7 +159,7 @@ SPEC.cenas.forEach((c, i) => {
   const order = [];   // [handle, atraso]
   if (c.grafico && GRAF[c.grafico]) {
     const hs = GRAF[c.grafico]; const up = c.grafico !== 'baixa';
-    hs.forEach((hh, k) => order.push([pop(...barPiece(hh * 0.85, (c.grafico === 'candle' || c.grafico === 'lateral') ? (k % 2 ? TH.bars.down : TH.bars.up) : (up ? TH.bars.up : TH.bars.down)), { x: sx - (hs.length - 1) * 0.5 + k * 1.0, z: sz - 1.6, yaw: 0, scale: 0.8 }, i), 0.1 + k * 0.14]));
+    hs.forEach((hh, k) => order.push([pop(...barPiece(hh * 0.8, (c.grafico === 'candle' || c.grafico === 'lateral') ? (k % 2 ? TH.bars.down : TH.bars.up) : (up ? TH.bars.up : TH.bars.down)), { x: sx - (hs.length - 1) * 0.42 + k * 0.84, z: sz - 0.6, yaw: 0, scale: 0.72 }, i), 0.1 + k * 0.14]));
   }
   if (c.emoji) order.push([pop(...emojiBadge(c.emoji, { r: c.grafico ? 1.3 : 1.8, stalk: c.grafico ? 6.0 : ((c.tela || c.num || c.itens) ? 3.6 : 1.6) }), { x: sx, z: sz - 2.6, yaw: 0 }, i), 0.02]);
   if (c.num) order.push([pop(...signPiece([strip(c.num)], { w: Math.max(3.2, strip(c.num).length * 1.05 + 1.2), h: 2.6, size: 1.7, frame: TH.accent2, bg: TH.paper }), { x: sx, z: sz + 0.6, yaw: 0 }, i), 0.08]);
@@ -174,9 +174,9 @@ SPEC.cenas.forEach((c, i) => {
     c.itens.forEach((it, k) => order.push([pop(...signPiece(wrap(it, 12), { w: wI, h: 2.2, size: 0.6, frame: k % 2 ? TH.accent : TH.frame }), { x: (cols === 1 || (k === n - 1 && n % 2)) ? sx : sx + (k % 2 ? 1 : -1) * (wI / 2 + 0.15), z: sz + (c.tela || c.num ? 3.4 : 1.0) + Math.floor(k / 2) * 2.6, yaw: 0 }, i), 0.35 + k * 0.6]));
   }
   if (last) {
-    order.push([pop(...signPiece([SPEC.handle], { w: 6.2, h: 1.7, size: 0.7, frame: TH.accent }), { x: sx, z: sz + (c.tela ? 4.0 : 2.4), yaw: 0 }, i), 0.25]);
+    order.push([pop(...signPiece([SPEC.handle], { w: 6.2, h: 1.7, size: 0.7, frame: TH.accent }), { x: sx, z: sz + (c.tela ? 3.2 : 1.8), yaw: 0 }, i), 0.25]);
     if (!c.emoji) order.push([pop(...emojiBadge(SPEC.icone || '⭐', { r: 1.8 }), { x: sx, z: sz - 1.8, yaw: 0 }, i), 0.05]);
-    if (SPEC.aviso) order.push([pop(...signPiece(wrap(SPEC.aviso, 30), { w: 6.2, h: 1.6, size: 0.4, frame: TH.ink }), { x: sx, z: sz + (c.tela ? 6.0 : 4.8), yaw: 0 }, i), 0.6]);
+    if (SPEC.aviso) order.push([pop(...signPiece(wrap(SPEC.aviso, 30), { w: 5.6, h: 1.4, size: 0.36, frame: TH.ink }), { x: sx, z: sz + 0.2, yaw: 0 }, i), 0.6]);
   }
   // figurantes: uma ou duas pessoas olhando a cena
   if (!last) pop(...personPiece(pick(['#2c2a2e', '#5a3a2a', '#3f4f3a', '#3a4a6a', '#6a2e2e'])), { x: sx + (i % 2 ? 6.4 : -6.4), z: sz - 0.6, yaw: i % 2 ? -0.35 : 0.35 }, -1);
@@ -206,8 +206,8 @@ const camAt = (t) => {
   const az = sd * (0.1 - 0.18 * u), p = last ? 34 + 8 * u : 31 - 4 * u, d = 0.98 * (last ? 24 + 6 * u : (i === 0 ? 30 - 6 * u : 28 - 4 * u));
   // quebra de padrão no 2º segundo: abre num close baixo do primeiro objeto e corta seco para o plano aberto
   if (i === 0 && t < 1.8) {
-    const q = t / 1.8, tg = [sx, 2.8, sz - 1.4];
-    return { tgt: tg, pos: polarCameraPos({ target: tg, azim: -0.05 + 0.08 * q, pitchDeg: 14, dist: 10.5 - 1.5 * q, time: t, drift: 0 }) };
+    const q = t / 1.8, tg = [sx, 3.6, sz - 2.4];
+    return { tgt: tg, pos: polarCameraPos({ target: tg, azim: -0.05 + 0.08 * q, pitchDeg: 18, dist: 15 - 2 * q, time: t, drift: 0 }) };
   }
   return { tgt, pos: polarCameraPos({ target: tgt, azim: az, pitchDeg: p, dist: d, time: t, drift: 0.12 }) };
 };
