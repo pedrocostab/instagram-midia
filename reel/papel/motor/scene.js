@@ -204,6 +204,11 @@ const camAt = (t) => {
   const tgt = [sx, 2.0 + (c0.grafico ? 0.8 : 0), sz + 1.0];
   // zona segura: o assunto fica no terço central (câmera mais afastada, giro pequeno)
   const az = sd * (0.1 - 0.18 * u), p = last ? 34 + 8 * u : 31 - 4 * u, d = 0.98 * (last ? 24 + 6 * u : (i === 0 ? 30 - 6 * u : 28 - 4 * u));
+  // quebra de padrão no 2º segundo: abre num close baixo do primeiro objeto e corta seco para o plano aberto
+  if (i === 0 && t < 1.8) {
+    const q = t / 1.8, tg = [sx, 2.8, sz - 1.4];
+    return { tgt: tg, pos: polarCameraPos({ target: tg, azim: -0.05 + 0.08 * q, pitchDeg: 14, dist: 10.5 - 1.5 * q, time: t, drift: 0 }) };
+  }
   return { tgt, pos: polarCameraPos({ target: tgt, azim: az, pitchDeg: p, dist: d, time: t, drift: 0.12 }) };
 };
 H.setCameraController((t, dt, ctx) => {
