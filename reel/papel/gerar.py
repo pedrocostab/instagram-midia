@@ -65,33 +65,56 @@ def render_parte(spec_nome, a, b, w, h, fps, pasta_frames, porta):
         br.close()
 
 
+# zona segura do Reels (1080x1920): nada importante fora de x 180–900 e y 195–1545
+# (o Instagram cobre o topo, as laterais com botões e a faixa de baixo com legenda/perfil)
+SEG = {"x0": 180, "x1": 900, "y0": 195, "y1": 1545}
+FONTE = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
+
+
+def _larg(txt, tam):
+    from PIL import ImageFont
+    return ImageFont.truetype(FONTE, tam).getlength(txt)
+
+
+def _cabe(txt, tam, maxw):
+    """maior tamanho de fonte <= tam em que txt cabe em maxw pixels"""
+    while tam > 30 and _larg(txt, tam) > maxw:
+        tam -= 2
+    return tam
+
+
 def ass(palavras, gancho, fim_gancho, perfil, dest):
     def ts(t):
         return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
-    linhas = [re.sub(r"\s*[\U0001F000-\U0001FAFF☀-➿️]+\s*", " ", x).strip() for x in gancho.split("|")]
+    larg = SEG["x1"] - SEG["x0"] - 60          # 660 px úteis (sobra para a caixa/contorno)
+    linhas = [re.sub(r"\s*[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]+\s*", " ", x).strip().upper() for x in gancho.split("|")]
+    tg = min(_cabe(l, 74, larg - 40) for l in linhas)
     out = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 2", "",
            "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           "Style: Gancho,Poppins,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,3,20,0,8,60,60,210,1",
-           "Style: Leg,Poppins,104,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,1,0,0,0,100,100,0,0,1,7,4,5,60,60,0,1", "",
+           f"Style: Gancho,Poppins,{tg},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,3,16,0,8,{SEG['x0']},{1080 - SEG['x1']},{SEG['y0'] + 40},1",
+           "Style: Leg,Poppins,92,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,1,0,0,0,100,100,0,0,1,7,4,5,0,0,0,1", "",
            "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
-           f"Dialogue: 0,{ts(0)},{ts(fim_gancho)},Gancho,,0,0,0,,{chr(92)}N".join([""]) + "\\N".join(linhas)]
-    out[-1] = f"Dialogue: 0,{ts(0)},{ts(fim_gancho)},Gancho,,0,0,0,," + "\\N".join(linhas)
+           f"Dialogue: 0,{ts(0)},{ts(fim_gancho)},Gancho,,0,0,0,," + "\\N".join(linhas)]
     grupos, cur = [], []
     for w in palavras:
         cur.append(w)
-        if len(cur) >= 3 or re.search(r"[.,!?:;]$", w["w"]):
-            grupos.append(cur); cur = []
+        if len(cur) >= 3 or re.search(r"[.,!?:;]$", w["w"]) or _larg(" ".join(x["w"].upper() for x in cur), 92) > larg:
+            if len(cur) > 1 and _larg(" ".join(x["w"].upper() for x in cur), 92) > larg:
+                grupos.append(cur[:-1]); cur = [cur[-1]]
+            else:
+                grupos.append(cur); cur = []
     if cur:
         grupos.append(cur)
     for gi, g in enumerate(grupos):
         fim_g = grupos[gi + 1][0]["s"] if gi + 1 < len(grupos) else g[-1]["e"] + 0.6
+        tam = _cabe(" ".join(x["w"].upper() for x in g), 92, larg)
         for k, w in enumerate(g):
             s = w["s"]; e = g[k + 1]["s"] if k + 1 < len(g) else min(fim_g, w["e"] + 0.5)
             if e <= s:
                 continue
             txt = " ".join((("{\\c" + COR_ATIVA[perfil] + "}" + x["w"].upper() + "{\\c&HFFFFFF&}") if j == k else x["w"].upper()) for j, x in enumerate(g))
-            out.append(f"Dialogue: 1,{ts(s)},{ts(e)},Leg,,0,0,0,,{{\\pos(540,1290)}}" + txt)
+            out.append(f"Dialogue: 1,{ts(s)},{ts(e)},Leg,,0,0,0,,{{\\pos(540,1340)\\fs{tam}}}" + txt)
     Path(dest).write_text("\n".join(out) + "\n", encoding="utf-8")
 
 

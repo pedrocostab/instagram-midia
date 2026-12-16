@@ -7,6 +7,15 @@ Você cria e agenda os **Reels** da semana de 3 perfis (desde 08/12/2026 o forma
 
 **Desde 14/12/2026 o visual padrão é PAPEL RECORTADO (papercraft)** — o Pedro aprovou. Depois de `reel/reel.py` (que gera a narração e o MP4 simples), rode `python3 reel/papel/gerar.py semanas/<semana> --fps 24` (2 processos de render; ~10 min por vídeo; precisa de playwright + chromium e `npm` para baixar three.js). Ele monta um mundo de papel por post a partir das `cenas` (emoji → distintivo, `tela`/`num`/`rotulo`/`itens` → placas, `grafico` → barras), com cenário temático por perfil, reaproveita o áudio narrado e queima gancho + legenda karaokê. Saída `reels/<data>/<pasta>-<slug>-papel.mp4` e o campo `video_papel` em `reels.json`: **é esse vídeo que vai para o Buffer**. Motor: `reel/papel/motor/scene.js`. Exemplo feito à mão (mais rico): `reel/papel/tulipa/`.
 
+## Zona segura (obrigatória — pedido do Pedro, 15/12/2026)
+Nada importante (texto, rosto, número, placa, legenda, gancho) fora do retângulo **x 180–900, y 195–1545** num quadro 1080×1920. O Instagram cobre o topo (~10 %), as laterais (~17 % de cada lado, com os botões) e a faixa de baixo (~20 %, com perfil e legenda). O gerador já respeita: gancho com fonte que cabe em 660 px, legenda karaokê centrada em y=1340 com tamanho ajustado, e cenário em coluna central (distintivo em cima, placa embaixo, itens em grade 2×2). Ao conferir quadros, sobreponha a máscara vermelha e veja se algo de foco cai fora.
+
+## Fórmula de roteiro (obrigatória)
+**Estruturas que viralizaram (referências do Pedro, 15/12/2026):**
+1. **Método em passos** (ex.: @czaar.dev, 1,9 mi de views): Gancho com promessa de resultado ("Como obrigar o Instagram a mostrar seu Reel pra +1.000.000") → **Prova** com número que sobe ("saí de 11 → 13 mil seguidores em 3 semanas") → **Passos** numerados "PASSO 01/04…04/04" (um por cena, rápidos) → **Virada** (o resultado entregue) → CTA "COMENTA 'PALAVRA'". Ótimo para @agentscreation e aulas do @mercadodeformafacil.
+2. **"E se…?" com jornada contínua** (ex.: @pudimarin, 473 mil curtidas, papel/feltro): pergunta curiosa ("E se você cavasse um buraco que atravessa a Terra?"), um personagem numa viagem contínua, um **painel fixo no topo com um número mudando** (km/h, minutos, R$, %), legenda de 2–3 palavras com 1 palavra em destaque, e virada final que amarra ao tema do perfil. Ótimo para @mercadodeformafacil (ex.: "e se você investisse R$ 1 por dia desde 1994?") e @unbrokenmindset.co.
+Em ambos: algo muda na tela a cada 1–2 s e há um número que o espectador quer ver chegar ao fim.
+
 ## Fórmula de roteiro (obrigatória)
 - **0–2 s:** a frase mais forte é a 1ª coisa falada e escrita: número chocante, contradição ("Você está usando IA do jeito errado"), história com data/nome ("Em 1637, uma flor valeu uma casa"), ou "ninguém te conta". Nada de introdução.
 - **Uma ideia por vídeo**, 7–10 cenas, 55–95 palavras faladas (20–35 s). Frases curtas, uma por cena.

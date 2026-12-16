@@ -159,24 +159,24 @@ SPEC.cenas.forEach((c, i) => {
   const order = [];   // [handle, atraso]
   if (c.grafico && GRAF[c.grafico]) {
     const hs = GRAF[c.grafico]; const up = c.grafico !== 'baixa';
-    hs.forEach((hh, k) => order.push([pop(...barPiece(hh, (c.grafico === 'candle' || c.grafico === 'lateral') ? (k % 2 ? TH.bars.down : TH.bars.up) : (up ? TH.bars.up : TH.bars.down)), { x: sx - (hs.length - 1) * 0.65 + k * 1.3, z: sz - 2.2, yaw: 0 }, i), 0.1 + k * 0.14]));
+    hs.forEach((hh, k) => order.push([pop(...barPiece(hh * 0.85, (c.grafico === 'candle' || c.grafico === 'lateral') ? (k % 2 ? TH.bars.down : TH.bars.up) : (up ? TH.bars.up : TH.bars.down)), { x: sx - (hs.length - 1) * 0.5 + k * 1.0, z: sz - 1.6, yaw: 0, scale: 0.8 }, i), 0.1 + k * 0.14]));
   }
-  if (c.emoji) order.push([pop(...emojiBadge(c.emoji, { r: c.grafico ? 1.4 : 2.0, stalk: c.grafico ? 3.6 : 1.6 }), { x: c.grafico ? sx + 5 : (c.tela || c.num) ? sx - 3.0 : sx, z: sz - 1.4, yaw: 0.08 }, i), 0.02]);
-  if (c.num) order.push([pop(...signPiece([strip(c.num)], { w: Math.max(3.2, strip(c.num).length * 1.05 + 1.2), h: 2.6, size: 1.7, frame: TH.accent2, bg: TH.paper }), { x: c.emoji && !c.grafico ? sx + 1.6 : sx, z: sz + 0.4, yaw: 0 }, i), 0.08]);
+  if (c.emoji) order.push([pop(...emojiBadge(c.emoji, { r: c.grafico ? 1.3 : 1.8, stalk: c.grafico ? 6.0 : ((c.tela || c.num || c.itens) ? 3.6 : 1.6) }), { x: sx, z: sz - 2.6, yaw: 0 }, i), 0.02]);
+  if (c.num) order.push([pop(...signPiece([strip(c.num)], { w: Math.max(3.2, strip(c.num).length * 1.05 + 1.2), h: 2.6, size: 1.7, frame: TH.accent2, bg: TH.paper }), { x: sx, z: sz + 0.6, yaw: 0 }, i), 0.08]);
   if (c.tipo === 'citacao' || (c.tela && !c.num)) {
-    const lines = wrap(c.tela, 13), w = Math.min(7.2, Math.max(4.6, Math.max(...lines.map((l) => l.length)) * 0.52 + 1.4)), h = 1.2 + lines.length * 1.1;
-    order.push([pop(...signPiece(lines, { w, h, size: 0.95, hi, frame: c.tipo === 'citacao' ? '#b98a4a' : TH.frame }), { x: c.emoji && !c.grafico ? sx + 1.3 : sx, z: sz + (c.grafico ? 2.6 : 1.4), yaw: 0 }, i), 0.12]);
+    const lines = wrap(c.tela, 12), w = Math.min(6.2, Math.max(4.4, Math.max(...lines.map((l) => l.length)) * 0.5 + 1.3)), h = 1.2 + lines.length * 1.1;
+    order.push([pop(...signPiece(lines, { w, h, size: 0.95, hi, frame: c.tipo === 'citacao' ? '#b98a4a' : TH.frame }), { x: sx, z: sz + (c.grafico ? 2.6 : 1.0), yaw: 0 }, i), 0.12]);
     if (c.autor) order.push([pop(...signPiece(['— ' + strip(c.autor)], { w: 5, h: 1.3, size: 0.7, frame: TH.accent }), { x: sx + 2, z: sz + 4, yaw: 0 }, i), 0.8]);
   }
-  if (c.rotulo) order.push([pop(...signPiece(wrap(c.rotulo, 20), { w: 6.4, h: 1.5, size: 0.62, frame: TH.accent }), { x: c.emoji && !c.grafico ? sx + 1.6 : sx, z: sz + 3.2, yaw: 0 }, i), 0.5]);
+  if (c.rotulo) order.push([pop(...signPiece(wrap(c.rotulo, 18), { w: 5.8, h: 1.5, size: 0.62, frame: TH.accent }), { x: sx, z: sz + 3.2, yaw: 0 }, i), 0.5]);
   if (c.itens && c.itens.length) {
-    const n = c.itens.length, wI = Math.min(3.6, 9.6 / n);
-    c.itens.forEach((it, k) => order.push([pop(...signPiece(wrap(it, 12), { w: wI, h: 2.2, size: 0.6, frame: k % 2 ? TH.accent : TH.frame }), { x: sx - (n - 1) * (wI + 0.3) / 2 + k * (wI + 0.3), z: sz + (c.tela || c.num ? 3.6 : 1.2), yaw: 0 }, i), 0.35 + k * 0.6]));
+    const n = c.itens.length, wI = 2.7, cols = n === 1 ? 1 : 2;
+    c.itens.forEach((it, k) => order.push([pop(...signPiece(wrap(it, 12), { w: wI, h: 2.2, size: 0.6, frame: k % 2 ? TH.accent : TH.frame }), { x: (cols === 1 || (k === n - 1 && n % 2)) ? sx : sx + (k % 2 ? 1 : -1) * (wI / 2 + 0.15), z: sz + (c.tela || c.num ? 3.4 : 1.0) + Math.floor(k / 2) * 2.6, yaw: 0 }, i), 0.35 + k * 0.6]));
   }
   if (last) {
-    order.push([pop(...signPiece([SPEC.handle], { w: Math.max(7, SPEC.handle.length * 0.5 + 1.5), h: 1.8, size: 0.78, frame: TH.accent }), { x: sx, z: sz + (c.tela ? 4.0 : 2.4), yaw: 0 }, i), 0.25]);
+    order.push([pop(...signPiece([SPEC.handle], { w: 6.2, h: 1.7, size: 0.7, frame: TH.accent }), { x: sx, z: sz + (c.tela ? 4.0 : 2.4), yaw: 0 }, i), 0.25]);
     if (!c.emoji) order.push([pop(...emojiBadge(SPEC.icone || '⭐', { r: 1.8 }), { x: sx, z: sz - 1.8, yaw: 0 }, i), 0.05]);
-    if (SPEC.aviso) order.push([pop(...signPiece(wrap(SPEC.aviso, 30), { w: 8, h: 1.6, size: 0.45, frame: TH.ink }), { x: sx, z: sz + (c.tela ? 6.0 : 4.8), yaw: 0 }, i), 0.6]);
+    if (SPEC.aviso) order.push([pop(...signPiece(wrap(SPEC.aviso, 30), { w: 6.2, h: 1.6, size: 0.4, frame: TH.ink }), { x: sx, z: sz + (c.tela ? 6.0 : 4.8), yaw: 0 }, i), 0.6]);
   }
   // figurantes: uma ou duas pessoas olhando a cena
   if (!last) pop(...personPiece(pick(['#2c2a2e', '#5a3a2a', '#3f4f3a', '#3a4a6a', '#6a2e2e'])), { x: sx + (i % 2 ? 6.4 : -6.4), z: sz - 0.6, yaw: i % 2 ? -0.35 : 0.35 }, -1);
@@ -201,8 +201,9 @@ const camAt = (t) => {
   let i = 0; while (i < N - 1 && t >= T[i + 1]) i++;
   const u = ease((t - T[i]) / (T[i + 1] - T[i])), [sx, sz] = SPOT[i], sd = i % 2 ? 1 : -1, last = i === N - 1;
   const c0 = SPEC.cenas[i], off = c0.emoji && !c0.grafico && (c0.tela || c0.num) ? -0.8 : 0;
-  const tgt = [sx + off, 2.6 + (c0.grafico ? 0.6 : 0), sz + 0.6];
-  const az = sd * (0.18 - 0.3 * u), p = last ? 34 + 10 * u : 31 - 4 * u, d = last ? 24 + 8 * u : (i === 0 ? 30 - 7 * u : 28 - 4 * u);
+  const tgt = [sx, 2.0 + (c0.grafico ? 0.8 : 0), sz + 1.0];
+  // zona segura: o assunto fica no terço central (câmera mais afastada, giro pequeno)
+  const az = sd * (0.1 - 0.18 * u), p = last ? 34 + 8 * u : 31 - 4 * u, d = 0.98 * (last ? 24 + 6 * u : (i === 0 ? 30 - 6 * u : 28 - 4 * u));
   return { tgt, pos: polarCameraPos({ target: tgt, azim: az, pitchDeg: p, dist: d, time: t, drift: 0.12 }) };
 };
 H.setCameraController((t, dt, ctx) => {
