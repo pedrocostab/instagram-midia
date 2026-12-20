@@ -867,8 +867,8 @@
     },
     {
      "fala": "Exemplo: quem gasta dois mil por mês guarda de seis a vinte e quatro mil.",
-     "num": "R$ 6 a 24 mil",
-     "rotulo": "gasto de R$ 2 mil"
+     "num": "6 a 24",
+     "rotulo": "mil reais"
     },
     {
      "fala": "Ela precisa estar num lugar seguro e que você saque rápido.",
