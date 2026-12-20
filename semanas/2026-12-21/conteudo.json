@@ -1,0 +1,1160 @@
+{
+ "semana": "2026-12-21",
+ "formato": "narrado",
+ "posts": [
+  {
+   "perfil": "mercado",
+   "data": "2026-12-21",
+   "hora": "19:07",
+   "tema": "Isaac Newton perdeu dinheiro na bolsa",
+   "gancho": "O GÊNIO QUE 🍎|PERDEU NA BOLSA",
+   "capa": {
+    "kicker": "Londres, 1720",
+    "titulo": "Newton perdeu na __bolsa__"
+   },
+   "cenas": [
+    {
+     "fala": "O maior gênio da física perdeu dinheiro na bolsa.",
+     "emoji": "🍎",
+     "tela": "O gênio que __perdeu__"
+    },
+    {
+     "fala": "Londres, 1720. Todo mundo comprava ações da Companhia dos Mares do Sul.",
+     "emoji": "⛵",
+     "tela": "Mares do __Sul__"
+    },
+    {
+     "fala": "Isaac Newton comprou cedo. E em abril vendeu com um lucro enorme.",
+     "num": "abril",
+     "rotulo": "vendeu no lucro"
+    },
+    {
+     "fala": "Só que a ação continuou subindo. E os amigos dele, ficando ricos.",
+     "grafico": "alta"
+    },
+    {
+     "fala": "Em junho, Newton não aguentou e comprou de novo. Quase no topo.",
+     "emoji": "😬",
+     "tela": "Comprou no __topo__"
+    },
+    {
+     "fala": "Em setembro, a bolha estourou.",
+     "grafico": "baixa"
+    },
+    {
+     "fala": "Perdeu o lucro inteiro e mais um pouco. Numa carta, escreveu: perdi muito.",
+     "tela": "\"Perdi __muito__\""
+    },
+    {
+     "fala": "A lição: inteligência não protege ninguém do medo de ficar de fora.",
+     "tela": "Medo de ficar de __fora__"
+    },
+    {
+     "fala": "Manda esse vídeo pra quem compra só porque todo mundo está comprando.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Nem Isaac Newton escapou do medo de ficar de fora. 🍎\n\nVocê já comprou algo só porque estava subindo?\n\nFontes: Andrew Odlyzko, \"Isaac Newton and the perils of the financial South Sea\", Physics Today (2020); Newton and the Mint, Universidade de Oxford.\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#historiadomercado #bolha #educacaofinanceira #investimentos #mercadodeformafacil",
+   "alt": "Vídeo narrado sobre Isaac Newton e a bolha dos Mares do Sul em 1720."
+  },
+  {
+   "perfil": "agents",
+   "data": "2026-12-21",
+   "hora": "20:43",
+   "tema": "Seu primeiro agente em 4 passos",
+   "gancho": "SEU 1º AGENTE 🤖|EM 4 PASSOS",
+   "capa": {
+    "kicker": "Método em passos",
+    "titulo": "Seu primeiro agente em __4 passos__"
+   },
+   "cenas": [
+    {
+     "fala": "Como criar seu primeiro agente de IA hoje, sem saber programar.",
+     "emoji": "🤖",
+     "tela": "Sem __programar__"
+    },
+    {
+     "fala": "Eu uso esse método pra publicar este perfil sozinho, todo dia.",
+     "num": "7/7",
+     "rotulo": "posts por semana"
+    },
+    {
+     "fala": "Passo um: escolha uma tarefa chata que você repete toda semana.",
+     "num": "01/04",
+     "rotulo": "tarefa repetida"
+    },
+    {
+     "fala": "Passo dois: escreva o passo a passo como se fosse pra um estagiário.",
+     "num": "02/04",
+     "rotulo": "manual do estagiário"
+    },
+    {
+     "fala": "Passo três: dê acesso só ao que ele precisa. Nada além.",
+     "num": "03/04",
+     "rotulo": "acesso mínimo"
+    },
+    {
+     "fala": "Passo quatro: ele faz, você aprova antes de sair.",
+     "num": "04/04",
+     "rotulo": "você aprova"
+    },
+    {
+     "fala": "Pronto. Uma tarefa a menos na sua semana. Pra sempre.",
+     "emoji": "✅",
+     "tela": "Uma tarefa a __menos__"
+    },
+    {
+     "fala": "Comenta agente que eu te mostro qual tarefa começar.",
+     "tela": "Comenta __AGENTE__"
+    }
+   ],
+   "legenda": "Seu primeiro agente em 4 passos, sem código. 🤖\n\nQual tarefa chata você delegaria primeiro? Comenta \"AGENTE\".\n\n#agentesdeia #inteligenciaartificial #produtividade #automacao #agentscreation",
+   "alt": "Vídeo narrado com quatro passos para criar o primeiro agente de IA."
+  },
+  {
+   "perfil": "unbroken",
+   "data": "2026-12-21",
+   "hora": "21:23",
+   "tema": "The longest night",
+   "gancho": "TONIGHT IS THE 🌙|LONGEST NIGHT",
+   "capa": {
+    "kicker": "Winter solstice",
+    "titulo": "The __longest__ night"
+   },
+   "cenas": [
+    {
+     "fala": "Tonight is the longest night of the year. And that's good news.",
+     "emoji": "🌙",
+     "tela": "The __longest__ night"
+    },
+    {
+     "fala": "From tomorrow, every day gets a little brighter.",
+     "emoji": "🌅",
+     "tela": "A little __brighter__"
+    },
+    {
+     "fala": "Not much. Just a minute or two.",
+     "num": "+1 min",
+     "rotulo": "every day"
+    },
+    {
+     "fala": "Nobody notices it at first.",
+     "tela": "Nobody __notices__"
+    },
+    {
+     "fala": "But a few months later, it's summer.",
+     "emoji": "☀️",
+     "tela": "Then it's __summer__"
+    },
+    {
+     "fala": "Your hard season works the same way.",
+     "tela": "Your hard __season__"
+    },
+    {
+     "fala": "The darkest point is also the turning point.",
+     "tela": "The __turning__ point"
+    },
+    {
+     "fala": "Keep going one small step a day. The light is already coming back.",
+     "emoji": "💪",
+     "tela": "Keep __going__"
+    },
+    {
+     "fala": "Send this to someone in their longest night.",
+     "tela": ""
+    }
+   ],
+   "legenda": "The darkest night is also the turning point. 🌙\n\nWho needs to hear this today? Send it to them.\n\n#resilience #mindset #keepgoing #motivation #unbrokenmindset",
+   "alt": "Narrated video comparing the winter solstice to hard seasons in life."
+  },
+  {
+   "perfil": "mercado",
+   "data": "2026-12-22",
+   "hora": "19:07",
+   "tema": "Gráficos do zero · aula 7 · tendência lateral",
+   "gancho": "QUANDO O GRÁFICO 📊|NÃO DECIDE NADA",
+   "capa": {
+    "kicker": "Gráficos do zero · aula 7",
+    "titulo": "Quando o gráfico __não decide__"
+   },
+   "cenas": [
+    {
+     "fala": "Na maior parte do tempo, o gráfico não está subindo nem caindo.",
+     "emoji": "📊",
+     "tela": "Nem sobe, nem __cai__"
+    },
+    {
+     "fala": "Ele anda de lado. Isso se chama lateralização.",
+     "grafico": "lateral",
+     "rotulo": "Lateral"
+    },
+    {
+     "fala": "É um cabo de guerra: compradores e vendedores com a mesma força.",
+     "emoji": "🪢",
+     "tela": "Cabo de __guerra__"
+    },
+    {
+     "fala": "O preço bate num teto e volta. Bate num piso e volta.",
+     "itens": [
+      "Teto",
+      "Piso"
+     ]
+    },
+    {
+     "fala": "Lembra da aula de suporte e resistência? É exatamente isso.",
+     "tela": "Suporte e __resistência__"
+    },
+    {
+     "fala": "O erro do iniciante é achar que algo vai acontecer a qualquer momento.",
+     "emoji": "⏳",
+     "tela": "Paciência"
+    },
+    {
+     "fala": "A lateral só termina quando um lado vence. Aí vem o rompimento.",
+     "grafico": "rompimento"
+    },
+    {
+     "fala": "Resumo: lateral é indecisão. Não é sinal de nada.",
+     "tela": "Lateral = __indecisão__"
+    },
+    {
+     "fala": "Comenta lateral se a aula sete ficou clara.",
+     "tela": "Comenta __LATERAL__"
+    }
+   ],
+   "legenda": "Nem todo gráfico está indo a algum lugar. 📊\n\nGráficos do zero, aula 7. Ficou claro? Comenta \"lateral\".\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#analisetecnica #graficos #bolsadevalores #educacaofinanceira #mercadodeformafacil",
+   "alt": "Vídeo narrado explicando o que é um mercado lateral no gráfico de preços."
+  },
+  {
+   "perfil": "agents",
+   "data": "2026-12-22",
+   "hora": "20:43",
+   "tema": "Um exemplo vale mais que 100 instruções",
+   "gancho": "MOSTRE, NÃO 👀|EXPLIQUE",
+   "capa": {
+    "kicker": "Como pedir",
+    "titulo": "Um __exemplo__ vale 100 regras"
+   },
+   "cenas": [
+    {
+     "fala": "Você escreve dez linhas de regras e a IA erra o tom mesmo assim.",
+     "emoji": "😤",
+     "tela": "10 regras, tom __errado__"
+    },
+    {
+     "fala": "O problema não é a IA. É que você está explicando em vez de mostrar.",
+     "tela": "Explicar ≠ __mostrar__"
+    },
+    {
+     "fala": "Faz assim: cola um exemplo que você já aprovou.",
+     "emoji": "📋",
+     "tela": "Cole um __exemplo__"
+    },
+    {
+     "fala": "Um e-mail antigo seu. Um post que deu certo. Um relatório bom.",
+     "itens": [
+      "E-mail",
+      "Post",
+      "Relatório"
+     ]
+    },
+    {
+     "fala": "E escreve: faça no mesmo estilo deste.",
+     "tela": "\"No mesmo __estilo__\""
+    },
+    {
+     "fala": "Dois exemplos diferentes são ainda melhores. Ela entende o padrão.",
+     "num": "2",
+     "rotulo": "exemplos = padrão"
+    },
+    {
+     "fala": "Um exemplo vale mais que cem instruções.",
+     "tela": "1 exemplo > 100 __regras__"
+    },
+    {
+     "fala": "Salva e testa no seu próximo pedido.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Pare de descrever. Mostre um exemplo. 👀\n\nQual exemplo seu você daria para a IA copiar o estilo?\n\n#prompts #inteligenciaartificial #agentesdeia #produtividade #agentscreation",
+   "alt": "Vídeo narrado sobre usar exemplos em vez de longas instruções ao pedir algo para a IA."
+  },
+  {
+   "perfil": "unbroken",
+   "data": "2026-12-22",
+   "hora": "21:23",
+   "tema": "Franklin's 13 virtues",
+   "gancho": "FRANKLIN TRACKED 📖|HIS FLAWS DAILY",
+   "capa": {
+    "kicker": "Philadelphia, 1720s",
+    "titulo": "Franklin's __13__ virtues"
+   },
+   "cenas": [
+    {
+     "fala": "Benjamin Franklin kept a scorecard of his own flaws. Every single day.",
+     "emoji": "📖",
+     "tela": "A scorecard of __flaws__"
+    },
+    {
+     "fala": "As a young man, he wrote down thirteen virtues he wanted.",
+     "num": "13",
+     "rotulo": "virtues"
+    },
+    {
+     "fala": "Order. Silence. Frugality. Sincerity.",
+     "itens": [
+      "Order",
+      "Silence",
+      "Frugality",
+      "Sincerity"
+     ]
+    },
+    {
+     "fala": "He drew a little table, one line per virtue, one column per day.",
+     "emoji": "✏️",
+     "tela": "One line per __virtue__"
+    },
+    {
+     "fala": "Every slip got a black dot.",
+     "tela": "Every slip, a __dot__"
+    },
+    {
+     "fala": "He focused on just one virtue per week.",
+     "num": "1",
+     "rotulo": "virtue per week"
+    },
+    {
+     "fala": "He found far more faults than he imagined. But he watched the dots shrink.",
+     "tela": "Watch the dots __shrink__"
+    },
+    {
+     "fala": "You don't fix everything at once. Pick one thing this week.",
+     "tela": "Pick __one__ thing"
+    },
+    {
+     "fala": "Comment the one virtue you're working on.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Franklin didn't fix everything at once. One virtue per week. 📖\n\nWhich one are you working on this week?\n\nSource: The Autobiography of Benjamin Franklin.\n\n#benjaminfranklin #discipline #habits #selfimprovement #unbrokenmindset",
+   "alt": "Narrated video about Benjamin Franklin's 13 virtues chart."
+  },
+  {
+   "perfil": "mercado",
+   "data": "2026-12-23",
+   "hora": "19:07",
+   "tema": "O 13º antes de gastar",
+   "gancho": "O SEU 13º 💸|SUMIU DE NOVO?",
+   "capa": {
+    "kicker": "Fim de ano",
+    "titulo": "Seu 13º some em __janeiro__?"
+   },
+   "cenas": [
+    {
+     "fala": "Todo ano o décimo terceiro cai. E em janeiro ninguém sabe pra onde foi.",
+     "emoji": "💸",
+     "tela": "Pra onde __foi__?"
+    },
+    {
+     "fala": "Ele existe por lei desde 1962. É um salário extra por ano.",
+     "num": "1962",
+     "rotulo": "Lei 4.090"
+    },
+    {
+     "fala": "Antes de gastar, passe ele por três perguntas.",
+     "num": "3",
+     "rotulo": "perguntas"
+    },
+    {
+     "fala": "Um. Eu tenho dívida com juros altos? Ela vem primeiro.",
+     "num": "1",
+     "rotulo": "dívida cara primeiro"
+    },
+    {
+     "fala": "Dois. Janeiro tem IPVA, IPTU, material escolar? Separe agora.",
+     "num": "2",
+     "rotulo": "contas de janeiro"
+    },
+    {
+     "fala": "Três. Tenho reserva de emergência? Uma parte vai pra ela.",
+     "num": "3",
+     "rotulo": "reserva"
+    },
+    {
+     "fala": "O que sobrar, aí sim: gaste sem culpa.",
+     "emoji": "🎁",
+     "tela": "Gaste sem __culpa__"
+    },
+    {
+     "fala": "Dinheiro sem destino some. Dinheiro com destino trabalha.",
+     "tela": "Dê um __destino__"
+    },
+    {
+     "fala": "Manda pra quem recebeu o décimo terceiro esse mês.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Três perguntas antes de gastar o 13º. 💸\n\nQual vai ser o destino do seu este ano?\n\nFonte: Lei nº 4.090, de 13 de julho de 1962 (planalto.gov.br).\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#decimoterceiro #educacaofinanceira #financaspessoais #dinheiro #mercadodeformafacil",
+   "alt": "Vídeo narrado com três perguntas para decidir o destino do 13º salário."
+  },
+  {
+   "perfil": "agents",
+   "data": "2026-12-23",
+   "hora": "20:43",
+   "tema": "Agente organiza seus presentes de Natal",
+   "gancho": "FALTAM 2 DIAS 🎁|E A LISTA?",
+   "capa": {
+    "kicker": "Tarefa para delegar",
+    "titulo": "Delegue a lista de __presentes__"
+   },
+   "cenas": [
+    {
+     "fala": "Faltam dois dias pro Natal e você ainda não sabe o que dar pra metade da família.",
+     "emoji": "🎁",
+     "num": "2 dias"
+    },
+    {
+     "fala": "Isso é trabalho de agente.",
+     "emoji": "🤖",
+     "tela": "Trabalho de __agente__"
+    },
+    {
+     "fala": "Passe três coisas: quem é a pessoa, do que ela gosta e quanto quer gastar.",
+     "itens": [
+      "Quem",
+      "Gostos",
+      "Orçamento"
+     ]
+    },
+    {
+     "fala": "Peça três ideias por pessoa, dentro do orçamento.",
+     "num": "3",
+     "rotulo": "ideias por pessoa"
+    },
+    {
+     "fala": "E uma tabela com o total no final.",
+     "emoji": "📋",
+     "tela": "Tabela com __total__"
+    },
+    {
+     "fala": "O agente pesquisa e compara. Quem escolhe e compra é você.",
+     "tela": "Você __escolhe__"
+    },
+    {
+     "fala": "Em dez minutos a lista está pronta e a conta fechada.",
+     "num": "10 min",
+     "rotulo": "lista pronta"
+    },
+    {
+     "fala": "Manda pra quem ainda não comprou nada.",
+     "tela": ""
+    }
+   ],
+   "legenda": "A lista de presentes também pode ser delegada. 🎁\n\nPra quem é o presente mais difícil da sua lista?\n\n#natal #agentesdeia #inteligenciaartificial #produtividade #agentscreation",
+   "alt": "Vídeo narrado mostrando como pedir a um agente de IA uma lista de presentes de Natal."
+  },
+  {
+   "perfil": "unbroken",
+   "data": "2026-12-23",
+   "hora": "21:23",
+   "tema": "Trust thyself",
+   "gancho": "STOP ASKING 🔥|FOR PERMISSION",
+   "capa": {
+    "kicker": "Emerson, 1841",
+    "titulo": "Trust __thyself__"
+   },
+   "cenas": [
+    {
+     "fala": "You already know what you want to do. You're just waiting for permission.",
+     "emoji": "🔥",
+     "tela": "Waiting for __permission__"
+    },
+    {
+     "fala": "In 1841, Ralph Waldo Emerson wrote an essay called Self-Reliance.",
+     "num": "1841",
+     "rotulo": "Self-Reliance"
+    },
+    {
+     "fala": "Three words from it changed how people thought about confidence.",
+     "num": "3",
+     "rotulo": "words"
+    },
+    {
+     "tipo": "citacao",
+     "fala": "Trust thyself: every heart vibrates to that iron string.",
+     "texto": "Trust thyself: every heart vibrates to that iron string.",
+     "autor": "Ralph Waldo Emerson",
+     "tela": "Trust __thyself__"
+    },
+    {
+     "fala": "Meaning: your own voice is worth listening to.",
+     "tela": "Your voice __matters__"
+    },
+    {
+     "fala": "Not every opinion around you deserves a vote.",
+     "emoji": "🗳️",
+     "tela": "Not everyone gets a __vote__"
+    },
+    {
+     "fala": "Ask for advice. Then decide for yourself.",
+     "tela": "Then __decide__"
+    },
+    {
+     "fala": "Save this for the next time you doubt yourself.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Ask for advice. Then decide for yourself. 🔥\n\nWhat would you do if you didn't need permission?\n\nQuote: Ralph Waldo Emerson, \"Self-Reliance\" (1841).\n\n#emerson #selfconfidence #selfreliance #mindset #unbrokenmindset",
+   "alt": "Narrated video about Emerson's essay Self-Reliance."
+  },
+  {
+   "perfil": "mercado",
+   "data": "2026-12-24",
+   "hora": "19:07",
+   "tema": "A mensagem escondida no 1º bloco do bitcoin",
+   "gancho": "A MENSAGEM NO 1º 🔐|BLOCO DO BITCOIN",
+   "capa": {
+    "kicker": "3 de janeiro de 2009",
+    "titulo": "A mensagem __escondida__ do bitcoin"
+   },
+   "cenas": [
+    {
+     "fala": "O primeiro bloco do bitcoin tem uma manchete de jornal escondida dentro.",
+     "emoji": "🔐",
+     "tela": "Uma __manchete__ escondida"
+    },
+    {
+     "fala": "Três de janeiro de 2009. Satoshi Nakamoto cria o bloco gênese.",
+     "num": "2009",
+     "rotulo": "bloco gênese"
+    },
+    {
+     "fala": "Dentro dele, uma frase do jornal britânico The Times daquele dia.",
+     "emoji": "📰",
+     "tela": "The __Times__"
+    },
+    {
+     "fala": "Ministro à beira de um segundo resgate aos bancos.",
+     "tela": "\"Segundo __resgate__ aos bancos\""
+    },
+    {
+     "fala": "Era o meio da crise de 2008. Governos salvando bancos com dinheiro público.",
+     "grafico": "baixa"
+    },
+    {
+     "fala": "A manchete funciona como carimbo de data. E como recado.",
+     "emoji": "✉️",
+     "tela": "Carimbo e __recado__"
+    },
+    {
+     "fala": "Curiosidade: os cinquenta bitcoins desse bloco não podem ser gastos.",
+     "num": "50",
+     "rotulo": "BTC travados"
+    },
+    {
+     "fala": "Entender por que algo nasceu ajuda a entender o que ele é.",
+     "tela": "Entenda a __origem__"
+    },
+    {
+     "fala": "Segue pra próxima história do mercado.",
+     "tela": ""
+    }
+   ],
+   "legenda": "O bitcoin nasceu com um recado escondido. 🔐\n\nVocê já conhecia essa história?\n\nFonte: Decrypt, \"The Bitcoin Genesis Block: How It All Started\" (2024); manchete do The Times de 03/01/2009.\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#bitcoin #cripto #historiadomercado #educacaofinanceira #mercadodeformafacil",
+   "alt": "Vídeo narrado sobre a manchete do The Times gravada no primeiro bloco do bitcoin."
+  },
+  {
+   "perfil": "agents",
+   "data": "2026-12-24",
+   "hora": "20:43",
+   "tema": "Nunca dê a senha ao agente",
+   "gancho": "SEU AGENTE TEM 🔑|A SUA SENHA?",
+   "capa": {
+    "kicker": "Segurança",
+    "titulo": "Não dê a __chave__ da casa"
+   },
+   "cenas": [
+    {
+     "fala": "Você daria a chave da sua casa inteira pra alguém regar uma planta?",
+     "emoji": "🔑",
+     "tela": "A chave da __casa__?"
+    },
+    {
+     "fala": "É isso que muita gente faz com agente de IA.",
+     "emoji": "🤖",
+     "tela": "Acesso __total__"
+    },
+    {
+     "fala": "Entrega a senha do e-mail, do banco, de tudo.",
+     "itens": [
+      "E-mail",
+      "Banco",
+      "Tudo"
+     ]
+    },
+    {
+     "fala": "A regra é a do menor acesso possível.",
+     "tela": "Menor __acesso__"
+    },
+    {
+     "fala": "Precisa ler a agenda? Dê só leitura da agenda.",
+     "emoji": "📅",
+     "tela": "Só __leitura__"
+    },
+    {
+     "fala": "Precisa enviar algo? Ele prepara e você aprova.",
+     "tela": "Ele prepara, você __aprova__"
+    },
+    {
+     "fala": "E dinheiro nunca sai sem você clicar.",
+     "emoji": "💳",
+     "tela": "Dinheiro: só __você__"
+    },
+    {
+     "fala": "Salva esse vídeo antes de conectar seu primeiro agente.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Dê ao agente só a chave do cômodo que ele precisa. 🔑\n\nQue acesso você já deu sem pensar?\n\n#segurancadigital #agentesdeia #inteligenciaartificial #privacidade #agentscreation",
+   "alt": "Vídeo narrado sobre dar a agentes de IA apenas o acesso mínimo necessário."
+  },
+  {
+   "perfil": "unbroken",
+   "data": "2026-12-24",
+   "hora": "21:23",
+   "tema": "The comparison trap",
+   "gancho": "THEIR HIGHLIGHT 📱|VS YOUR REAL LIFE",
+   "capa": {
+    "kicker": "Holiday season",
+    "titulo": "Stop __comparing__ tonight"
+   },
+   "cenas": [
+    {
+     "fala": "Tonight you'll scroll past a hundred perfect families. Don't believe all of it.",
+     "emoji": "📱",
+     "tela": "100 __perfect__ families"
+    },
+    {
+     "fala": "You're seeing their best five seconds.",
+     "num": "5 s",
+     "rotulo": "their highlight"
+    },
+    {
+     "fala": "And comparing it to your whole messy year.",
+     "tela": "Your whole __year__"
+    },
+    {
+     "fala": "That's not a fair fight.",
+     "emoji": "🥊",
+     "tela": "Not a fair __fight__"
+    },
+    {
+     "fala": "Nobody posts the argument in the kitchen. Or the empty chair.",
+     "tela": "Nobody posts __that__"
+    },
+    {
+     "fala": "Put the phone down for one hour.",
+     "num": "1 h",
+     "rotulo": "phone down"
+    },
+    {
+     "fala": "Look at what's actually in front of you.",
+     "emoji": "🏠",
+     "tela": "What's in __front__ of you"
+    },
+    {
+     "fala": "Your life isn't a highlight reel. It's real. That's better.",
+     "tela": "Real is __better__"
+    },
+    {
+     "fala": "Send this to someone who needs it tonight.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Their highlight reel is not your real life. 📱\n\nWho are you spending tonight with?\n\n#comparison #mindset #holidays #selfworth #unbrokenmindset",
+   "alt": "Narrated video about not comparing your life to social media highlights."
+  },
+  {
+   "perfil": "mercado",
+   "data": "2026-12-25",
+   "hora": "19:07",
+   "tema": "Não coloque todos os ovos na mesma cesta",
+   "gancho": "TODOS OS OVOS 🧺|NA MESMA CESTA?",
+   "capa": {
+    "kicker": "Diversificação",
+    "titulo": "Os ovos na mesma __cesta__"
+   },
+   "cenas": [
+    {
+     "fala": "Se você deixa cair uma cesta com todos os seus ovos, perdeu tudo.",
+     "emoji": "🧺",
+     "tela": "Perdeu __tudo__"
+    },
+    {
+     "fala": "No dinheiro é igual. Isso se chama diversificar.",
+     "tela": "__Diversificar__"
+    },
+    {
+     "fala": "É espalhar o dinheiro entre coisas que não caem juntas.",
+     "itens": [
+      "Renda fixa",
+      "Ações",
+      "Reserva",
+      "Outros"
+     ]
+    },
+    {
+     "fala": "Quando uma vai mal, outra pode segurar.",
+     "grafico": "lateral"
+    },
+    {
+     "fala": "Cuidado: dez ações do mesmo setor não é diversificar.",
+     "num": "10",
+     "rotulo": "ações, 1 setor"
+    },
+    {
+     "fala": "É a mesma cesta com dez ovos.",
+     "emoji": "🥚",
+     "tela": "Mesma __cesta__"
+    },
+    {
+     "fala": "Diversificar não evita perdas. Evita perder tudo de uma vez.",
+     "tela": "Não perder __tudo__"
+    },
+    {
+     "fala": "Salva esse vídeo e confere a sua cesta.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Diversificar não evita perdas. Evita perder tudo de uma vez. 🧺\n\nSeu dinheiro está em quantas cestas?\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#diversificacao #educacaofinanceira #investimentos #gestaoderisco #mercadodeformafacil",
+   "alt": "Vídeo narrado explicando diversificação com a metáfora dos ovos na cesta."
+  },
+  {
+   "perfil": "agents",
+   "data": "2026-12-25",
+   "hora": "20:43",
+   "tema": "Bastidores: como nasce este vídeo de papel",
+   "gancho": "ESTE VÍDEO FOI 📄|FEITO POR AGENTES",
+   "capa": {
+    "kicker": "Bastidores",
+    "titulo": "Este vídeo foi feito por __agentes__"
+   },
+   "cenas": [
+    {
+     "fala": "Ninguém recortou esse papel. Esse vídeo inteiro foi montado por um agente.",
+     "emoji": "📄",
+     "tela": "Ninguém __recortou__"
+    },
+    {
+     "fala": "Domingo, o agente escreve o roteiro da semana inteira.",
+     "num": "21",
+     "rotulo": "roteiros por semana"
+    },
+    {
+     "fala": "Depois gera a narração, com o tempo exato de cada palavra.",
+     "emoji": "🎙️",
+     "tela": "Voz e __legenda__"
+    },
+    {
+     "fala": "Monta o cenário de papel cena por cena, em 3D.",
+     "emoji": "✂️",
+     "tela": "Papel em __3D__"
+    },
+    {
+     "fala": "Confere os quadros pra nada sair cortado.",
+     "tela": "Confere os __quadros__"
+    },
+    {
+     "fala": "E deixa tudo agendado como rascunho.",
+     "emoji": "🗓️",
+     "tela": "Rascunho"
+    },
+    {
+     "fala": "O humano faz uma coisa só: aprova.",
+     "tela": "O humano __aprova__"
+    },
+    {
+     "fala": "Comenta bastidores que eu mostro o roteiro por dentro.",
+     "tela": "Comenta __BASTIDORES__"
+    }
+   ],
+   "legenda": "Feliz Natal dos bastidores. 🎄 Este vídeo foi escrito, narrado e montado por agentes. Eu só aprovo.\n\nQuer ver o roteiro por dentro? Comenta \"BASTIDORES\".\n\n#agentesdeia #inteligenciaartificial #bastidores #automacao #agentscreation",
+   "alt": "Vídeo narrado mostrando como agentes de IA produzem os vídeos deste perfil."
+  },
+  {
+   "perfil": "unbroken",
+   "data": "2026-12-25",
+   "hora": "21:23",
+   "tema": "The gift nobody wraps",
+   "gancho": "THE BEST GIFT 🎁|ISN'T IN A BOX",
+   "capa": {
+    "kicker": "Christmas Day",
+    "titulo": "The gift nobody __wraps__"
+   },
+   "cenas": [
+    {
+     "fala": "The best gift you'll give today doesn't fit in a box.",
+     "emoji": "🎁",
+     "tela": "Doesn't fit in a __box__"
+    },
+    {
+     "fala": "It's your full attention.",
+     "tela": "Full __attention__"
+    },
+    {
+     "fala": "No phone on the table. No half listening.",
+     "emoji": "📵",
+     "tela": "No phone"
+    },
+    {
+     "fala": "Ask one real question. Then actually listen to the answer.",
+     "num": "1",
+     "rotulo": "real question"
+    },
+    {
+     "fala": "People forget most presents within a year.",
+     "tela": "Presents get __forgotten__"
+    },
+    {
+     "fala": "They remember how you made them feel.",
+     "emoji": "❤️",
+     "tela": "How you made them __feel__"
+    },
+    {
+     "fala": "Give that today. It costs nothing and means everything.",
+     "tela": "Costs __nothing__"
+    },
+    {
+     "fala": "Merry Christmas. Send this to someone you love.",
+     "tela": ""
+    }
+   ],
+   "legenda": "The gift nobody wraps: your full attention. 🎁\n\nWho deserves your full attention today?\n\n#christmas #presence #gratitude #mindset #unbrokenmindset",
+   "alt": "Narrated Christmas video about giving your full attention as a gift."
+  },
+  {
+   "perfil": "mercado",
+   "data": "2026-12-26",
+   "hora": "19:07",
+   "tema": "Reserva de emergência: quanto guardar",
+   "gancho": "QUANTOS MESES 🛟|VOCÊ AGUENTA?",
+   "capa": {
+    "kicker": "Reserva de emergência",
+    "titulo": "Quantos meses você __aguenta__?"
+   },
+   "cenas": [
+    {
+     "fala": "Se sua renda parasse hoje, quantos meses você aguentaria?",
+     "emoji": "🛟",
+     "tela": "Quantos __meses__?"
+    },
+    {
+     "fala": "Essa resposta tem nome: reserva de emergência.",
+     "tela": "Reserva de __emergência__"
+    },
+    {
+     "fala": "É dinheiro guardado só pra imprevisto. Não é pra viagem.",
+     "itens": [
+      "Desemprego",
+      "Saúde",
+      "Conserto"
+     ]
+    },
+    {
+     "fala": "A Febraban sugere entre três e doze meses dos seus gastos.",
+     "num": "3 a 12",
+     "rotulo": "meses de gastos"
+    },
+    {
+     "fala": "Exemplo: quem gasta dois mil por mês guarda de seis a vinte e quatro mil.",
+     "num": "R$ 6 a 24 mil",
+     "rotulo": "gasto de R$ 2 mil"
+    },
+    {
+     "fala": "Ela precisa estar num lugar seguro e que você saque rápido.",
+     "emoji": "🏦",
+     "tela": "Seguro e __rápido__"
+    },
+    {
+     "fala": "Começa pequeno. Um mês de gastos já muda o jogo.",
+     "num": "1",
+     "rotulo": "mês pra começar"
+    },
+    {
+     "fala": "Reserva não dá lucro. Dá paz.",
+     "tela": "Reserva dá __paz__"
+    },
+    {
+     "fala": "Comenta quantos meses você tem hoje.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Reserva de emergência não dá lucro. Dá paz. 🛟\n\nQuantos meses a sua aguenta hoje?\n\nFonte: e-book \"Reserva de Emergência\", programa Meu Bolso em Dia (Febraban).\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#reservadeemergencia #educacaofinanceira #financaspessoais #dinheiro #mercadodeformafacil",
+   "alt": "Vídeo narrado explicando quanto guardar numa reserva de emergência."
+  },
+  {
+   "perfil": "agents",
+   "data": "2026-12-26",
+   "hora": "20:43",
+   "tema": "Divida a tarefa grande",
+   "gancho": "TAREFA GRANDE? 🧩|CORTA EM PEDAÇOS",
+   "capa": {
+    "kicker": "Como pedir",
+    "titulo": "Corte a tarefa em __pedaços__"
+   },
+   "cenas": [
+    {
+     "fala": "Pediu algo grande pra IA e veio uma resposta rasa? O erro foi o tamanho do pedido.",
+     "emoji": "🧩",
+     "tela": "Pedido grande, resposta __rasa__"
+    },
+    {
+     "fala": "Faça um site inteiro pra minha empresa. Isso é pedir demais de uma vez.",
+     "tela": "❌ \"Um site __inteiro__\""
+    },
+    {
+     "fala": "Corta em pedaços. Primeiro: liste as páginas.",
+     "num": "1",
+     "rotulo": "liste as páginas"
+    },
+    {
+     "fala": "Depois: escreva o texto da página inicial.",
+     "num": "2",
+     "rotulo": "texto da inicial"
+    },
+    {
+     "fala": "Depois: revise com os meus dados.",
+     "num": "3",
+     "rotulo": "revise com dados"
+    },
+    {
+     "fala": "Você confere cada pedaço antes do próximo.",
+     "emoji": "✅",
+     "tela": "Confira cada __pedaço__"
+    },
+    {
+     "fala": "O erro aparece cedo e custa pouco.",
+     "tela": "Erro cedo, custo __baixo__"
+    },
+    {
+     "fala": "Salva e usa no seu próximo projeto.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Tarefa grande se pede em pedaços. 🧩\n\nQual projeto seu ficaria mais fácil cortado em partes?\n\n#prompts #agentesdeia #inteligenciaartificial #produtividade #agentscreation",
+   "alt": "Vídeo narrado sobre dividir tarefas grandes em partes ao pedir algo para a IA."
+  },
+  {
+   "perfil": "unbroken",
+   "data": "2026-12-26",
+   "hora": "21:23",
+   "tema": "Don't become what hurt you",
+   "gancho": "THE BEST REVENGE ⚖️|IS NOT REVENGE",
+   "capa": {
+    "kicker": "Marcus Aurelius",
+    "titulo": "The best __revenge__"
+   },
+   "cenas": [
+    {
+     "fala": "The best revenge isn't revenge at all.",
+     "emoji": "⚖️",
+     "tela": "Not __revenge__"
+    },
+    {
+     "fala": "Someone treated you badly. You want them to feel it too.",
+     "tela": "You want them to __feel__ it"
+    },
+    {
+     "fala": "A Roman emperor wrote the answer in his private notes.",
+     "emoji": "🏛️",
+     "tela": "An emperor's __notes__"
+    },
+    {
+     "tipo": "citacao",
+     "fala": "The best way of avenging thyself is not to become like the wrong doer.",
+     "texto": "The best way of avenging thyself is not to become like the wrong doer.",
+     "autor": "Marcus Aurelius",
+     "tela": "Don't become __them__"
+    },
+    {
+     "fala": "If you turn cold and cruel, they won twice.",
+     "num": "2x",
+     "rotulo": "they win twice"
+    },
+    {
+     "fala": "Stay who you are. That's the part they can't take.",
+     "tela": "Stay who you __are__"
+    },
+    {
+     "fala": "Walk away better, not bitter.",
+     "emoji": "🚶",
+     "tela": "Better, not __bitter__"
+    },
+    {
+     "fala": "Save this for the day you need it.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Don't become what hurt you. ⚖️\n\nWhat helped you let go of something?\n\nQuote: Marcus Aurelius, Meditations VI.6 (trans. George Long).\n\n#stoicism #marcusaurelius #resilience #mindset #unbrokenmindset",
+   "alt": "Narrated video about Marcus Aurelius on not becoming like those who wronged you."
+  },
+  {
+   "perfil": "mercado",
+   "data": "2026-12-27",
+   "hora": "19:07",
+   "tema": "Gráficos do zero · aula 8 · o candle sozinho engana",
+   "gancho": "UM CANDLE SÓ 🕯️|NÃO DIZ NADA",
+   "capa": {
+    "kicker": "Gráficos do zero · aula 8",
+    "titulo": "Um candle sozinho __engana__"
+   },
+   "cenas": [
+    {
+     "fala": "Um candle sozinho mente. E muita gente decide tudo olhando um só.",
+     "emoji": "📊",
+     "tela": "Um candle __mente__"
+    },
+    {
+     "fala": "Na aula um, você aprendeu a ler um candle.",
+     "grafico": "candle"
+    },
+    {
+     "fala": "Agora, a regra mais importante: olhe o contexto.",
+     "tela": "Olhe o __contexto__"
+    },
+    {
+     "fala": "Um candle verde enorme numa tendência de baixa pode ser só um respiro.",
+     "grafico": "baixa",
+     "rotulo": "verde na baixa"
+    },
+    {
+     "fala": "O mesmo candle depois de um rompimento conta outra história.",
+     "grafico": "rompimento"
+    },
+    {
+     "fala": "Pergunte sempre três coisas.",
+     "itens": [
+      "Tendência?",
+      "Onde está?",
+      "Volume?"
+     ]
+    },
+    {
+     "fala": "O candle é a palavra. O gráfico é a frase.",
+     "tela": "Candle = __palavra__"
+    },
+    {
+     "fala": "Comenta contexto se a aula oito ficou clara.",
+     "tela": "Comenta __CONTEXTO__"
+    }
+   ],
+   "legenda": "O candle é a palavra. O gráfico é a frase. 🕯️\n\nGráficos do zero, aula 8. Ficou claro? Comenta \"contexto\".\n\n⚠️ Conteúdo educativo, não é recomendação de investimento.\n\n#analisetecnica #candles #bolsadevalores #educacaofinanceira #mercadodeformafacil",
+   "alt": "Vídeo narrado explicando por que um candle precisa ser lido no contexto do gráfico."
+  },
+  {
+   "perfil": "agents",
+   "data": "2026-12-27",
+   "hora": "20:43",
+   "tema": "Teste isso hoje: a IA revisa seu ano",
+   "gancho": "PEÇA PRA IA 📅|REVISAR SEU ANO",
+   "capa": {
+    "kicker": "Teste isso hoje",
+    "titulo": "A IA revisa o seu __2026__"
+   },
+   "cenas": [
+    {
+     "fala": "Faltam quatro dias pra 2027. Teste esse pedido hoje.",
+     "emoji": "📅",
+     "num": "4 dias"
+    },
+    {
+     "fala": "Abra sua agenda ou suas anotações do ano.",
+     "emoji": "🗒️",
+     "tela": "Agenda e __notas__"
+    },
+    {
+     "fala": "Cole na IA e peça: o que eu fiz mais vezes este ano?",
+     "tela": "\"O que eu fiz mais __vezes__?\""
+    },
+    {
+     "fala": "Depois: quais tarefas eu repito e poderia delegar?",
+     "tela": "\"O que posso __delegar__?\""
+    },
+    {
+     "fala": "E por fim: me dê três metas pequenas pra janeiro.",
+     "num": "3",
+     "rotulo": "metas pra janeiro"
+    },
+    {
+     "fala": "Você revisa, corta o que não faz sentido e decide.",
+     "emoji": "✍️",
+     "tela": "Você __decide__"
+    },
+    {
+     "fala": "Em quinze minutos, você tem um plano melhor que a lista de resoluções.",
+     "num": "15 min",
+     "rotulo": "plano pronto"
+    },
+    {
+     "fala": "Comenta 2027 que eu te mando o pedido completo.",
+     "tela": "Comenta __2027__"
+    }
+   ],
+   "legenda": "Antes da lista de resoluções, peça pra IA revisar seu ano. 📅\n\nQuer o pedido completo? Comenta \"2027\".\n\n#anonovo #agentesdeia #inteligenciaartificial #produtividade #agentscreation",
+   "alt": "Vídeo narrado com um pedido para a IA revisar o ano e sugerir metas."
+  },
+  {
+   "perfil": "unbroken",
+   "data": "2026-12-27",
+   "hora": "21:23",
+   "tema": "Don't wait for January 1",
+   "gancho": "DON'T WAIT FOR ⏳|JANUARY 1ST",
+   "capa": {
+    "kicker": "Sunday reset",
+    "titulo": "Don't wait for __January__"
+   },
+   "cenas": [
+    {
+     "fala": "Every year, millions wait for January first to change. Most quit by February.",
+     "emoji": "⏳",
+     "tela": "Waiting for __January__"
+    },
+    {
+     "fala": "January first isn't magic. It's just a Monday with fireworks.",
+     "emoji": "🎆",
+     "tela": "Not __magic__"
+    },
+    {
+     "fala": "The best time to start is the next small moment.",
+     "tela": "The next __moment__"
+    },
+    {
+     "fala": "Pick one habit for next year.",
+     "num": "1",
+     "rotulo": "habit"
+    },
+    {
+     "fala": "Do the smallest version of it today. Five minutes.",
+     "num": "5 min",
+     "rotulo": "today"
+    },
+    {
+     "fala": "Then do it again tomorrow.",
+     "emoji": "🔁",
+     "tela": "Again __tomorrow__"
+    },
+    {
+     "fala": "By January first, you won't be starting. You'll already be four days in.",
+     "num": "4",
+     "rotulo": "days ahead"
+    },
+    {
+     "fala": "Comment the habit you're starting today.",
+     "tela": ""
+    }
+   ],
+   "legenda": "Don't wait for January 1st. Start the smallest version today. ⏳\n\nWhat habit are you starting this week?\n\n#newyear #habits #discipline #motivation #unbrokenmindset",
+   "alt": "Narrated video encouraging viewers to start a habit before New Year's Day."
+  }
+ ]
+}
