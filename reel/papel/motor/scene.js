@@ -166,7 +166,7 @@ SPEC.cenas.forEach((c, i) => {
   if (c.tipo === 'citacao' || (c.tela && !c.num)) {
     const lines = wrap(c.tela, 12), w = Math.min(6.2, Math.max(4.4, Math.max(...lines.map((l) => l.length)) * 0.5 + 1.3)), h = 1.2 + lines.length * 1.1;
     order.push([pop(...signPiece(lines, { w, h, size: 0.95, hi, frame: c.tipo === 'citacao' ? '#b98a4a' : TH.frame }), { x: sx, z: sz + (c.grafico ? 2.6 : 1.0), yaw: 0 }, i), 0.12]);
-    if (c.autor) order.push([pop(...signPiece(['— ' + strip(c.autor)], { w: 5, h: 1.3, size: 0.7, frame: TH.accent }), { x: sx + 2, z: sz + 4, yaw: 0 }, i), 0.8]);
+    if (c.autor) order.push([pop(...signPiece(wrap('— ' + strip(c.autor), 22), { w: 6.4, h: 1.5, size: 0.62, frame: TH.accent }), { x: sx, z: sz + 3.6, yaw: 0 }, i), 0.8]);   // centrado (zona segura)
   }
   if (c.rotulo) order.push([pop(...signPiece(wrap(c.rotulo, 18), { w: 5.8, h: 1.5, size: 0.62, frame: TH.accent }), { x: sx, z: sz + 3.2, yaw: 0 }, i), 0.5]);
   if (c.itens && c.itens.length) {
