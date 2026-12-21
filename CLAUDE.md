@@ -12,17 +12,17 @@ Nada importante (texto, rosto, número, placa, legenda, gancho) fora do retângu
 
 ## Fórmula de roteiro (obrigatória)
 **Estruturas que viralizaram (referências do Pedro, 15/12/2026):**
-1. **Método em passos** (ex.: @czaar.dev, 1,9 mi de views): Gancho com promessa de resultado ("Como obrigar o Instagram a mostrar seu Reel pra +1.000.000") → **Prova** com número que sobe ("saí de 11 → 13 mil seguidores em 3 semanas") → **Passos** numerados "PASSO 01/04…04/04" (um por cena, rápidos) → **Virada** (o resultado entregue) → CTA "COMENTA 'PALAVRA'". Ótimo para @agentscreation e aulas do @mercadodeformafacil.
+1. **Método em passos** (ex.: @czaar.dev, 1,9 mi de views): Gancho com promessa de resultado ("Como obrigar o Instagram a mostrar seu Reel pra +1.000.000") → **Prova** com número que sobe ("saí de 11 → 13 mil seguidores em 3 semanas") → **Passos** numerados "PASSO 01/04…04/04" (um por cena, rápidos) → **Virada** (o resultado entregue) → CTA de envio. Ótimo para @agentscreation e aulas do @mercadodeformafacil.
 2. **"E se…?" com jornada contínua** (ex.: @pudimarin, 473 mil curtidas, papel/feltro): pergunta curiosa ("E se você cavasse um buraco que atravessa a Terra?"), um personagem numa viagem contínua, um **painel fixo no topo com um número mudando** (km/h, minutos, R$, %), legenda de 2–3 palavras com 1 palavra em destaque, e virada final que amarra ao tema do perfil. Ótimo para @mercadodeformafacil (ex.: "e se você investisse R$ 1 por dia desde 1994?") e @unbrokenmindset.co.
 Em ambos: algo muda na tela a cada 1–2 s e há um número que o espectador quer ver chegar ao fim.
-3. **Ganchos que seguram** (ex.: @thesignal.ia explicando um viral de 13 mi): (a) **gatilho de identificação/emoção no 1º segundo** — uma situação que a pessoa reconhece ("Você já vendeu uma ação e ela subiu no dia seguinte?"); (b) **quebra de padrão no 2º segundo** — algo muda de repente (o motor em papel já abre num close e corta seco para o plano aberto em ~1,8 s); (c) a quebra cria uma **pergunta na cabeça** → expectativa → **payoff que quebra a expectativa** → é isso que faz compartilhar. CTA final "COMENTA 'PALAVRA'".
+3. **Ganchos que seguram** (ex.: @thesignal.ia explicando um viral de 13 mi): (a) **gatilho de identificação/emoção no 1º segundo** — uma situação que a pessoa reconhece ("Você já vendeu uma ação e ela subiu no dia seguinte?"); (b) **quebra de padrão no 2º segundo** — algo muda de repente (o motor em papel já abre num close e corta seco para o plano aberto em ~1,8 s); (c) a quebra cria uma **pergunta na cabeça** → expectativa → **payoff que quebra a expectativa** → é isso que faz compartilhar. CTA final de envio ("manda pra quem…").
 
 ## Fórmula de roteiro (obrigatória)
 - **0–2 s:** a frase mais forte é a 1ª coisa falada e escrita: número chocante, contradição ("Você está usando IA do jeito errado"), história com data/nome ("Em 1637, uma flor valeu uma casa"), ou "ninguém te conta". Nada de introdução.
-- **Uma ideia por vídeo**, 7–10 cenas, 55–95 palavras faladas (20–35 s). Frases curtas, uma por cena.
+- **Uma ideia por vídeo, CURTO: 6 cenas, 40–55 palavras faladas (15–20 s).** Frases curtas, uma por cena. (Análise de 20/12/2026: vídeos de 25–35 s eram vistos só 20–30%; o de 22 s com 86% de retenção foi o melhor.)
 - **Tela:** pouco texto (≤ 6 palavras em `tela`), o resto vai na legenda falada. Visual muda a cada cena (`emoji`, `num`+`rotulo`, `grafico`, `itens`, `tipo:"citacao"`).
 - **Formatos que mais funcionam:** história real com virada (mercado), contradição + correção (agents), personagem histórico + lição (unbroken), lista de 3, "teste isso hoje".
-- **Final:** frase que fecha a ideia + CTA falado específico (comentar palavra, salvar, mandar pra alguém, seguir para a parte 2).
+- **Final = CTA de ENVIO:** "Manda pra quem…" / "Send this to someone who…" com um alvo concreto (o amigo que compra tudo que sobe, quem recebeu o 13º…). A legenda repete o envio no lugar da pergunta. Motivo: em 20 Reels de papel houve **zero compartilhamentos e zero salvamentos**, e envios por DM são o sinal que leva o Reel a quem não segue; sem eles os vídeos travam em ~120 views. Todo roteiro precisa de um motivo para ser mandado (história surpreendente, conta útil, frase que alguém precisa ouvir).
 - `gancho` (faixa fixa no topo): 2 linhas `A|B`, ≤ 20 caracteres cada, 1 emoji. `capa`: `{kicker, titulo}` para a miniatura.
 - Exemplo completo: `semanas/2026-12-14/conteudo.json`.
 
@@ -80,14 +80,14 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
-3. **Escrever** os 21 posts (7 por perfil, 1 por dia) em `conteudo.json` no formato narrado (`gancho` + `cenas`), seguindo a Fórmula de roteiro. **Se `semanas/<semana>/conteudo.json` já existir, não reescreva: use o que está lá.**
+3. **Escrever** os 12 posts (**4 por perfil: segunda, quarta, sexta e domingo**; menos e melhor, decisão do Pedro em 20/12/2026) em `conteudo.json` no formato narrado (`gancho` + `cenas`), seguindo a Fórmula de roteiro. **Se `semanas/<semana>/conteudo.json` já existir, não reescreva: use o que está lá.**
 4. **Gerar os Reels:** `python3 reel/reel.py semanas/<semana>` e depois `python3 reel/papel/gerar.py semanas/<semana> --fps 24` (se faltar: `pip install playwright pillow librosa --break-system-packages && python3 -m playwright install chromium`; ffmpeg precisa existir). Em máquina com 2+ núcleos, rode 2 processos em paralelo dividindo com `--so perfil:data …`.
    - Títulos do slide 1 curtos (≤ 40 caracteres) para o gancho caber em 2 linhas.
 5. **Conferir:** para pelo menos 1 vídeo de cada perfil, `python3 reel/engine/render.py reel/projetos/<perfil>-<data> --quadros` e abra `build/quadros.png` e `build/capa.png`. Ouça também 1 trecho (voz clara, sem cortes). Texto cortado, colisão com o gancho ou cena parada → ajuste o `conteudo.json` e gere de novo (o arquivo sai com nome novo `-v2`, nunca sobrescreve).
 6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `semanas/<semana>/reels.json` respondem 200.
 7. **Buffer:** para cada post de `reels.json`, `create_post` com `channelId`, `assets: [{video: {url: video_papel (ou video se faltar), metadata: {thumbnailOffset: <de reels.json>, title: tema}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
    - Em execução automática (agendada), os posts vão **sempre como rascunho**: o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
-8. **Avisar o Pedro** com um resumo curto: os 21 temas por perfil, link da prévia (`https://github.com/pedrocostab/instagram-midia/blob/main/semanas/<semana>/previa.png`) e "aprove os rascunhos no Buffer".
+8. **Avisar o Pedro** com um resumo curto: os 12 temas por perfil, link da prévia (`https://github.com/pedrocostab/instagram-midia/blob/main/semanas/<semana>/previa.png`) e "aprove os rascunhos no Buffer".
 
 ## Não fazer
 - **Nunca sobrescrever um arquivo já enviado** com o mesmo nome: o raw.githubusercontent.com guarda cache de 5 min e o Buffer pega a versão velha. Corrigiu? Salve com nome novo (`-v2`, `-v3`).
