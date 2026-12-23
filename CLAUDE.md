@@ -1,5 +1,41 @@
 # Manual do agente de conteúdo — 3 perfis de Instagram do Pedro
 
+## MODELO ATUAL (desde 22/12/2026, aprovado pelo Pedro) — vale sobre tudo que estiver em "Histórico"
+Um estilo por perfil, motor `reel/estilos/` (Canvas 2D, ~1–2 min por vídeo):
+
+| perfil | estilo | função | voz |
+|---|---|---|---|
+| mercado | **quadro branco** (caneta desenhando) | `QUADRO` | Antonio |
+| agents | **pixel art** (videogame) | `PIXEL` | Thalita |
+| unbroken | **colagem de recortes + história real** (data, lugar, personagem) | `COLAGEM` | Andrew |
+
+**Exemplos a copiar:** `semanas/2026-12-21/novo/` (`roteiros.json` + `cenas.js`, 9 vídeos completos).
+
+### Passo a passo
+Pasta `W=semanas/<semana>/novo`.
+0. Preparar: `pip install playwright pillow edge-tts numpy --break-system-packages`; `cd reel/estilos && npm install`; se faltar navegador, `python3 -m playwright install chromium`.
+1. `$W/roteiros.json`: por id (ex.: `m28`), `perfil, data, slug, titulo, falas[8], sons[], legenda` (opcionais: `virada` = índice da fala da virada, padrão 3; `capa_ms`).
+2. `python3 reel/estilos/voz.py $W` → `tempos.json`. Vídeo de **16 a 25 s**; passou disso, corte uma fala. Se a voz falhar, **pare e avise o Pedro**.
+3. `$W/cenas.js`: uma cena por fala, com as funções de `reel/estilos/motor.js`. Desenhe algo específico de cada fala; use `wt`/`h.w('palavra',fala)` para a imagem aparecer na palavra falada.
+4. `python3 reel/estilos/render.py $W still` → abra `/tmp/st.jpg` (zona segura em vermelho) e corrija antes de filmar.
+5. `python3 reel/estilos/som.py $W` (trilha + efeitos dos `sons`: `"hit palavra@fala"`), `python3 reel/estilos/render.py $W film` (2 processos dividindo ids; em segundo plano com `setsid nohup`), `python3 reel/estilos/final.py $W` → `reels/<data>/<perfil>-<slug>.mp4` + `-capa.png` e grava `url` e `capa_ms`.
+6. Commit + push, conferir URL 200, Buffer com `thumbnailOffset = capa_ms`.
+
+### Roteiro (método reel-script-writer; nota mínima 80/100 antes de produzir)
+- **0–2 s:** número, perda ou história concreta que NÃO entrega a resposta. Nada de introdução.
+- **2–5 s:** frase que abre a curiosidade. **Virada até 5–10 s.** Depois 1 prova ou 1 dica aplicável.
+- **Última frase emenda na primeira** (loop); o motor volta ao quadro inicial. **Sem "manda pra…"/"send this"** na fala: a pergunta final é o convite.
+- 8 falas curtas, uma ideia por vídeo, linguagem falada.
+- Fato, número e citação só com fonte pesquisada; fonte na legenda. História: ressalve o que é tradição ou estimativa.
+- Pontue: gancho 25, curiosidade 20, virada 20, valor/prova 15, ritmo 10, loop 10. Abaixo de 80, reescreva.
+- Legenda: 1 linha de gancho, contexto + fonte, pergunta, 5 hashtags. Mercado: aviso "⚠️ Conteúdo educativo, não é recomendação de investimento." antes das hashtags.
+
+Continuam valendo abaixo: Zona segura, Perfis (horários, tom, regras), Rotina semanal (12 posts: seg, qua, sex, dom) e Não fazer.
+
+---
+# Histórico e regras gerais
+(O que citar papercraft, `reel/reel.py`, `gancho`/`cenas` ou CTA de envio está **substituído** pelo modelo acima.)
+
 Você cria e agenda os **Reels** da semana de 3 perfis (desde 08/12/2026 o formato padrão é **Reels**, não carrossel). Fluxo:
 **escrever `conteudo.json` → `reel/reel.py` → conferir → `git push` → criar os posts no Buffer.**
 
@@ -80,14 +116,13 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
-3. **Escrever** os 12 posts (**4 por perfil: segunda, quarta, sexta e domingo**; menos e melhor, decisão do Pedro em 20/12/2026) em `conteudo.json` no formato narrado (`gancho` + `cenas`), seguindo a Fórmula de roteiro. **Se `semanas/<semana>/conteudo.json` já existir, não reescreva: use o que está lá.**
-4. **Gerar os Reels:** `python3 reel/reel.py semanas/<semana>` e depois `python3 reel/papel/gerar.py semanas/<semana> --fps 24` (se faltar: `pip install playwright pillow librosa --break-system-packages && python3 -m playwright install chromium`; ffmpeg precisa existir). Em máquina com 2+ núcleos, rode 2 processos em paralelo dividindo com `--so perfil:data …`.
-   - Títulos do slide 1 curtos (≤ 40 caracteres) para o gancho caber em 2 linhas.
-5. **Conferir:** para pelo menos 1 vídeo de cada perfil, `python3 reel/engine/render.py reel/projetos/<perfil>-<data> --quadros` e abra `build/quadros.png` e `build/capa.png`. Ouça também 1 trecho (voz clara, sem cortes). Texto cortado, colisão com o gancho ou cena parada → ajuste o `conteudo.json` e gere de novo (o arquivo sai com nome novo `-v2`, nunca sobrescreve).
-6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `semanas/<semana>/reels.json` respondem 200.
-7. **Buffer:** para cada post de `reels.json`, `create_post` com `channelId`, `assets: [{video: {url: video_papel (ou video se faltar), metadata: {thumbnailOffset: <de reels.json>, title: tema}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
+3. **Escrever** os 12 roteiros (**4 por perfil: segunda, quarta, sexta e domingo**) em `semanas/<semana>/novo/roteiros.json`, com o método acima. Se já existir, use o que está lá.
+4. **Gerar** seguindo o passo a passo do MODELO ATUAL.
+5. **Conferir** os stills de todos e quadros do MP4 final; duração, áudio presente, texto dentro da zona segura.
+6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `roteiros.json` respondem 200.
+7. **Buffer:** para cada post de `roteiros.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: capa_ms, title: titulo}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
    - Em execução automática (agendada), os posts vão **sempre como rascunho**: o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
-8. **Avisar o Pedro** com um resumo curto: os 12 temas por perfil, link da prévia (`https://github.com/pedrocostab/instagram-midia/blob/main/semanas/<semana>/previa.png`) e "aprove os rascunhos no Buffer".
+8. **Avisar o Pedro** com um resumo curto: os 12 temas por perfil, uma imagem com as capas e "aprove os rascunhos no Buffer".
 
 ## Não fazer
 - **Nunca sobrescrever um arquivo já enviado** com o mesmo nome: o raw.githubusercontent.com guarda cache de 5 min e o Buffer pega a versão velha. Corrigiu? Salve com nome novo (`-v2`, `-v3`).

@@ -3,3 +3,8 @@ motor/_tmp.html
 reel/projetos/
 reel/papel/motor/node_modules
 reel/papel/motor/spec-*.json
+
+reel/estilos/node_modules
+reel/estilos/package-lock.json
+semanas/*/novo/aud
+semanas/*/novo/v_*.mp4

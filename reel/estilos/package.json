@@ -1,0 +1,13 @@
+{
+ "private": true,
+ "dependencies": {
+  "@fontsource/press-start-2p": "*",
+  "@fontsource/bangers": "*",
+  "@fontsource/patrick-hand": "*",
+  "@fontsource/special-elite": "*",
+  "@fontsource/anton": "*",
+  "@fontsource/luckiest-guy": "*",
+  "@fontsource/inter": "*",
+  "@fontsource/poppins": "*"
+ }
+}
