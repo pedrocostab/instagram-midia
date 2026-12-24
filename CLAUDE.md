@@ -1,24 +1,28 @@
 # Manual do agente de conteúdo — 3 perfis de Instagram do Pedro
 
-## MODELO ATUAL (desde 22/12/2026, aprovado pelo Pedro) — vale sobre tudo que estiver em "Histórico"
-Um estilo por perfil, motor `reel/estilos/` (Canvas 2D, ~1–2 min por vídeo):
+## MODELO ATUAL (modelo 3, desde 23/12/2026, aprovado pelo Pedro) — vale sobre tudo que estiver em "Histórico"
+As **3 dicas** valem para as 3 contas; cada conta mantém a sua identidade. Motor: `reel/estilos/mundo.js` (+ `acervo.js`, recortes).
 
-| perfil | estilo | função | voz |
-|---|---|---|---|
-| mercado | **quadro branco** (caneta desenhando) | `QUADRO` | Antonio |
-| agents | **pixel art** (videogame) | `PIXEL` | Thalita |
-| unbroken | **colagem de recortes + história real** (data, lugar, personagem) | `COLAGEM` | Andrew |
+**Dica 1 — movimento:** (a) curva: tudo entra rápido e freia (`ex`, `mola`), nada linear; (b) motion blur real (`BORRAO`, já embutido); (c) **one take**: um elemento condutor atravessa o vídeo inteiro, uma cena vira a outra, nunca corte nem flash; (d) atraso: itens entram um depois do outro (0,05–0,12 s).
+**Dica 2 — som:** nenhum efeito sonoro; só voz + trilha suave (`musica.py`). Não use `som.py`.
+**Dica 3 — identidade:** no máximo 2 fontes e 3 cores por conta, destaque só no que importa, e uma assinatura que se repete.
 
-**Exemplos a copiar:** `semanas/2026-12-21/novo/` (`roteiros.json` + `cenas.js`, 9 vídeos completos).
+| perfil | estilo / função | condutor (assinatura) | cores | fontes | voz |
+|---|---|---|---|---|---|
+| mercado | lousa única gigante, `LOUSA` | a **caneta** nunca some; no fim a câmera revela a lousa toda e volta ao começo | branco, preto, verde `#12A150` | Patrick Hand + Inter | Antonio |
+| agents | motion minimalista, `BOLA` | a **bolinha rosa** faz tudo; a troca de fundo nasce dela | `#17121F`, `#F3F0F6`, rosa `#FF3E7F` | Bricolage + Inter | Thalita |
+| unbroken | colagem de recortes + **história real**, `FIO` | o **fio vermelho** liga as cenas e desenha coisas (casa, ✓, rota) | `#15110E`, `#EFE4CB`, vermelho `#C2331F` | Special Elite + Inter | Andrew |
+
+**Exemplos a copiar:** `semanas/2026-12-21/v3/` (`roteiros.json` + `cenas.js`, 7 vídeos) e `semanas/2026-12-21/motion/`.
 
 ### Passo a passo
-Pasta `W=semanas/<semana>/novo`.
+Pasta `W=semanas/<semana>/v3`.
 0. Preparar: `pip install playwright pillow edge-tts numpy --break-system-packages`; `cd reel/estilos && npm install`; se faltar navegador, `python3 -m playwright install chromium`.
-1. `$W/roteiros.json`: por id (ex.: `m28`), `perfil, data, slug, titulo, falas[8], sons[], legenda` (opcionais: `virada` = índice da fala da virada, padrão 3; `capa_ms`).
+1. `$W/roteiros.json`: por id (ex.: `m28`), `perfil, data, slug, titulo, falas[6-8], legenda` (opcional `capa_ms`).
 2. `python3 reel/estilos/voz.py $W` → `tempos.json`. Vídeo de **16 a 25 s**; passou disso, corte uma fala. Se a voz falhar, **pare e avise o Pedro**.
-3. `$W/cenas.js`: uma cena por fala, com as funções de `reel/estilos/motor.js`. Desenhe algo específico de cada fala; use `wt`/`h.w('palavra',fala)` para a imagem aparecer na palavra falada.
-4. `python3 reel/estilos/render.py $W still` → abra `/tmp/st.jpg` (zona segura em vermelho) e corrija antes de filmar.
-5. `python3 reel/estilos/som.py $W` (trilha + efeitos dos `sons`: `"hit palavra@fala"`), `python3 reel/estilos/render.py $W film` (2 processos dividindo ids; em segundo plano com `setsid nohup`), `python3 reel/estilos/final.py $W` → `reels/<data>/<perfil>-<slug>.mp4` + `-capa.png` e grava `url` e `capa_ms`.
+3. `$W/cenas.js`: `leg` = texto falado em blocos de até 3 linhas (`*destaque*` numa ideia por bloco) na mesma ordem das falas; desenhos próprios para cada fala, presos à palavra com `w('palavra',fala)`. O texto fica em cima (y 195–560) e o desenho embaixo (y 600–1500). A última cena = quadro 0 (loop).
+4. `python3 reel/estilos/render.py $W still <ids> <tempos>` a cada ~0,9 s → `/tmp/st.jpg`: confira zona segura, trechos parados, texto cortado e se o console acusa "DESALINHOU".
+5. `python3 reel/estilos/musica.py $W`; `render.py $W film <ids>` (~2–3 min por vídeo; 2 processos com `setsid nohup`); `python3 reel/estilos/final.py $W` → `reels/<data>/<perfil>-<slug>.mp4` + `-capa.png`, grava `url` e `capa_ms`. Olhe a capa: tem de ter o gancho escrito.
 6. Commit + push, conferir URL 200, Buffer com `thumbnailOffset = capa_ms`.
 
 ### Roteiro (método reel-script-writer; nota mínima 80/100 antes de produzir)
@@ -116,7 +120,7 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
-3. **Escrever** os 12 roteiros (**4 por perfil: segunda, quarta, sexta e domingo**) em `semanas/<semana>/novo/roteiros.json`, com o método acima. Se já existir, use o que está lá.
+3. **Escrever** os 12 roteiros (**4 por perfil: segunda, quarta, sexta e domingo**) em `semanas/<semana>/v3/roteiros.json`, com o método acima. Se já existir, use o que está lá.
 4. **Gerar** seguindo o passo a passo do MODELO ATUAL.
 5. **Conferir** os stills de todos e quadros do MP4 final; duração, áudio presente, texto dentro da zona segura.
 6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `roteiros.json` respondem 200.
