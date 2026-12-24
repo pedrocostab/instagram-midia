@@ -8,3 +8,7 @@ reel/estilos/node_modules
 reel/estilos/package-lock.json
 semanas/*/novo/aud
 semanas/*/novo/v_*.mp4
+semanas/*/motion/aud
+semanas/*/motion/v_*.mp4
+semanas/*/v3/aud
+semanas/*/v3/v_*.mp4

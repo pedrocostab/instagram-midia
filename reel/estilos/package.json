@@ -1,13 +1,14 @@
 {
  "private": true,
  "dependencies": {
-  "@fontsource/press-start-2p": "*",
-  "@fontsource/bangers": "*",
-  "@fontsource/patrick-hand": "*",
-  "@fontsource/special-elite": "*",
   "@fontsource/anton": "*",
-  "@fontsource/luckiest-guy": "*",
+  "@fontsource/bangers": "*",
+  "@fontsource/bricolage-grotesque": "^5.3.2",
   "@fontsource/inter": "*",
-  "@fontsource/poppins": "*"
+  "@fontsource/luckiest-guy": "*",
+  "@fontsource/patrick-hand": "*",
+  "@fontsource/poppins": "*",
+  "@fontsource/press-start-2p": "*",
+  "@fontsource/special-elite": "*"
  }
 }

@@ -10,6 +10,7 @@
 @font-face{font-family:Inter;font-weight:900;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
 @font-face{font-family:Poppins;font-weight:700;src:url(node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2)}
 @font-face{font-family:Poppins;font-weight:900;src:url(node_modules/@fontsource/poppins/files/poppins-latin-900-normal.woff2)}
+@font-face{font-family:Bric;font-weight:800;src:url(node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2)}
 body{margin:0}</style><canvas id=c width=1080 height=1920></canvas>
-<script src=motor.js></script><script>window.carrega=async(src,tj)=>{T=tj;await new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.append(s)});await Promise.all([...document.fonts].map(f=>f.load()));return Object.keys(ST)};
+<script src=motor.js></script><script src=mundo.js></script><script src=acervo.js></script><script>window.carrega=async(src,tj)=>{T=tj;await new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.append(s)});await Promise.all([...document.fonts].map(f=>f.load()));return Object.keys(ST)};
 function quadro(s,t){c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.imageSmoothingEnabled=true;ST[s].draw(t);return cv.toDataURL('image/jpeg',.93).slice(23)}</script>
