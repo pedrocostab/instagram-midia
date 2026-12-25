@@ -4,7 +4,7 @@ from pathlib import Path
 import edge_tts.communicate as C
 CA='/root/.ccr/ca-bundle.crt'
 if os.path.exists(CA):C.SSL_CTX=C._SSL_CTX=ssl.create_default_context(cafile=CA)
-V={"mercado":("pt-BR-AntonioNeural","+20%"),"agents":("pt-BR-ThalitaMultilingualNeural","+15%"),"unbroken":("en-US-AndrewMultilingualNeural","+12%")}
+V={"bicho":("pt-BR-AntonioNeural","+14%"),"mercado":("pt-BR-AntonioNeural","+20%"),"agents":("pt-BR-ThalitaMultilingualNeural","+15%"),"unbroken":("en-US-AndrewMultilingualNeural","+12%")}
 D=Path(sys.argv[1]);R=json.loads((D/'roteiros.json').read_text());A=D/'aud';A.mkdir(exist_ok=True)
 async def f(v,r,t,p):
     w=[]

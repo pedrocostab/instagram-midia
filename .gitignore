@@ -12,3 +12,7 @@ semanas/*/motion/aud
 semanas/*/motion/v_*.mp4
 semanas/*/v3/aud
 semanas/*/v3/v_*.mp4
+reel/bicho/*/aud
+reel/bicho/*/*.mp4
+reel/bicho/*/l.txt
+reel/bicho/__pycache__
