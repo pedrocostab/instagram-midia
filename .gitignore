@@ -19,3 +19,5 @@ reel/bicho/__pycache__
 reel/gancho/*/aud
 reel/gancho/*/*.mp4
 reel/gancho/*/l.txt
+semanas/*/v4/aud
+semanas/*/v4/v_*.mp4

@@ -7,19 +7,32 @@ As **3 dicas** valem para as 3 contas; cada conta mantém a sua identidade. Moto
 **Dica 2 — som:** nenhum efeito sonoro; só voz + trilha suave (`musica.py`). Não use `som.py`.
 **Dica 3 — identidade:** no máximo 2 fontes e 3 cores por conta, destaque só no que importa, e uma assinatura que se repete.
 
-| perfil | estilo / função | condutor (assinatura) | cores | fontes | voz |
-|---|---|---|---|---|---|
-| mercado | lousa única gigante, `LOUSA` | a **caneta** nunca some; no fim a câmera revela a lousa toda e volta ao começo | branco, preto, verde `#12A150` | Patrick Hand + Inter | Antonio |
-| agents | motion minimalista, `BOLA` | a **bolinha rosa** faz tudo; a troca de fundo nasce dela | `#17121F`, `#F3F0F6`, rosa `#FF3E7F` | Bricolage + Inter | Thalita |
-| unbroken | colagem de recortes + **história real**, `FIO` | o **fio vermelho** liga as cenas e desenha coisas (casa, ✓, rota) | `#15110E`, `#EFE4CB`, vermelho `#C2331F` | Special Elite + Inter | Andrew |
+**Desde 25/12/2026 (pedido do Pedro): a arte do Unbroken (colagem + fio) vale para as 3 contas.** Lousa (`LOUSA`) e bolinha (`BOLA`) estão aposentadas.
 
-**Exemplos a copiar:** `semanas/2026-12-21/v3/` (`roteiros.json` + `cenas.js`, 7 vídeos) e `semanas/2026-12-21/motion/`.
+| perfil | função | cor do fio (`cor`) | voz |
+|---|---|---|---|
+| mercado | `FIO` (colagem) | verde `#0E8F48` | Antonio |
+| agents | `FIO` (colagem) | rosa `#D6245F` | Thalita |
+| unbroken | `FIO` (colagem + história real) **ou** modelo viral 3D + neon (`reel/gancho/`, exemplo `domino/`) | vermelho `#C2331F` | Andrew |
+
+Use `PS8` (posições) e `fioAuto` (fio) de `mundo.js`; recortes prontos em `acervo.js` (cavalo, muro, robô, pedra, moedas, nota, cômoda, envelope, laptop…).
+
+**Exemplos a copiar:** `semanas/2026-12-21/v4/` (mercado e agents), `semanas/2026-12-21/v3/` u23/u26/u27 (unbroken).
+
+### Fórmula do viral de referência (125 mil curtidas, 22 mil envios) — vale para as 3 contas
+1. **Gancho físico (0–8 s):** uma imagem concreta que choca e que a pessoa quer ver terminar (dominó que derruba prédio, cavalo de Troia, nota de 100 que vira 11, pilha de moedas do tamanho de um prédio). Nunca abrir com conceito ou "dica".
+2. **"Mas o pior não é isso"** → a virada que liga a imagem à vida da pessoa.
+3. **"É você"**: 3 exemplos curtos no mesmo molde (você sabe que tem que X → faz Y), ou uma repetição (permitir, permitir, permitir).
+4. **Prova:** 1 número ou estudo real, com fonte na tela ou na legenda.
+5. **Solução em 1 frase**, com a cor de destaque, voltando à mesma metáfora.
+6. **Pergunta final que emenda no começo.**
+Uma única metáfora do início ao fim. Duração 28–42 s. Não copie roteiro, cenas nem metáfora de outro perfil.
 
 ### Passo a passo
-Pasta `W=semanas/<semana>/v3`.
+Pasta `W=semanas/<semana>/v4`.
 0. Preparar: `pip install playwright pillow edge-tts numpy --break-system-packages`; `cd reel/estilos && npm install`; se faltar navegador, `python3 -m playwright install chromium`.
 1. `$W/roteiros.json`: por id (ex.: `m28`), `perfil, data, slug, titulo, falas[6-8], legenda` (opcional `capa_ms`).
-2. `python3 reel/estilos/voz.py $W` → `tempos.json`. Vídeo de **16 a 25 s**; passou disso, corte uma fala. Se a voz falhar, **pare e avise o Pedro**.
+2. `python3 reel/estilos/voz.py $W` → `tempos.json`. Vídeo de **28 a 42 s** (fórmula do viral); se passar, corte uma fala. Se a voz falhar, **pare e avise o Pedro**.
 3. `$W/cenas.js`: `leg` = texto falado em blocos de até 3 linhas (`*destaque*` numa ideia por bloco) na mesma ordem das falas; desenhos próprios para cada fala, presos à palavra com `w('palavra',fala)`. O texto fica em cima (y 195–560) e o desenho embaixo (y 600–1500). A última cena = quadro 0 (loop).
 4. `python3 reel/estilos/render.py $W still <ids> <tempos>` a cada ~0,9 s → `/tmp/st.jpg`: confira zona segura, trechos parados, texto cortado e se o console acusa "DESALINHOU".
 5. `python3 reel/estilos/musica.py $W`; `render.py $W film <ids>` (~2–3 min por vídeo; 2 processos com `setsid nohup`); `python3 reel/estilos/final.py $W` → `reels/<data>/<perfil>-<slug>.mp4` + `-capa.png`, grava `url` e `capa_ms`. Olhe a capa: tem de ter o gancho escrito.
@@ -120,7 +133,7 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
-3. **Escrever** os 12 roteiros (**4 por perfil: segunda, quarta, sexta e domingo**) em `semanas/<semana>/v3/roteiros.json`, com o método acima. Se já existir, use o que está lá.
+3. **Escrever** os 12 roteiros (**4 por perfil: segunda, quarta, sexta e domingo**) em `semanas/<semana>/v4/roteiros.json`, com o método acima. Se já existir, use o que está lá.
 4. **Gerar** seguindo o passo a passo do MODELO ATUAL.
 5. **Conferir** os stills de todos e quadros do MP4 final; duração, áudio presente, texto dentro da zona segura.
 6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `roteiros.json` respondem 200.
