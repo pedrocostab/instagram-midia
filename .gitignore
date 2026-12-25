@@ -16,3 +16,6 @@ reel/bicho/*/aud
 reel/bicho/*/*.mp4
 reel/bicho/*/l.txt
 reel/bicho/__pycache__
+reel/gancho/*/aud
+reel/gancho/*/*.mp4
+reel/gancho/*/l.txt
