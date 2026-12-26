@@ -1,4 +1,4 @@
-"""python3 render.py <bicho> still t1,t2,...  |  film [parte/total]  (quadros -> <bicho>/v_<parte>.mp4)"""
+"""python3 render.py <bicho> still t1,t2,...  |  film [parte/total] [segundo inicial]  (quadros -> <bicho>/v_<parte>.mp4)"""
 import sys,json,base64,io,subprocess,threading,functools,http.server,time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -21,8 +21,8 @@ with sync_playwright() as p:
             im=im.resize((250,444));d=ImageDraw.Draw(im);d.text((5,5),f'{t:.1f}',fill=(255,255,0));o.paste(im,(i%c*250,i//c*444))
         o.save('/tmp/b.jpg',quality=88);print('s/quadro',round((time.time()-z)/n,2))
     else:
-        k,n=map(int,(sys.argv[3] if len(sys.argv)>3 else '1/1').split('/'));N=int(T['dur']*FPS);a,z=N*(k-1)//n,N*k//n
-        out=D/f'v_{k}.mp4';tmp=D/f'v_{k}_tmp.mp4'
+        k,n=map(int,(sys.argv[3] if len(sys.argv)>3 else '1/1').split('/'));N=int(T['dur']*FPS);i0=int(float(sys.argv[4])*FPS) if len(sys.argv)>4 else 0;a,z=i0+(N-i0)*(k-1)//n,i0+(N-i0)*k//n
+        pre='f' if i0 else 'v';out=D/f'{pre}_{k}.mp4';tmp=D/f'{pre}_{k}_tmp.mp4'
         f=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(FPS),'-i','-','-c:v','libx264','-crf','17','-preset','veryfast','-pix_fmt','yuv420p','-video_track_timescale','30000',str(tmp)],stdin=subprocess.PIPE)
         for i in range(a,z):
             f.stdin.write(q(i/FPS))
