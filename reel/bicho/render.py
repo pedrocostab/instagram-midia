@@ -10,7 +10,7 @@ T=json.loads((D/'tempos.json').read_text())[b];FPS=30
 with sync_playwright() as p:
     br=p.chromium.launch(args=["--use-angle=swiftshader","--enable-unsafe-swiftshader","--ignore-gpu-blocklist"]);pg=br.new_page()
     pg.on('pageerror',lambda e:print('ERRO',e,flush=True));pg.on('console',lambda m:print('log',m.text[:600],flush=True) if m.type in('error','log') else None)
-    pg.goto(f'http://127.0.0.1:{s.server_port}/bicho/index.html');pg.wait_for_function('window.pronto',timeout=60000);pg.evaluate('T=>iniciar(T)',T)
+    pg.goto(f'http://127.0.0.1:{s.server_port}/bicho/index.html?{b}');pg.wait_for_function('window.pronto',timeout=60000);pg.evaluate('T=>iniciar(T)',T)
     q=lambda t:base64.b64decode(pg.evaluate('t=>quadro(t)',t).split(',')[1])
     if modo=='still':
         from PIL import Image,ImageDraw
