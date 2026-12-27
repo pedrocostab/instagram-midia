@@ -7,7 +7,7 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | | Polvo | | mar | feito 26/12 |
 | | Coruja | | floresta à noite | feito 26/12 |
 | | Tatu-bola | "E o próximo vira uma bola." | caatinga | feito 26/12 |
-| 1 | Poraquê | (anunciado no tatu) "E o próximo dá choque." | rio amazônico | a fazer |
+| 1 | Poraquê | (anunciado no tatu) "E o próximo dá choque." | rio amazônico | feito 27/12 (manhã, avulso) |
 | 2 | Camaleão | "E o próximo atira a língua." | galhos na mata | a fazer |
 | 3 | Dromedário | "E o próximo atravessa o deserto sem beber." | dunas | a fazer |
 | 4 | Baiacu | "E o próximo incha feito balão." | recife | a fazer |
@@ -21,3 +21,4 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 12 | Vaga-lume | "E o próximo acende sozinho." | campo ao anoitecer | a fazer |
 | 13 | Beija-flor | "E o próximo voa de ré." | jardim | a fazer |
 | 14 | Ornitorrinco | "E o próximo bota ovo e dá leite." | riacho | a fazer |
+| 15 | Polvo-mímico | "E o próximo se disfarça de outros bichos." | areia do mar | a fazer |

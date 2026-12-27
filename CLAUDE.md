@@ -12,12 +12,13 @@
 ## @construindoanimais — bichos em 3D (`reel/bicho/`)
 - **2 bichos por dia (pedido do Pedro, 27/12/2026):** o da **manhã** NÃO vai para o Buffer: é entregue ao Pedro (vídeo, capa e legenda) e ele posta à mão; o da **noite** vai para o Buffer às **20:43**.
 - Canal Buffer `6b3035a701be4a856c0fe015` (America/Recife), português, voz Antonio (perfil `bicho` em `voz.py`).
-- **Formato:** 58–70 s, 16–18 falas curtas, na 2ª pessoa ("Crie um animal que…"). O bicho começa em carne vermelha e ganha peça por peça: cada peça resolve um problema e cria o próximo ("Só que…", "Então…"). Exemplos a copiar: `coruja/` e `tatu/` (`roteiros.json` + `cena.js`).
+- **Formato:** 58–70 s, 16–18 falas curtas, na 2ª pessoa ("Crie um animal que…"). O bicho começa em carne vermelha e ganha peça por peça: cada peça resolve um problema e cria o próximo ("Só que…", "Então…"). Exemplos a copiar: `coruja/`, `tatu/` e `poraque/` (`roteiros.json` + `cena.js`).
 - **Gancho:** a 1ª fala é a habilidade mais absurda, e a 1ª cena já a mostra acontecendo.
 - **Cena para mandar a um amigo:** 1 momento absurdo no meio (cuspir o esqueleto, trancar a pata da onça).
 - **Final fixo, nesta ordem:** "Pronto. Você construiu um(a) X." → pista do próximo bicho ("E o próximo dá choque.") → "Se você nos encontrou, siga para ver mais fatos curiosos sobre os animais. Ou a gente pode nunca mais se ver." Na tela: o bicho olha para a câmera com o botão SEGUIR/SEGUINDO (`S.seg` em `tatu/cena.js`) e no fim vai embora, deixando o cenário vazio.
 - **Fatos:** só com fonte pesquisada na hora (zoológico, universidade, ICMBio), citada na legenda. Se o dado for de espécie parecida, ressalve.
 - **Fila:** `reel/bicho/fila.md` (ordem, pista e situação de cada bicho). Pegue os 2 primeiros "a fazer", marque "feito" com data e turno e, quando restarem menos de 6, acrescente novos. Cada vídeo cumpre a pista do anterior. Cenário diferente do vídeo anterior.
+- **Preparar (repositório recém-clonado):** além do passo 0 abaixo, `cd reel/papel/motor && npm install` (é de lá que vem o three.js dos bichos).
 - **Passos** (dentro de `reel/`): `python3 estilos/voz.py bicho/<nome>` → `python3 estilos/musica.py bicho/<nome>` → escrever `bicho/<nome>/cena.js` → `python3 bicho/render.py <nome> still t1,t2,…` (`/tmp/b.jpg`; olhe pelo menos 40 quadros e corrija) → `render.py <nome> film k/8` (2 processos, ~20–30 min) → juntar as partes com `aud/mix_<nome>.wav` em H.264 crf 23 (abaixo de 95 MB) → copiar para `reels/<data>/construindoanimais-<nome>.mp4` e `-capa.png` (os MP4 em `reel/bicho/` ficam fora do git).
 - **Capa:** quadro do momento mais forte + 2 linhas de texto (branco em cima, caixa amarela embaixo), dentro da zona segura.
 - **Legenda:** 1 linha de gancho, explicação curta, 3–4 itens com emoji, "Manda pra quem…", pista do próximo com 👇, fonte, 5 hashtags (a última `#construindoanimais`).
