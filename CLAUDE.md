@@ -1,4 +1,25 @@
-# Manual do agente de conteúdo — 3 perfis de Instagram do Pedro
+# Manual do agente de conteúdo — perfis de Instagram do Pedro
+
+## PERFIS ATIVOS (desde 27/12/2026, decisão do Pedro)
+| perfil | formato | por semana na rotina |
+|---|---|---|
+| @mercadodeformafacil | colagem + fio verde | 4 (seg, qua, sex, dom) |
+| @unbrokenmindset.co | colagem + fio vermelho, ou 3D + neon | 4 (seg, qua, sex, dom) |
+| @construindoanimais | bicho em 3D "monte um animal" | 2 (ter, sex) |
+
+**@agentscreation está PAUSADO:** não criar, não agendar e não apagar nada dele. O que este manual diz sobre "3 contas" e "12 posts" vale agora para os perfis ativos acima (10 posts na rotina).
+
+## @construindoanimais — bichos em 3D (`reel/bicho/`)
+- Canal Buffer `6b3035a701be4a856c0fe015`, horário **07:07** (America/Recife), português, voz Antonio (perfil `bicho` em `voz.py`).
+- **Formato:** 58–70 s, 16–18 falas curtas, na 2ª pessoa ("Crie um animal que…"). O bicho começa em carne vermelha e ganha peça por peça: cada peça resolve um problema e cria o próximo ("Só que…", "Então…"). Exemplos a copiar: `coruja/` e `tatu/` (`roteiros.json` + `cena.js`).
+- **Gancho:** a 1ª fala é a habilidade mais absurda, e a 1ª cena já a mostra acontecendo.
+- **Cena para mandar a um amigo:** 1 momento absurdo no meio (cuspir o esqueleto, trancar a pata da onça).
+- **Final fixo, nesta ordem:** "Pronto. Você construiu um(a) X." → pista do próximo bicho ("E o próximo dá choque.") → "Se você nos encontrou, siga para ver mais fatos curiosos sobre os animais. Ou a gente pode nunca mais se ver." Na tela: o bicho olha para a câmera com o botão SEGUIR/SEGUINDO (`S.seg` em `tatu/cena.js`) e no fim vai embora, deixando o cenário vazio.
+- **Fatos:** só com fonte pesquisada na hora (zoológico, universidade, ICMBio), citada na legenda. Se o dado for de espécie parecida, ressalve.
+- **Já feitos:** polvo, coruja, tatu-bola. **Próximo: poraquê** (já anunciado no tatu); cada vídeo tem de cumprir a pista do anterior. Cenário diferente a cada vídeo.
+- **Passos** (dentro de `reel/`): `python3 estilos/voz.py bicho/<nome>` → `python3 estilos/musica.py bicho/<nome>` → escrever `bicho/<nome>/cena.js` → `python3 bicho/render.py <nome> still t1,t2,…` (`/tmp/b.jpg`; olhe pelo menos 40 quadros e corrija) → `render.py <nome> film k/8` (2 processos, ~20–30 min) → juntar as partes com `aud/mix_<nome>.wav` em H.264 crf 23 (abaixo de 95 MB) → copiar para `reels/<data>/construindoanimais-<nome>.mp4` e `-capa.png` (os MP4 em `reel/bicho/` ficam fora do git).
+- **Capa:** quadro do momento mais forte + 2 linhas de texto (branco em cima, caixa amarela embaixo), dentro da zona segura.
+- **Legenda:** 1 linha de gancho, explicação curta, 3–4 itens com emoji, "Manda pra quem…", pista do próximo com 👇, fonte, 5 hashtags (a última `#construindoanimais`).
 
 ## MODELO ATUAL (modelo 3, desde 23/12/2026, aprovado pelo Pedro) — vale sobre tudo que estiver em "Histórico"
 As **3 dicas** valem para as 3 contas; cada conta mantém a sua identidade. Motor: `reel/estilos/mundo.js` (+ `acervo.js`, recortes).
@@ -85,7 +106,7 @@ Em ambos: algo muda na tela a cada 1–2 s e há um número que o espectador que
 |---|---|---|---|---|---|
 | `unbroken` | @unbrokenmindset.co | inglês | EUA/global, 20–40 anos | **21:23** (= 19:23 em Nova York) | `6b0d34178541f09ecbf312a0` |
 | `mercado` | @mercadodeformafacil | português | brasileiros iniciantes em bolsa/cripto | **19:07** | `6b15ec605ead0a865d3a7a4e` |
-| `agents` | @agentscreation | português | profissionais e empreendedores curiosos sobre IA | **20:43** | `6b15ecd95ead0a865d3a8790` |
+| `agents` (PAUSADO) | @agentscreation | português | profissionais e empreendedores curiosos sobre IA | **20:43** | `6b15ecd95ead0a865d3a8790` |
 
 Buffer: organização "My organization" (`6b0d3379f2527987bf81a927`), plano grátis (máx. 10 agendados por perfil).
 Horários escolhidos pelos picos de 2026 (no Brasil, maior acesso das 18h à meia-noite). Mude aqui se o Pedro pedir.
@@ -103,7 +124,7 @@ Horários escolhidos pelos picos de 2026 (no Brasil, maior acesso das 18h à mei
 - Números: só os verificáveis (rode a conta no Python) ou de fonte confiável pesquisada **e citada** na legenda. Nada de "Selic hoje é X" sem pesquisar na semana.
 - Gráficos disponíveis (`"grafico"`): `candle`, `alta`, `baixa`, `lateral`, `rompimento`, `juros`. Para outro desenho, adicione uma função em `motor/gerar.py`.
 
-### @agentscreation — agentes de IA (PT)
+### @agentscreation — agentes de IA (PT) — PAUSADO desde 27/12/2026
 - Tom: prático, "faça você mesmo"; exemplos concretos; sem hype ("a IA vai substituir todo mundo").
 - Pilares: conceitos (o que é agente, multiagentes) · tarefas para delegar · como pedir (prompts) · erros e segurança (aprovação humana) · bastidores deste próprio sistema · comparação agente × automação.
 - Não afirme recursos/preços de produtos específicos sem pesquisar na semana.
@@ -133,13 +154,13 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
-3. **Escrever** os 12 roteiros (**4 por perfil: segunda, quarta, sexta e domingo**) em `semanas/<semana>/v4/roteiros.json`, com o método acima. Se já existir, use o que está lá.
+3. **Escrever** os 10 roteiros (**mercado e unbroken: 4 cada, segunda, quarta, sexta e domingo; animais: 2, terça e sexta**); os 8 de colagem em `semanas/<semana>/v4/roteiros.json`, com o método acima. Se já existir, use o que está lá.
 4. **Gerar** seguindo o passo a passo do MODELO ATUAL.
 5. **Conferir** os stills de todos e quadros do MP4 final; duração, áudio presente, texto dentro da zona segura.
 6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `roteiros.json` respondem 200.
 7. **Buffer:** para cada post de `roteiros.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: capa_ms, title: titulo}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
    - Em execução automática (agendada), os posts vão **sempre como rascunho**: o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
-8. **Avisar o Pedro** com um resumo curto: os 12 temas por perfil, uma imagem com as capas e "aprove os rascunhos no Buffer".
+8. **Avisar o Pedro** com um resumo curto: os 10 temas por perfil, uma imagem com as capas e "aprove os rascunhos no Buffer".
 
 ## Não fazer
 - **Nunca sobrescrever um arquivo já enviado** com o mesmo nome: o raw.githubusercontent.com guarda cache de 5 min e o Buffer pega a versão velha. Corrigiu? Salve com nome novo (`-v2`, `-v3`).
