@@ -5,18 +5,19 @@
 |---|---|---|
 | @mercadodeformafacil | colagem + fio verde | 4 (seg, qua, sex, dom) |
 | @unbrokenmindset.co | colagem + fio vermelho, ou 3D + neon | 4 (seg, qua, sex, dom) |
-| @construindoanimais | bicho em 3D "monte um animal" | 2 (ter, sex) |
+| @construindoanimais | bicho em 3D "monte um animal" | 14, feitos pela rotina DIÁRIA (2 por dia), não pela de domingo |
 
-**@agentscreation está PAUSADO:** não criar, não agendar e não apagar nada dele. O que este manual diz sobre "3 contas" e "12 posts" vale agora para os perfis ativos acima (10 posts na rotina).
+**@agentscreation está PAUSADO:** não criar, não agendar e não apagar nada dele. O que este manual diz sobre "3 contas" e "12 posts" vale agora para os perfis ativos acima (rotina de domingo: 8 posts, mercado e unbroken).
 
 ## @construindoanimais — bichos em 3D (`reel/bicho/`)
-- Canal Buffer `6b3035a701be4a856c0fe015`, horário **07:07** (America/Recife), português, voz Antonio (perfil `bicho` em `voz.py`).
+- **2 bichos por dia (pedido do Pedro, 27/12/2026):** o da **manhã** NÃO vai para o Buffer: é entregue ao Pedro (vídeo, capa e legenda) e ele posta à mão; o da **noite** vai para o Buffer às **20:43**.
+- Canal Buffer `6b3035a701be4a856c0fe015` (America/Recife), português, voz Antonio (perfil `bicho` em `voz.py`).
 - **Formato:** 58–70 s, 16–18 falas curtas, na 2ª pessoa ("Crie um animal que…"). O bicho começa em carne vermelha e ganha peça por peça: cada peça resolve um problema e cria o próximo ("Só que…", "Então…"). Exemplos a copiar: `coruja/` e `tatu/` (`roteiros.json` + `cena.js`).
 - **Gancho:** a 1ª fala é a habilidade mais absurda, e a 1ª cena já a mostra acontecendo.
 - **Cena para mandar a um amigo:** 1 momento absurdo no meio (cuspir o esqueleto, trancar a pata da onça).
 - **Final fixo, nesta ordem:** "Pronto. Você construiu um(a) X." → pista do próximo bicho ("E o próximo dá choque.") → "Se você nos encontrou, siga para ver mais fatos curiosos sobre os animais. Ou a gente pode nunca mais se ver." Na tela: o bicho olha para a câmera com o botão SEGUIR/SEGUINDO (`S.seg` em `tatu/cena.js`) e no fim vai embora, deixando o cenário vazio.
 - **Fatos:** só com fonte pesquisada na hora (zoológico, universidade, ICMBio), citada na legenda. Se o dado for de espécie parecida, ressalve.
-- **Já feitos:** polvo, coruja, tatu-bola. **Próximo: poraquê** (já anunciado no tatu); cada vídeo tem de cumprir a pista do anterior. Cenário diferente a cada vídeo.
+- **Fila:** `reel/bicho/fila.md` (ordem, pista e situação de cada bicho). Pegue os 2 primeiros "a fazer", marque "feito" com data e turno e, quando restarem menos de 6, acrescente novos. Cada vídeo cumpre a pista do anterior. Cenário diferente do vídeo anterior.
 - **Passos** (dentro de `reel/`): `python3 estilos/voz.py bicho/<nome>` → `python3 estilos/musica.py bicho/<nome>` → escrever `bicho/<nome>/cena.js` → `python3 bicho/render.py <nome> still t1,t2,…` (`/tmp/b.jpg`; olhe pelo menos 40 quadros e corrija) → `render.py <nome> film k/8` (2 processos, ~20–30 min) → juntar as partes com `aud/mix_<nome>.wav` em H.264 crf 23 (abaixo de 95 MB) → copiar para `reels/<data>/construindoanimais-<nome>.mp4` e `-capa.png` (os MP4 em `reel/bicho/` ficam fora do git).
 - **Capa:** quadro do momento mais forte + 2 linhas de texto (branco em cima, caixa amarela embaixo), dentro da zona segura.
 - **Legenda:** 1 linha de gancho, explicação curta, 3–4 itens com emoji, "Manda pra quem…", pista do próximo com 👇, fonte, 5 hashtags (a última `#construindoanimais`).
@@ -154,13 +155,13 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
-3. **Escrever** os 10 roteiros (**mercado e unbroken: 4 cada, segunda, quarta, sexta e domingo; animais: 2, terça e sexta**); os 8 de colagem em `semanas/<semana>/v4/roteiros.json`, com o método acima. Se já existir, use o que está lá.
+3. **Escrever** os 8 roteiros (**mercado e unbroken: 4 cada, segunda, quarta, sexta e domingo**; os animais são da rotina diária) em `semanas/<semana>/v4/roteiros.json`, com o método acima. Se já existir, use o que está lá.
 4. **Gerar** seguindo o passo a passo do MODELO ATUAL.
 5. **Conferir** os stills de todos e quadros do MP4 final; duração, áudio presente, texto dentro da zona segura.
 6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `roteiros.json` respondem 200.
 7. **Buffer:** para cada post de `roteiros.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: capa_ms, title: titulo}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
    - Em execução automática (agendada), os posts vão **sempre como rascunho**: o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
-8. **Avisar o Pedro** com um resumo curto: os 10 temas por perfil, uma imagem com as capas e "aprove os rascunhos no Buffer".
+8. **Avisar o Pedro** com um resumo curto: os 8 temas por perfil, uma imagem com as capas e "aprove os rascunhos no Buffer".
 
 ## Não fazer
 - **Nunca sobrescrever um arquivo já enviado** com o mesmo nome: o raw.githubusercontent.com guarda cache de 5 min e o Buffer pega a versão velha. Corrigiu? Salve com nome novo (`-v2`, `-v3`).

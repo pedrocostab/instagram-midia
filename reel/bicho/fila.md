@@ -1,0 +1,23 @@
+# Fila do @construindoanimais
+
+A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em fonte confiável antes de escrever; se não se confirmar, troque o bicho e a pista.
+
+| # | bicho | pista que o anuncia | cenário | situação |
+|---|---|---|---|---|
+| | Polvo | | mar | feito 26/12 |
+| | Coruja | | floresta à noite | feito 26/12 |
+| | Tatu-bola | "E o próximo vira uma bola." | caatinga | feito 26/12 |
+| 1 | Poraquê | (anunciado no tatu) "E o próximo dá choque." | rio amazônico | a fazer |
+| 2 | Camaleão | "E o próximo atira a língua." | galhos na mata | a fazer |
+| 3 | Dromedário | "E o próximo atravessa o deserto sem beber." | dunas | a fazer |
+| 4 | Baiacu | "E o próximo incha feito balão." | recife | a fazer |
+| 5 | Girafa | "E o próximo precisa de um coração gigante." | savana | a fazer |
+| 6 | Besouro-bombardeiro | "E o próximo dispara um jato fervendo." | chão da mata, escala macro | a fazer |
+| 7 | Pica-pau | "E o próximo bate a cabeça o dia inteiro." | tronco | a fazer |
+| 8 | Morcego | "E o próximo enxerga com o ouvido." | caverna | a fazer |
+| 9 | Axolote | "E o próximo faz crescer outra perna." | lago | a fazer |
+| 10 | Cascavel | "E o próximo enxerga calor." | cerrado à noite | a fazer |
+| 11 | Tamanduá-bandeira | "E o próximo não tem nenhum dente." | cerrado de dia | a fazer |
+| 12 | Vaga-lume | "E o próximo acende sozinho." | campo ao anoitecer | a fazer |
+| 13 | Beija-flor | "E o próximo voa de ré." | jardim | a fazer |
+| 14 | Ornitorrinco | "E o próximo bota ovo e dá leite." | riacho | a fazer |
