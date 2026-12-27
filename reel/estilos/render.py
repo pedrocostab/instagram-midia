@@ -10,7 +10,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=str(RZ)));threading.Thread(target=srv.serve_forever,daemon=True).start()
 B=f'http://127.0.0.1:{srv.server_address[1]}';TJ=json.loads((D/'tempos.json').read_text())
 with sync_playwright() as p:
-    b=p.chromium.launch();pg=b.new_page();pg.on('pageerror',lambda e:print('ERRO',e));pg.goto(B+'/reel/estilos/index.html')
+    b=p.chromium.launch();pg=b.new_page();pg.on('pageerror',lambda e:print('ERRO',e));pg.on('console',lambda m:print('CONSOLE',m.text) if m.type=='error' else None);pg.goto(B+'/reel/estilos/index.html')
     pg.evaluate('([s,t])=>carrega(s,t)',[f'/{D.relative_to(RZ)}/cenas.js',TJ])
     q=lambda s,t:base64.b64decode(pg.evaluate('([s,t])=>quadro(s,t)',[s,t]))
     if modo=='still':
