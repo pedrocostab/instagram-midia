@@ -9,7 +9,7 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | | Tatu-bola | "E o próximo vira uma bola." | caatinga | feito 26/12 |
 | 1 | Poraquê | (anunciado no tatu) "E o próximo dá choque." | rio amazônico | feito 27/12 (manhã, avulso) |
 | 2 | Camaleão | "E o próximo atira a língua." | galhos na mata | feito 27/12 (noite, à mão) |
-| 3 | Dromedário | "E o próximo atravessa o deserto sem beber." | dunas | a fazer |
+| 3 | Dromedário | "E o próximo atravessa o deserto sem beber." | dunas | feito 28/12 (manhã, à mão) |
 | 4 | Baiacu | "E o próximo incha feito balão." | recife | a fazer |
 | 5 | Girafa | "E o próximo precisa de um coração gigante." | savana | a fazer |
 | 6 | Besouro-bombardeiro | "E o próximo dispara um jato fervendo." | chão da mata, escala macro | a fazer |
