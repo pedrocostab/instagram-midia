@@ -10,7 +10,7 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 1 | Poraquê | (anunciado no tatu) "E o próximo dá choque." | rio amazônico | feito 27/12 (manhã, avulso) |
 | 2 | Camaleão | "E o próximo atira a língua." | galhos na mata | feito 27/12 (noite, à mão) |
 | 3 | Dromedário | "E o próximo atravessa o deserto sem beber." | dunas | feito 28/12 (manhã, à mão) |
-| 4 | Baiacu | "E o próximo incha feito balão." | recife | a fazer |
+| 4 | Baiacu | "E o próximo incha feito balão." | recife | feito 28/12 (noite, Buffer 20:43) |
 | 5 | Girafa | "E o próximo precisa de um coração gigante." | savana | a fazer |
 | 6 | Besouro-bombardeiro | "E o próximo dispara um jato fervendo." | chão da mata, escala macro | a fazer |
 | 7 | Pica-pau | "E o próximo bate a cabeça o dia inteiro." | tronco | a fazer |
@@ -22,3 +22,5 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 13 | Beija-flor | "E o próximo voa de ré." | jardim | a fazer |
 | 14 | Ornitorrinco | "E o próximo bota ovo e dá leite." | riacho | a fazer |
 | 15 | Polvo-mímico | "E o próximo se disfarça de outros bichos." | areia do mar | a fazer |
+
+Notas técnicas (28/12): `palco.js` tem renderizador, HUD, botão SEGUIR e círculo da pista prontos (exemplos: `dromedario/`, `baiacu/`); `capa.py` gera a capa sem a legenda. No Buffer, o vídeo entra primeiro por `upload_asset` (com a URL pública) e o `create_post` usa o `id` devolvido.
