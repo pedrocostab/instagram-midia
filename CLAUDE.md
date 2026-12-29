@@ -10,7 +10,7 @@
 **@agentscreation está PAUSADO:** não criar, não agendar e não apagar nada dele. O que este manual diz sobre "3 contas" e "12 posts" vale agora para os perfis ativos acima (rotina de domingo: 8 posts, mercado e unbroken).
 
 ## @construindoanimais — bichos em 3D (`reel/bicho/`)
-- **2 bichos por dia (pedido do Pedro, 27/12/2026):** o da **manhã** NÃO vai para o Buffer: é entregue ao Pedro (vídeo, capa e legenda) e ele posta à mão; o da **noite** vai para o Buffer às **20:43**.
+- **2 bichos por dia (pedido do Pedro, 27/12/2026):** o da **manhã** NÃO vai para o Buffer: é entregue ao Pedro (vídeo, capa e legenda) e ele posta à mão; o da **noite** vai para o Buffer às **20:43**. Desde 29/12/2026 (autorizado pelo Pedro) o da noite é **agendado direto** (`saveToDraft: false`), sem aprovação; só vira rascunho se a conferência deixar dúvida.
 - Canal Buffer `6b3035a701be4a856c0fe015` (America/Recife), português, voz Antonio (perfil `bicho` em `voz.py`).
 - **Formato:** 58–70 s, 16–18 falas curtas, na 2ª pessoa ("Crie um animal que…"). O bicho começa em carne vermelha e ganha peça por peça: cada peça resolve um problema e cria o próximo ("Só que…", "Então…"). Exemplos a copiar: `coruja/`, `tatu/` e `poraque/` (`roteiros.json` + `cena.js`).
 - **Gancho:** a 1ª fala é a habilidade mais absurda, e a 1ª cena já a mostra acontecendo.
@@ -161,7 +161,7 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 5. **Conferir** os stills de todos e quadros do MP4 final; duração, áudio presente, texto dentro da zona segura.
 6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `roteiros.json` respondem 200.
 7. **Buffer:** para cada post de `roteiros.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: capa_ms, title: titulo}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
-   - Em execução automática (agendada), os posts vão **sempre como rascunho**: o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
+   - Em execução automática (agendada), os posts de mercado e unbroken vão **sempre como rascunho** (exceção: o bicho da noite): o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
 8. **Avisar o Pedro** com um resumo curto: os 8 temas por perfil, uma imagem com as capas e "aprove os rascunhos no Buffer".
 
 ## Não fazer
