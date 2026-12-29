@@ -11,8 +11,8 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 2 | Camaleão | "E o próximo atira a língua." | galhos na mata | feito 27/12 (noite, à mão) |
 | 3 | Dromedário | "E o próximo atravessa o deserto sem beber." | dunas | feito 28/12 (manhã, à mão) |
 | 4 | Baiacu | "E o próximo incha feito balão." | recife | feito 28/12 (noite, Buffer 20:43) |
-| 5 | Girafa | "E o próximo precisa de um coração gigante." | savana | a fazer |
-| 6 | Besouro-bombardeiro | "E o próximo dispara um jato fervendo." | chão da mata, escala macro | a fazer |
+| 5 | Girafa | "E o próximo precisa de um coração gigante." | savana | feito 29/12 (manhã, à mão) |
+| 6 | Besouro-bombardeiro | "E o próximo dispara um jato fervendo." | chão da mata, escala macro | feito 29/12 (noite, Buffer 20:43) |
 | 7 | Pica-pau | "E o próximo bate a cabeça o dia inteiro." | tronco | a fazer |
 | 8 | Morcego | "E o próximo enxerga com o ouvido." | caverna | a fazer |
 | 9 | Axolote | "E o próximo faz crescer outra perna." | lago | a fazer |
