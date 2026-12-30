@@ -14,7 +14,7 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 5 | Girafa | "E o próximo precisa de um coração gigante." | savana | feito 29/12 (manhã, à mão) |
 | 6 | Besouro-bombardeiro | "E o próximo dispara um jato fervendo." | chão da mata, escala macro | feito 29/12 (noite, Buffer 20:43) |
 | 7 | Pica-pau | "E o próximo bate a cabeça o dia inteiro." | tronco | feito 30/12 (manhã, à mão) |
-| 8 | Morcego | "E o próximo enxerga com o ouvido." | caverna | a fazer |
+| 8 | Morcego | "E o próximo enxerga com o ouvido." | caverna | feito 30/12 (noite, Buffer 20:43) |
 | 9 | Axolote | "E o próximo faz crescer outra perna." | lago | a fazer |
 | 10 | Cascavel | "E o próximo enxerga calor." | cerrado à noite | a fazer |
 | 11 | Tamanduá-bandeira | "E o próximo não tem nenhum dente." | cerrado de dia | a fazer |
