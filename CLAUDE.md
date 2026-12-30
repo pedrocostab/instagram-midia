@@ -67,8 +67,8 @@ Pasta `W=semanas/<semana>/v4`.
 2. `python3 reel/estilos/voz.py $W` → `tempos.json`. Vídeo de **28 a 42 s** (fórmula do viral); se passar, corte uma fala. Se a voz falhar, **pare e avise o Pedro**.
 3. `$W/cenas.js`: `leg` = texto falado em blocos de até 3 linhas (`*destaque*` numa ideia por bloco) na mesma ordem das falas; desenhos próprios para cada fala, presos à palavra com `w('palavra',fala)`. O texto fica em cima (y 195–560) e o desenho embaixo (y 600–1500). A última cena = quadro 0 (loop).
 4. `python3 reel/estilos/render.py $W still <ids> <tempos>` a cada ~0,9 s → `/tmp/st.jpg`: confira zona segura, trechos parados, texto cortado e se o console acusa "DESALINHOU".
-5. `python3 reel/estilos/musica.py $W`; `render.py $W film <ids>` (~2–3 min por vídeo; 2 processos com `setsid nohup`); `python3 reel/estilos/final.py $W` → `reels/<data>/<perfil>-<slug>.mp4` + `-capa.png`, grava `url` e `capa_ms`. Olhe a capa: tem de ter o gancho escrito.
-6. Commit + push, conferir URL 200, Buffer com `thumbnailOffset = capa_ms`.
+5. `python3 reel/estilos/musica.py $W`; `render.py $W film <ids>` (~2–3 min por vídeo; 2 processos com `setsid nohup`); `python3 reel/estilos/final.py $W` → `reels/<data>/<perfil>-<slug>.mp4` + `-capa.png`, grava `url` e `capa_ms`. Faça a capa com `reel/estilos/capa.py` e ponha-a no vídeo com `reel/capa_no_video.py` (ver "Capas").
+6. Commit + push, conferir URL 200, Buffer com o `thumbnailOffset` impresso pelo `capa_no_video.py` (grave-o em `capa_ms` e a URL do `-v2` em `url`).
 
 ### Roteiro (método reel-script-writer; nota mínima 80/100 antes de produzir)
 - **0–2 s:** número, perda ou história concreta que NÃO entrega a resposta. Nada de introdução.
@@ -156,6 +156,8 @@ Marcação dentro do texto: `**negrito**`, `__cor de destaque__`, `==marca-texto
 Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é a do perfil). **Não** use "#1" ou "#" antes de número no texto (vira hashtag).
 
 ## Capas (sempre chamativas)
+- **REGRA DESDE 30/12/2026 (o Pedro reclamou que os Reels saíam sem a capa) — vale para todos os perfis no Buffer:** o Buffer só aceita como capa um **quadro do vídeo**, então a capa PNG tem de estar DENTRO do vídeo. Passo obrigatório antes do push: `python3 reel/capa_no_video.py <video.mp4> <capa.png> <video-v2.mp4>` (põe a capa nos 0,2 s finais, confere e imprime o `thumbnailOffset`). Suba o `-v2.mp4` e use **esse** `thumbnailOffset` no Buffer, nunca o de um quadro qualquer.
+- **Capa do mercado:** título grande em 2 linhas, feito com `python3 reel/estilos/capa.py <pasta> <id> <segundo> "LINHA 1" "LINHA 2" <saida.png> [claro]` (`claro` quando a cena tem fundo de papel; escolha um segundo sem transição). Até ~14 letras por linha. O título fica dentro do recorte da grade (y 240–1680).
 - **Carrossel:** o slide 1 é a capa: kicker de emoção + título curto (≤ 9 palavras) com uma palavra em `__destaque__` ou `==marca-texto==`; prefira pergunta, número ou contraste. É ele que aparece no feed e no grid.
 - **Reels (vídeo):** todo vídeo tem `capa.html` no projeto do estúdio (regras no CLAUDE.md do estúdio). No formato narrado a capa **não** entra no vídeo (o 1º quadro já é o gancho em movimento); no Buffer use o `thumbnailOffset` que está em `reels.json` (1200 ms no narrado, 200 no antigo): `assets: [{video: {url, metadata: {thumbnailOffset}}}]` e `metadata.instagram = {type: "reel", shouldShareToFeed: true}`. Suba também a capa em PNG ao lado do vídeo (`reels/<data>/<perfil>-capa.png`).
 
