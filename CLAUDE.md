@@ -1,13 +1,22 @@
 # Manual do agente de conteúdo — perfis de Instagram do Pedro
 
-## PERFIS ATIVOS (desde 27/12/2026, decisão do Pedro)
+## PERFIS ATIVOS (desde 30/12/2026, decisão do Pedro)
 | perfil | formato | por semana na rotina |
 |---|---|---|
 | @mercadodeformafacil | colagem + fio verde | 4 (seg, qua, sex, dom) |
-| @unbrokenmindset.co | colagem + fio vermelho, ou 3D + neon | 4 (seg, qua, sex, dom) |
 | @construindoanimais | bicho em 3D "monte um animal" | 14, feitos pela rotina DIÁRIA (2 por dia), não pela de domingo |
+| @construindoobjetos | objeto de casa aberto ao meio em 3D | frequência a combinar com o Pedro |
 
-**@agentscreation está PAUSADO:** não criar, não agendar e não apagar nada dele. O que este manual diz sobre "3 contas" e "12 posts" vale agora para os perfis ativos acima (rotina de domingo: 8 posts, mercado e unbroken).
+**@agentscreation e @unbrokenmindset.co estão DESATIVADOS** (fora do Buffer): não criar, não agendar e não apagar nada deles. O que este manual diz sobre "3 contas", "8 posts" e "12 posts" vale agora só para o mercado na rotina de domingo (4 posts).
+
+## @construindoobjetos — por dentro das coisas (exemplo: `reel/bicho/panela/`)
+- Canal Buffer `6b34c214ff36e1dda23d5864` (America/Recife), português, voz Antonio (perfil `bicho` em `voz.py`). Mesmo motor e mesmos passos dos bichos.
+- **Formato:** 58–68 s, 16–17 falas curtas. **Sem personagens** (pedido do Pedro). O objeto aparece fechado, abre ao meio no 1º segundo e é explicado peça por peça: cada peça resolve um problema e cria o próximo.
+- **Gancho:** número ou força escondida num objeto que todo mundo tem ("Tem uma força de trezentos quilos empurrando a tampa da sua panela").
+- **Visual:** corte com a borda laranja, cenário real da casa, medidor ou número grande na tela, zona segura respeitada.
+- **Final fixo:** volta ao objeto fechado e ao número do início, depois "Siga para descobrir o que existe dentro das coisas da sua casa." com o botão SEGUIR/SEGUINDO.
+- **Fatos:** só com fonte pesquisada (manual do fabricante, universidade), citada na legenda. Se houver risco (pressão, choque, gás), incluir o aviso de segurança e nunca ensinar a abrir ou burlar a proteção.
+- **Fila:** `reel/objeto/fila.md`. Foto de perfil: `reel/bicho/perfil_coisas/`.
 
 ## @construindoanimais — bichos em 3D (`reel/bicho/`)
 - **2 bichos por dia (pedido do Pedro, 27/12/2026):** o da **manhã** NÃO vai para o Buffer: é entregue ao Pedro (vídeo, capa e legenda) e ele posta à mão; o da **noite** vai para o Buffer às **20:43**. Desde 29/12/2026 (autorizado pelo Pedro) o da noite é **agendado direto** (`saveToDraft: false`), sem aprovação; só vira rascunho se a conferência deixar dúvida.
