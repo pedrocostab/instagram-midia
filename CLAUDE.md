@@ -3,11 +3,11 @@
 ## PERFIS ATIVOS (desde 30/12/2026, decisão do Pedro)
 | perfil | formato | por semana na rotina |
 |---|---|---|
-| @mercadodeformafacil | colagem + fio verde | 4 (seg, qua, sex, dom) |
+| @mercadodeformafacil | colagem + fio verde | **7: um por dia**, 19:07 (pedido do Pedro, 30/12/2026), agendados direto |
 | @construindoanimais | bicho em 3D "monte um animal" | 14, feitos pela rotina DIÁRIA (2 por dia), não pela de domingo |
 | @construindoobjetos | objeto de casa aberto ao meio em 3D | frequência a combinar com o Pedro |
 
-**@agentscreation e @unbrokenmindset.co estão DESATIVADOS** (fora do Buffer): não criar, não agendar e não apagar nada deles. O que este manual diz sobre "3 contas", "8 posts" e "12 posts" vale agora só para o mercado na rotina de domingo (4 posts).
+**@agentscreation e @unbrokenmindset.co estão DESATIVADOS** (fora do Buffer): não criar, não agendar e não apagar nada deles. O que este manual diz sobre "3 contas", "8 posts" e "12 posts" vale agora só para o mercado na rotina de domingo (**7 posts, segunda a domingo**).
 
 ## @construindoobjetos — por dentro das coisas (exemplo: `reel/bicho/panela/`)
 - Canal Buffer `6b34c214ff36e1dda23d5864` (America/Recife), português, voz Antonio (perfil `bicho` em `voz.py`). Mesmo motor e mesmos passos dos bichos.
@@ -165,13 +165,13 @@ Legenda: 1 linha de gancho + 1 pergunta para comentar + 5 hashtags (a última é
 
 1. **Semana:** segunda a domingo seguintes à data de hoje (fuso America/Recife).
 2. **Não repetir:** leia `semanas/*/conteudo.json` das últimas 4 semanas e evite temas repetidos; continue as séries ("aula N").
-3. **Escrever** os 8 roteiros (**mercado e unbroken: 4 cada, segunda, quarta, sexta e domingo**; os animais são da rotina diária) em `semanas/<semana>/v4/roteiros.json`, com o método acima. Se já existir, use o que está lá.
+3. **Escrever** os 7 roteiros do **mercado, um para cada dia, de segunda a domingo** (os animais são da rotina diária) em `semanas/<semana>/v4/roteiros.json`, com o método acima. Se já existir, use o que está lá.
 4. **Gerar** seguindo o passo a passo do MODELO ATUAL.
 5. **Conferir** os stills de todos e quadros do MP4 final; duração, áudio presente, texto dentro da zona segura.
 6. **Publicar os vídeos:** commit + `git push` em `main` (`reels/<data>/…mp4` e `-capa.png`; `reel/projetos/` fica fora do git). Confira que as URLs de `roteiros.json` respondem 200.
-7. **Buffer:** para cada post de `roteiros.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: capa_ms, title: titulo}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: true`**.
-   - Em execução automática (agendada), os posts de mercado e unbroken vão **sempre como rascunho** (exceção: o bicho da noite): o Pedro aprova no app do Buffer (o horário já fica salvo). Só agende direto se o Pedro pedir isso na própria conversa.
-8. **Avisar o Pedro** com um resumo curto: os 8 temas por perfil, uma imagem com as capas e "aprove os rascunhos no Buffer".
+7. **Buffer:** para cada post de `roteiros.json`, `create_post` com `channelId`, `assets: [{video: {url, metadata: {thumbnailOffset: capa_ms, title: titulo}}}]`, `metadata.instagram = {type:"reel", shouldShareToFeed:true}`, `text` = legenda, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt:"<data>T<hora>:00-03:00"` e **`saveToDraft: false`**.
+   - **Desde 30/12/2026 (pedido do Pedro) o mercado é diário e vai agendado direto (`saveToDraft: false`)**, também na execução automática. Só vira rascunho se a conferência deixar dúvida (erro visual, áudio ausente, número sem fonte), com o motivo no aviso.
+8. **Avisar o Pedro** com um resumo curto: os 7 temas, uma imagem com as capas e o que já está agendado.
 
 ## Não fazer
 - **Nunca sobrescrever um arquivo já enviado** com o mesmo nome: o raw.githubusercontent.com guarda cache de 5 min e o Buffer pega a versão velha. Corrigiu? Salve com nome novo (`-v2`, `-v3`).
