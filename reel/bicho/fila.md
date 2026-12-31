@@ -16,7 +16,7 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 7 | Pica-pau | "E o próximo bate a cabeça o dia inteiro." | tronco | feito 30/12 (manhã, à mão) |
 | 8 | Morcego | "E o próximo enxerga com o ouvido." | caverna | feito 30/12 (noite, Buffer 20:43) |
 | 9 | Axolote | "E o próximo faz crescer outra perna." | lago | feito 31/12 (manhã, à mão) |
-| 10 | Cascavel | "E o próximo enxerga calor." | cerrado à noite | a fazer |
+| 10 | Cascavel | "E o próximo enxerga calor." | cerrado à noite | feito 31/12 (noite, Buffer 20:43) |
 | 11 | Tamanduá-bandeira | "E o próximo não tem nenhum dente." | cerrado de dia | a fazer |
 | 12 | Vaga-lume | "E o próximo acende sozinho." | campo ao anoitecer | a fazer |
 | 13 | Beija-flor | "E o próximo voa de ré." | jardim | a fazer |
