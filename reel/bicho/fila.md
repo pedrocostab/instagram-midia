@@ -15,12 +15,18 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 6 | Besouro-bombardeiro | "E o próximo dispara um jato fervendo." | chão da mata, escala macro | feito 29/12 (noite, Buffer 20:43) |
 | 7 | Pica-pau | "E o próximo bate a cabeça o dia inteiro." | tronco | feito 30/12 (manhã, à mão) |
 | 8 | Morcego | "E o próximo enxerga com o ouvido." | caverna | feito 30/12 (noite, Buffer 20:43) |
-| 9 | Axolote | "E o próximo faz crescer outra perna." | lago | a fazer |
+| 9 | Axolote | "E o próximo faz crescer outra perna." | lago | feito 31/12 (manhã, à mão) |
 | 10 | Cascavel | "E o próximo enxerga calor." | cerrado à noite | a fazer |
 | 11 | Tamanduá-bandeira | "E o próximo não tem nenhum dente." | cerrado de dia | a fazer |
 | 12 | Vaga-lume | "E o próximo acende sozinho." | campo ao anoitecer | a fazer |
 | 13 | Beija-flor | "E o próximo voa de ré." | jardim | a fazer |
 | 14 | Ornitorrinco | "E o próximo bota ovo e dá leite." | riacho | a fazer |
 | 15 | Polvo-mímico | "E o próximo se disfarça de outros bichos." | areia do mar | a fazer |
+| 16 | Camarão-mantis | "E o próximo dá um soco que ferve a água." | toca no recife | a fazer |
+| 17 | Bicho-preguiça | "E o próximo tem um jardim no pelo." | copa da mata, manhã | a fazer |
+| 18 | Peixe-arqueiro | "E o próximo derruba o jantar com um cuspe." | mangue | a fazer |
+| 19 | Pinguim-imperador | "E o próximo choca o ovo em cima do pé." | gelo | a fazer |
 
 Notas técnicas (28/12): `palco.js` tem renderizador, HUD, botão SEGUIR e círculo da pista prontos (exemplos: `dromedario/`, `baiacu/`); `capa.py` gera a capa sem a legenda. No Buffer, o vídeo entra primeiro por `upload_asset` (com a URL pública) e o `create_post` usa o `id` devolvido.
+
+Notas técnicas (31/12): em `Grade`, a volta das colunas define o lado de fora da malha: se o corpo parecer um tubo cortado ao meio, inverta o sinal do cosseno. Exemplos novos: `axolote/` (pata que é cortada e cresce, células, fundo de lago) e `cascavel/` (corpo enrolado por pontos de controle, visão de calor em `term`, cerrado à noite). O próximo vídeo é o **tamanduá-bandeira**, anunciado na cascavel.
