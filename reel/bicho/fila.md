@@ -18,7 +18,7 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 9 | Axolote | "E o próximo faz crescer outra perna." | lago | feito 31/12 (manhã, à mão) |
 | 10 | Cascavel | "E o próximo enxerga calor." | cerrado à noite | feito 31/12 (noite, Buffer 20:43) |
 | 11 | Tamanduá-bandeira | "E o próximo não tem nenhum dente." | cerrado de dia | feito 01/01 (manhã, à mão) |
-| 12 | Vaga-lume | "E o próximo acende sozinho." | campo ao anoitecer | a fazer |
+| 12 | Vaga-lume | "E o próximo acende sozinho." | campo ao anoitecer | feito 01/01 (noite, Buffer 20:43) |
 | 13 | Beija-flor | "E o próximo voa de ré." | jardim | a fazer |
 | 14 | Ornitorrinco | "E o próximo bota ovo e dá leite." | riacho | a fazer |
 | 15 | Polvo-mímico | "E o próximo se disfarça de outros bichos." | areia do mar | a fazer |
@@ -30,3 +30,5 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 Notas técnicas (28/12): `palco.js` tem renderizador, HUD, botão SEGUIR e círculo da pista prontos (exemplos: `dromedario/`, `baiacu/`); `capa.py` gera a capa sem a legenda. No Buffer, o vídeo entra primeiro por `upload_asset` (com a URL pública) e o `create_post` usa o `id` devolvido.
 
 Notas técnicas (31/12): em `Grade`, a volta das colunas define o lado de fora da malha: se o corpo parecer um tubo cortado ao meio, inverta o sinal do cosseno. Exemplos novos: `axolote/` (pata que é cortada e cresce, células, fundo de lago) e `cascavel/` (corpo enrolado por pontos de controle, visão de calor em `term`, cerrado à noite). O próximo vídeo é o **tamanduá-bandeira**, anunciado na cascavel.
+
+Notas técnicas (01/01/2027): `kit.js` reúne atalhos de malha, ícones 2D (`circ`, `txt`, `raios`, `xis`), `junta`, a formiga e o `cerradoDia`. Exemplos novos: `tamandua/` (pelo de verdade com milhares de fios, corpo que fica de pé, onça, formigueiro) e `vagalume/` (luz na barriga, campo à noite, larva, caracol, aranha, poste). O próximo vídeo é o **beija-flor**, anunciado no vaga-lume.
