@@ -22,4 +22,6 @@ for k in (sys.argv[2:] or R):
         if i%2==0:
             n=int(.25*SR);u=np.arange(n)/SR;M[int(t*SR):int(t*SR)+n]+=bu*np.sin(2*np.pi*(52*u+.9*(1-np.exp(-u/.05))))*np.exp(-u*16)
     M=M[:N];M/=abs(M).max();e=np.convolve(abs(v),np.ones(9600)/9600,'same');x=v/abs(v).max()*.85+M*.2*(1-.45*np.clip(e/.05,0,1));x[-3000:]*=np.linspace(1,0,3000)
-    o=wave.open(str(D/'aud'/f'mix_{k}.wav'),'wb');o.setparams((1,2,SR,N,'NONE',''));o.writeframes((np.tanh(x)*32767).astype(np.int16).tobytes());o.close();print('musica',k)
+    n_='mix'
+    if __import__('os').environ.get('SEMVOZ'):x=M*.62;x[-3000:]*=np.linspace(1,0,3000);n_='so_musica'
+    o=wave.open(str(D/'aud'/f'{n_}_{k}.wav'),'wb');o.setparams((1,2,SR,N,'NONE',''));o.writeframes((np.tanh(x)*32767).astype(np.int16).tobytes());o.close();print('musica',k)
