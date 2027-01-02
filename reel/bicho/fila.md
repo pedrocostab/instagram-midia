@@ -19,7 +19,7 @@ A pista é a frase dita no FIM do vídeo ANTERIOR. Confirme a habilidade em font
 | 10 | Cascavel | "E o próximo enxerga calor." | cerrado à noite | feito 31/12 (noite, Buffer 20:43) |
 | 11 | Tamanduá-bandeira | "E o próximo não tem nenhum dente." | cerrado de dia | feito 01/01 (manhã, à mão) |
 | 12 | Vaga-lume | "E o próximo acende sozinho." | campo ao anoitecer | feito 01/01 (noite, Buffer 20:43) |
-| 13 | Beija-flor | "E o próximo voa de ré." | jardim | a fazer |
+| 13 | Beija-flor | "E o próximo voa de ré." | jardim | feito 02/01 (manhã, à mão) |
 | 14 | Ornitorrinco | "E o próximo bota ovo e dá leite." | riacho | a fazer |
 | 15 | Polvo-mímico | "E o próximo se disfarça de outros bichos." | areia do mar | a fazer |
 | 16 | Camarão-mantis | "E o próximo dá um soco que ferve a água." | toca no recife | a fazer |
